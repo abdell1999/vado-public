@@ -1,0 +1,54 @@
+{
+  "document": {
+    "lang": "en",
+    "title": "Accessibility statement",
+    "sections": [
+      {
+        "heading": "Commitment",
+        "paragraphs": [
+          "Horno Lucía is committed to making Horno Lucía accessible to everyone, following EN 301 549 V3.2.1 (UNE-EN 301549:2022).",
+          "This accessibility statement applies to the website Horno Lucía."
+        ]
+      },
+      {
+        "heading": "Compliance status",
+        "paragraphs": [
+          "This website is partially conformant with EN 301 549 V3.2.1 (UNE-EN 301549:2022), due to the points listed below."
+        ]
+      },
+      {
+        "heading": "Non-accessible content",
+        "paragraphs": [
+          "The content listed below is not accessible for the following reason(s):"
+        ],
+        "lists": [
+          {
+            "heading": "Non-conformance with EN 301 549 V3.2.1 (UNE-EN 301549:2022)",
+            "items": [
+              "9.1.4.1 Use of Color: Confirmado en la revisión manual: afecta a las páginas indicadas.",
+              "9.2.4.4 Link Purpose (In Context): Confirmado en la revisión manual: afecta a las páginas indicadas.",
+              "9.4.1.2 Name, Role, Value: Confirmado en la revisión manual: afecta a las páginas indicadas."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Preparation of this accessibility statement",
+        "paragraphs": [
+          "This statement was prepared on 5 December 2026.",
+          "The method used to prepare the statement was a self-assessment done by the organisation itself.",
+          "The evaluation was based on a sample of 4 pages of the website.",
+          "The statement was last reviewed on 5 December 2026."
+        ]
+      },
+      {
+        "heading": "Feedback and contact information",
+        "paragraphs": [
+          "If you find an accessibility barrier on this website, or you need the information in another format, write to us at accesibilidad@horno-lucia.example.",
+          "We will reply within 20 working days."
+        ]
+      }
+    ]
+  },
+  "html": "<article lang=\"en\">\n<h1>Accessibility statement</h1>\n<section>\n<h2>Commitment</h2>\n<p>Horno Lucía is committed to making Horno Lucía accessible to everyone, following EN 301 549 V3.2.1 (UNE-EN 301549:2022).</p>\n<p>This accessibility statement applies to the website Horno Lucía.</p>\n</section>\n<section>\n<h2>Compliance status</h2>\n<p>This website is partially conformant with EN 301 549 V3.2.1 (UNE-EN 301549:2022), due to the points listed below.</p>\n</section>\n<section>\n<h2>Non-accessible content</h2>\n<p>The content listed below is not accessible for the following reason(s):</p>\n<h3>Non-conformance with EN 301 549 V3.2.1 (UNE-EN 301549:2022)</h3>\n<ul>\n<li>9.1.4.1 Use of Color: Confirmado en la revisión manual: afecta a las páginas indicadas.</li>\n<li>9.2.4.4 Link Purpose (In Context): Confirmado en la revisión manual: afecta a las páginas indicadas.</li>\n<li>9.4.1.2 Name, Role, Value: Confirmado en la revisión manual: afecta a las páginas indicadas.</li>\n</ul>\n</section>\n<section>\n<h2>Preparation of this accessibility statement</h2>\n<p>This statement was prepared on 5 December 2026.</p>\n<p>The method used to prepare the statement was a self-assessment done by the organisation itself.</p>\n<p>The evaluation was based on a sample of 4 pages of the website.</p>\n<p>The statement was last reviewed on 5 December 2026.</p>\n</section>\n<section>\n<h2>Feedback and contact information</h2>\n<p>If you find an accessibility barrier on this website, or you need the information in another format, write to us at accesibilidad@horno-lucia.example.</p>\n<p>We will reply within 20 working days.</p>\n</section>\n</article>"
+}

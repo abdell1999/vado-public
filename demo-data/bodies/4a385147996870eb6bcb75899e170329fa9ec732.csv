@@ -1,0 +1,3 @@
+page_url,page_title,rule_id,impact,rule,wcag,elements,state,help_url,revision
+http://horno-lucia.example/,Horno Lucía · Pan de masa madre y bollería en tu barrio,link-in-text-block,serious,Links must be distinguishable without relying on color,1.4.1,1,STILL,https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI,3
+http://horno-lucia.example/productos/,Productos y precios · Horno Lucía,link-name,serious,Links must have discernible text,2.4.4 4.1.2,1,STILL,https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI,3

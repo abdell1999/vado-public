@@ -1,0 +1,118 @@
+{
+  "id": "00c56e6a-2fd5-44d4-be5c-85775e450820",
+  "scanId": "c5b8b557-7910-4b27-84f7-49df6d6f07e3",
+  "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+  "depth": 1,
+  "position": 1,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 100,
+  "pageTitle": "Escuela de remo – Club de Remo Ribera Norte",
+  "source": "WORKER",
+  "durationMs": 1132,
+  "readingEase": null,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Escuela de remo",
+        "level": 1
+      },
+      {
+        "text": "Grupos",
+        "level": 2
+      },
+      {
+        "text": "Cuotas",
+        "level": 2
+      },
+      {
+        "text": "Cómo apuntarse",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Menú principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": "TOO_SHORT",
+    "band": null,
+    "lang": "es",
+    "score": null,
+    "words": 90,
+    "formula": "szigriszt-pazos",
+    "sentences": 11,
+    "syllables": 175,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://club-remo-ribera-norte.example/escuela-de-remo/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": []
+}

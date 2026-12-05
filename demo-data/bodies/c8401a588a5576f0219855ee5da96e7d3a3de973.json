@@ -1,0 +1,765 @@
+{
+  "id": "f06b2053-d439-47b0-9788-f6784f441767",
+  "scanId": "f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb",
+  "url": "http://club-remo-ribera-norte.example/",
+  "depth": 0,
+  "position": 0,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 69,
+  "pageTitle": "Club de Remo Ribera Norte – Remo en el río desde 1987",
+  "source": "WORKER",
+  "durationMs": 1452,
+  "readingEase": 73,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Remo en el río desde 1987",
+        "level": 1
+      },
+      {
+        "text": "Últimas noticias",
+        "level": 2
+      },
+      {
+        "text": "Regata de otoño: cuatro medallas para la cantera",
+        "level": 2
+      },
+      {
+        "text": "Abierta la inscripción de la escuela de invierno",
+        "level": 2
+      },
+      {
+        "text": "Calendario de la temporada 2026–2027",
+        "level": 2
+      },
+      {
+        "text": "Próximas citas",
+        "level": 2
+      },
+      {
+        "text": "Travesía de Navidad (8 km)",
+        "level": 3
+      },
+      {
+        "text": "Jornada de puertas abiertas",
+        "level": 3
+      },
+      {
+        "text": "El club en Instagram",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Menú principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "complementary",
+        "label": "Barra lateral"
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "es",
+    "score": 73,
+    "words": 103,
+    "formula": "szigriszt-pazos",
+    "sentences": 9,
+    "syllables": 202,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://club-remo-ribera-norte.example/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "edaa4d04-699c-461e-87ca-e36d46100aaf",
+      "ruleId": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag111"
+      ],
+      "nodes": [
+        {
+          "id": "a08642cb-7ea2-4a8c-8a23-84f28c767484",
+          "html": "<img src=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/entreno-amanecer.svg\" width=\"300\" height=\"300\">",
+          "target": [
+            "a[href$=\"#sbi_1790\"] > img[width=\"300\"][height=\"300\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "db1c2fac-c596-4275-835c-db2552865af4",
+          "html": "<img src=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/cantera-medallas.svg\" width=\"300\" height=\"300\">",
+          "target": [
+            "a[href$=\"#sbi_1791\"] > img[width=\"300\"][height=\"300\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "f465a696-ec83-4142-8284-bc962f5f80db",
+          "html": "<img src=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/banco-fijo.svg\" width=\"300\" height=\"300\">",
+          "target": [
+            "a[href$=\"#sbi_1792\"] > img[width=\"300\"][height=\"300\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "71904ab3-cbc9-47ee-9d30-bb07951ee3a4",
+          "html": "<img src=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/escuela-verano.svg\" width=\"300\" height=\"300\">",
+          "target": [
+            "a[href$=\"#sbi_1793\"] > img[width=\"300\"][height=\"300\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "4b35d89b-3865-4a2a-90bb-b1608d05b3c9",
+          "html": "<img src=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/taller-barcos.svg\" width=\"300\" height=\"300\">",
+          "target": [
+            "a[href$=\"#sbi_1794\"] > img[width=\"300\"][height=\"300\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "1eb56366-ceea-435e-b27e-426ecdc261d6",
+          "html": "<img src=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/travesia.svg\" width=\"300\" height=\"300\">",
+          "target": [
+            "a[href$=\"#sbi_1795\"] > img[width=\"300\"][height=\"300\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "9669cb7a-78b8-4fbd-b8fc-ac4b4493cc1e",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "8cc84b80-eaf7-4a57-8993-f4bc9d32aa8e",
+          "html": "<div class=\"entry-meta\">Publicado el 2 de noviembre de 2026 por Redacción del club</div>",
+          "target": [
+            "article:nth-child(3) > .entry-meta"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b5b5b5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#b5b5b5",
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.05,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.05 (foreground color: #b5b5b5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "d43102fc-926e-4b34-b308-76dcd21a60c0",
+          "html": "<div class=\"entry-meta\">Publicado el 20 de octubre de 2026 por Redacción del club</div>",
+          "target": [
+            "article:nth-child(4) > .entry-meta"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b5b5b5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#b5b5b5",
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.05,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.05 (foreground color: #b5b5b5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "cdf4dc81-604b-45df-94a6-cf2e4cd7fa78",
+          "html": "<div class=\"entry-meta\">Publicado el 1 de octubre de 2026 por Redacción del club</div>",
+          "target": [
+            "article:nth-child(5) > .entry-meta"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.05 (foreground color: #b5b5b5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#b5b5b5",
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.05,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.05 (foreground color: #b5b5b5, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "2a50063d-541f-4c46-8536-083b39187247",
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag244",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "id": "e7a9af73-0dcb-4c2b-9a5f-9b75adfb5284",
+          "html": "<a class=\"sbi_photo\" href=\"#sbi_1790\" data-full-res=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/entreno-amanecer.svg\">",
+          "target": [
+            "a[href$=\"#sbi_1790\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        },
+        {
+          "id": "b99ff606-fe47-4068-bb8d-53ae3b002173",
+          "html": "<a class=\"sbi_photo\" href=\"#sbi_1791\" data-full-res=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/cantera-medallas.svg\">",
+          "target": [
+            "a[href$=\"#sbi_1791\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        },
+        {
+          "id": "1932b021-1198-4c3d-8ac8-daf445e9017b",
+          "html": "<a class=\"sbi_photo\" href=\"#sbi_1792\" data-full-res=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/banco-fijo.svg\">",
+          "target": [
+            "a[href$=\"#sbi_1792\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        },
+        {
+          "id": "e3e7f0b7-e7f6-4b3c-bb55-76831e15ec6f",
+          "html": "<a class=\"sbi_photo\" href=\"#sbi_1793\" data-full-res=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/escuela-verano.svg\">",
+          "target": [
+            "a[href$=\"#sbi_1793\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        },
+        {
+          "id": "3d24e565-a7ae-47e5-83e6-06ed90ce93fc",
+          "html": "<a class=\"sbi_photo\" href=\"#sbi_1794\" data-full-res=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/taller-barcos.svg\">",
+          "target": [
+            "a[href$=\"#sbi_1794\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        },
+        {
+          "id": "80135a34-6841-47bd-867d-18f873172cb4",
+          "html": "<a class=\"sbi_photo\" href=\"#sbi_1795\" data-full-res=\"http://club-remo-ribera-norte.example/wp-content/uploads/sb-instagram-feed-images/travesia.svg\">",
+          "target": [
+            "a[href$=\"#sbi_1795\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "exportVersion": 1,
+  "generatedAt": "2026-12-05T20:34:26.353Z",
+  "scan": {
+    "id": "aa6e1675-68da-4f2a-8f17-846d01910fef",
+    "revision": 2,
+    "url": "http://horno-lucia.example/",
+    "mode": "LINKS",
+    "score": 78,
+    "createdAt": "2026-11-13T20:29:43.717Z",
+    "completedAt": "2026-11-13T20:29:51.130Z",
+    "axeVersion": "4.13.0",
+    "pagesTotal": 4,
+    "pagesCompleted": 4,
+    "meanReadingEase": 75
+  },
+  "report": {
+    "scanId": "aa6e1675-68da-4f2a-8f17-846d01910fef",
+    "comparison": {
+      "comparedPages": 4,
+      "totalPages": 4,
+      "completedPages": 4,
+      "baselineScanIds": [
+        "c8e5eec6-34dc-42bd-aab2-39538e3c33dc"
+      ],
+      "baselineDate": "2026-10-23T20:29:42.682Z",
+      "scoreBefore": 81,
+      "scoreAfter": 78
+    },
+    "rules": [
+      {
+        "ruleId": "label",
+        "impact": "critical",
+        "help": "Form elements must have labels",
+        "description": "Ensure every form element has a label",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "e4068b63-241f-4f6b-b4fa-97372634e535",
+            "url": "http://horno-lucia.example/contacto/",
+            "elements": 1
+          },
+          {
+            "pageId": "b5569853-09f3-431a-9448-e58ef48068fe",
+            "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+            "elements": 1
+          }
+        ],
+        "elements": 2,
+        "compared": {
+          "pagesBefore": 2,
+          "elementsBefore": 2,
+          "pagesNow": 2,
+          "elementsNow": 2
+        }
+      },
+      {
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+            "url": "http://horno-lucia.example/",
+            "elements": 5
+          },
+          {
+            "pageId": "851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+            "url": "http://horno-lucia.example/productos/",
+            "elements": 2
+          },
+          {
+            "pageId": "e4068b63-241f-4f6b-b4fa-97372634e535",
+            "url": "http://horno-lucia.example/contacto/",
+            "elements": 2
+          },
+          {
+            "pageId": "b5569853-09f3-431a-9448-e58ef48068fe",
+            "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+            "elements": 1
+          }
+        ],
+        "elements": 10,
+        "compared": {
+          "pagesBefore": 2,
+          "elementsBefore": 3,
+          "pagesNow": 4,
+          "elementsNow": 10
+        }
+      },
+      {
+        "ruleId": "html-has-lang",
+        "impact": "serious",
+        "help": "<html> element must have a lang attribute",
+        "description": "Ensure every HTML document has a lang attribute",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "e4068b63-241f-4f6b-b4fa-97372634e535",
+            "url": "http://horno-lucia.example/contacto/",
+            "elements": 1
+          }
+        ],
+        "elements": 1,
+        "compared": {
+          "pagesBefore": 1,
+          "elementsBefore": 1,
+          "pagesNow": 1,
+          "elementsNow": 1
+        }
+      },
+      {
+        "ruleId": "link-in-text-block",
+        "impact": "serious",
+        "help": "Links must be distinguishable without relying on color",
+        "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+        "state": "NEW",
+        "pages": [
+          {
+            "pageId": "2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+            "url": "http://horno-lucia.example/",
+            "elements": 1
+          }
+        ],
+        "elements": 1,
+        "compared": {
+          "pagesBefore": 0,
+          "elementsBefore": 0,
+          "pagesNow": 1,
+          "elementsNow": 1
+        }
+      },
+      {
+        "ruleId": "link-name",
+        "impact": "serious",
+        "help": "Links must have discernible text",
+        "description": "Ensure links have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+            "url": "http://horno-lucia.example/productos/",
+            "elements": 1
+          }
+        ],
+        "elements": 1,
+        "compared": {
+          "pagesBefore": 1,
+          "elementsBefore": 1,
+          "pagesNow": 1,
+          "elementsNow": 1
+        }
+      },
+      {
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "description": "Ensure the order of headings is semantically correct",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+        "state": "NEW",
+        "pages": [
+          {
+            "pageId": "2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+            "url": "http://horno-lucia.example/",
+            "elements": 1
+          }
+        ],
+        "elements": 1,
+        "compared": {
+          "pagesBefore": 0,
+          "elementsBefore": 0,
+          "pagesNow": 1,
+          "elementsNow": 1
+        }
+      },
+      {
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "help": "Images must have alternative text",
+        "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+        "state": "RESOLVED",
+        "pages": [],
+        "elements": 0,
+        "compared": {
+          "pagesBefore": 1,
+          "elementsBefore": 1,
+          "pagesNow": 0,
+          "elementsNow": 0
+        }
+      }
+    ]
+  },
+  "seo": {
+    "scanId": "aa6e1675-68da-4f2a-8f17-846d01910fef",
+    "counts": {
+      "high": 0,
+      "medium": 2,
+      "low": 3
+    },
+    "groups": [
+      {
+        "check": "DESCRIPTION_MISSING",
+        "severity": "medium",
+        "pages": [
+          {
+            "pageId": "b5569853-09f3-431a-9448-e58ef48068fe",
+            "url": "http://horno-lucia.example/productos/hogaza-de-centeno/"
+          }
+        ],
+        "evidence": [],
+        "morePages": 0
+      },
+      {
+        "check": "LANG_MISSING",
+        "severity": "medium",
+        "pages": [
+          {
+            "pageId": "e4068b63-241f-4f6b-b4fa-97372634e535",
+            "url": "http://horno-lucia.example/contacto/"
+          }
+        ],
+        "evidence": [],
+        "morePages": 0
+      },
+      {
+        "check": "OPEN_GRAPH_MISSING",
+        "severity": "low",
+        "pages": [
+          {
+            "pageId": "2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+            "url": "http://horno-lucia.example/"
+          },
+          {
+            "pageId": "851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+            "url": "http://horno-lucia.example/productos/"
+          },
+          {
+            "pageId": "e4068b63-241f-4f6b-b4fa-97372634e535",
+            "url": "http://horno-lucia.example/contacto/"
+          },
+          {
+            "pageId": "b5569853-09f3-431a-9448-e58ef48068fe",
+            "url": "http://horno-lucia.example/productos/hogaza-de-centeno/"
+          }
+        ],
+        "evidence": [
+          "og:description"
+        ],
+        "morePages": 0
+      },
+      {
+        "check": "DESCRIPTION_LENGTH",
+        "severity": "low",
+        "pages": [
+          {
+            "pageId": "2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+            "url": "http://horno-lucia.example/"
+          },
+          {
+            "pageId": "851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+            "url": "http://horno-lucia.example/productos/"
+          },
+          {
+            "pageId": "e4068b63-241f-4f6b-b4fa-97372634e535",
+            "url": "http://horno-lucia.example/contacto/"
+          }
+        ],
+        "evidence": [
+          "23 characters",
+          "8 characters"
+        ],
+        "morePages": 0
+      },
+      {
+        "check": "DESCRIPTION_DUPLICATE",
+        "severity": "low",
+        "pages": [
+          {
+            "pageId": "2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+            "url": "http://horno-lucia.example/"
+          },
+          {
+            "pageId": "851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+            "url": "http://horno-lucia.example/productos/"
+          }
+        ],
+        "evidence": [
+          "Horno Lucía, panadería."
+        ],
+        "morePages": 0
+      }
+    ],
+    "pagesChecked": 4
+  },
+  "tech": {
+    "lookups": "on",
+    "version": 1,
+    "wordpress": null,
+    "attribution": null,
+    "pagesChecked": 4,
+    "technologies": [],
+    "vulnerabilities": [],
+    "vulnerabilityDataAt": "2026-12-05T20:29:16.513Z"
+  },
+  "pages": [
+    {
+      "url": "http://horno-lucia.example/",
+      "pageTitle": "Horno Lucía · Pan de masa madre y bollería en tu barrio",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 81,
+      "depth": 0,
+      "source": "WORKER",
+      "readability": {
+        "gap": null,
+        "band": "easy",
+        "lang": "es",
+        "score": 75,
+        "words": 135,
+        "formula": "szigriszt-pazos",
+        "sentences": 14,
+        "syllables": 264,
+        "longSentences": []
+      },
+      "structureIssues": [
+        "SKIPPED_LEVEL"
+      ],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://horno-lucia.example/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "DESCRIPTION_LENGTH",
+          "evidence": [
+            "23 characters"
+          ],
+          "severity": "low"
+        },
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:description"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.3"
+          ],
+          "elements": 5,
+          "targets": [
+            [
+              ".promo"
+            ],
+            [
+              ".promo > strong"
+            ],
+            [
+              "#titulo-navidad"
+            ],
+            [
+              "h4"
+            ],
+            [
+              ".navidad > p"
+            ]
+          ]
+        },
+        {
+          "ruleId": "link-in-text-block",
+          "impact": "serious",
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.1"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              ".enlace-suave"
+            ]
+          ]
+        },
+        {
+          "ruleId": "heading-order",
+          "impact": "moderate",
+          "help": "Heading levels should only increase by one",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+          "wcagCriteria": [],
+          "elements": 1,
+          "targets": [
+            [
+              "h4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "url": "http://horno-lucia.example/productos/",
+      "pageTitle": "Productos y precios · Horno Lucía",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 84,
+      "depth": 1,
+      "source": "WORKER",
+      "readability": {
+        "gap": "TOO_SHORT",
+        "band": null,
+        "lang": "es",
+        "score": null,
+        "words": 86,
+        "formula": "szigriszt-pazos",
+        "sentences": 16,
+        "syllables": 177,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://horno-lucia.example/productos/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "DESCRIPTION_LENGTH",
+          "evidence": [
+            "23 characters"
+          ],
+          "severity": "low"
+        },
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:description"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.3"
+          ],
+          "elements": 2,
+          "targets": [
+            [
+              ".navidad"
+            ],
+            [
+              ".navidad > strong"
+            ]
+          ]
+        },
+        {
+          "ruleId": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+          "wcagCriteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              ".carrito"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "url": "http://horno-lucia.example/contacto/",
+      "pageTitle": "Encargos y contacto · Horno Lucía",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 69,
+      "depth": 1,
+      "source": "WORKER",
+      "readability": {
+        "gap": "NO_LANG",
+        "band": null,
+        "lang": null,
+        "score": null,
+        "words": 78,
+        "formula": null,
+        "sentences": 12,
+        "syllables": 0,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://horno-lucia.example/contacto/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "LANG_MISSING",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "DESCRIPTION_LENGTH",
+          "evidence": [
+            "8 characters"
+          ],
+          "severity": "low"
+        },
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:description"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "label",
+          "impact": "critical",
+          "help": "Form elements must have labels",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "wcagCriteria": [
+            "4.1.2"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              "textarea"
+            ]
+          ]
+        },
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.3"
+          ],
+          "elements": 2,
+          "targets": [
+            [
+              ".navidad"
+            ],
+            [
+              ".navidad > strong"
+            ]
+          ]
+        },
+        {
+          "ruleId": "html-has-lang",
+          "impact": "serious",
+          "help": "<html> element must have a lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=axeAPI",
+          "wcagCriteria": [
+            "3.1.1"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              "html"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+      "pageTitle": "Hogaza de centeno integral · Horno Lucía",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 77,
+      "depth": 1,
+      "source": "WORKER",
+      "readability": {
+        "gap": "TOO_SHORT",
+        "band": null,
+        "lang": "es",
+        "score": null,
+        "words": 88,
+        "formula": "szigriszt-pazos",
+        "sentences": 12,
+        "syllables": 178,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://horno-lucia.example/productos/hogaza-de-centeno/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "DESCRIPTION_MISSING",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:description"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "label",
+          "impact": "critical",
+          "help": "Form elements must have labels",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "wcagCriteria": [
+            "4.1.2"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              "input"
+            ]
+          ]
+        },
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.3"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              ".nota"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

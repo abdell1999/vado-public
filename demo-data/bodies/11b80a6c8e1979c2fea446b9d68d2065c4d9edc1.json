@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "11d85f67-50e2-4f7b-89a8-edf7236be716",
+      "projectId": "01e85d5f-8182-4b42-b829-9d052d4954fe",
+      "revision": 1,
+      "url": "http://arcos-consultores.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 72,
+      "pagesTotal": 7,
+      "pagesCompleted": 6,
+      "violationsCount": 15,
+      "failingRules": {
+        "critical": 3,
+        "serious": 4,
+        "moderate": 1,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-10-21T06:29:35.569Z",
+      "completedAt": "2026-10-21T06:29:54.633Z",
+      "resultsAt": "2026-10-21T06:29:54.633Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": null,
+      "previousComparableRevision": null,
+      "changes": null
+    }
+  ],
+  "nextCursor": null
+}

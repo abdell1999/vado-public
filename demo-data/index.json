@@ -1,0 +1,1608 @@
+{
+  "version": 1,
+  "recordedAt": "2026-12-05T20:37:09.998Z",
+  "entries": [
+    {
+      "method": "GET",
+      "url": "/api/v1/me",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "b6b92f2930662901caf0aa27e8e4c6114ddc62e1.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/audits/b5d9fed7-caed-4aa3-a7da-5aa706d9a29b",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e47f5cf4b945e0ee15a878b859507cfe1a35111c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/audits/b5d9fed7-caed-4aa3-a7da-5aa706d9a29b/export",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev3-2026-12-05-audit.json\"",
+      "body": "c2ca3ff19b4beedeb3690afce3a4fb3e67a1eb0c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/audits/b5d9fed7-caed-4aa3-a7da-5aa706d9a29b/report?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2a93d558e80502f875640c87f7bf77accea3a488.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/audits/b5d9fed7-caed-4aa3-a7da-5aa706d9a29b/report?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e2b9380870d13ff800203008637f880d6bd7dacd.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/audits/b5d9fed7-caed-4aa3-a7da-5aa706d9a29b/statement?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "eaf079947d92d23e12d2c127f1880bdbf9485bd3.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/audits/b5d9fed7-caed-4aa3-a7da-5aa706d9a29b/statement?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "45576e599b2624ecd90851ccbb334403e6c5a696.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/members",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "9eaf530dc77263f000af26b66af3ea81dad8fcbe.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1ae33bf3cd7ea06c4ba8f3e4cc685fd7789327e3.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/audits",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "97d170e1550eee4afc0af065b78cda302a97674c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/scans?limit=20",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2f4166f38bec5cd0f1b1d7a6f3ec5aaa30bc077f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/scans?limit=5&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "19bc18b1412287b5150b0f9675b51f2970cc407b.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/scans?limit=5&cursor=7a4d2c3f-9c77-466c-8be5-45459cb1bd43&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "fc23e9c2b8d84a1b6dfdabe482c8912f93851e82.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/scans?limit=5&cursor=9b788184-b39d-46bd-b1de-a4094560d5fc&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "11b80a6c8e1979c2fea446b9d68d2065c4d9edc1.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/scans?limit=50",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2f4166f38bec5cd0f1b1d7a6f3ec5aaa30bc077f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/schedule",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "23e6053de776cfb2ca01877f4afeac995eec8b0f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/schedule/runs",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "97d170e1550eee4afc0af065b78cda302a97674c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/01e85d5f-8182-4b42-b829-9d052d4954fe/statement-details",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2be88ca4242c76e8253ac62474851065032d6833.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "065f97718ef524bfd3a2c161010b2d25f7588414.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/audits",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "97d170e1550eee4afc0af065b78cda302a97674c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/scans?limit=20",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e8d1b02a569fc9f7249de8776f5c4d8b0e728ed7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/scans?limit=5&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2efd8990dc1fb2f2c01d17b34077d7c76bf6f0c7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/scans?limit=5&cursor=c5b8b557-7910-4b27-84f7-49df6d6f07e3&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "fe4eb3917ce52b0971bfaaba6fa978bb0dbbf970.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/scans?limit=5&cursor=f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "6382c6327a37690a5a62160224571565ac7ae911.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/scans?limit=50",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e8d1b02a569fc9f7249de8776f5c4d8b0e728ed7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/schedule",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "42204ac28ea3e099f2186be3c967c585f712910e.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/schedule/runs",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "97d170e1550eee4afc0af065b78cda302a97674c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/503101ee-70a0-489e-b1a9-873fe1aac395/statement-details",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2be88ca4242c76e8253ac62474851065032d6833.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5144c685a60a5c471b11d5196aeed4fb8cfb9813.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/audits",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "b8566f5d3c937e9ccd00c27165a096e82f1b1aa9.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/scans?limit=20",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "3adbf25422f82b619f7c21b06c00ef894a589754.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/scans?limit=5&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ba705b3d1b4b1dada668e8738ad90864c34f47e7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/scans?limit=5&cursor=aa6e1675-68da-4f2a-8f17-846d01910fef&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c03924f332954507ca01a38cf29629e2055fbb38.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/scans?limit=5&cursor=e541c302-f7a5-40ed-823e-e3f57ee9cdd8&changes=true",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5613edfdfa3e790a6475e038aaf528c5bfd6cce7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/scans?limit=50",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "3adbf25422f82b619f7c21b06c00ef894a589754.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/schedule",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "42fca3f0cf8a6ec8b5c44f2ec9be80dd9d782fcc.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects/7b539406-d074-4863-97f5-c29538f3ec07/statement-details",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c7b2a86f7e2e01f9b43a4817ab90f50847b29da2.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/projects?limit=20",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "f3a4254ec6c1b1f4e42bdc797d2519244d08464c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "57d04e092b9e748668061e3b9e9bc3035b9bd404.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "acffecc275cd04baf586fd44f0e781933d1ccbaf.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev1-2026-10-21-issues.csv\"",
+      "body": "add8725099bfd639070a5e3c1a9d3de109c41108.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev1-2026-10-21-pages.csv\"",
+      "body": "92fd99bf4273e66bb3b0e864bc68917198daa122.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev1-2026-10-21-report.json\"",
+      "body": "eeda8be36ff4e27335b95d8eaa64e462e6534aed.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev1-2026-10-21-security.csv\"",
+      "body": "81ad69622d4f0fc68196895900a2e05a652fb85f.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev1-2026-10-21-seo.csv\"",
+      "body": "4e89980ca349d9ab5e236498ac41426e4bd4974c.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev1-2026-10-21-tech.csv\"",
+      "body": "1f22fecc76d2718578b8641dd2244f48432506c6.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "a534144f225369ce9711301a5d173d0dccfcf808.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "8fe3f77af2d7290db96fbf7240a9361b12046d64.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/pages/1a8de4ac-6d0a-4cf2-8019-80caace7c8be",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "9f3b10345d2ff857567210799c045939cff4c021.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/pages/2c311a81-19ad-4ad1-ae9e-5bbef7b07454",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "38c946a5c3fbcafd16acf94d3000bb979d892b6f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/pages/3bc6297c-2df2-4b6e-92ed-0497fa18fee7",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "d83bd367f831dbed829e499fb641c6c5cc8e90ad.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/pages/57db56f6-5131-4a48-9e4e-e48868fdbc6e",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "8af59bab5530d24cf7ec4045b857cfcc2ab1a380.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/pages/af104285-d550-42f8-a33e-bd76f44795c6",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "f42f3249de4da3a67493a95e83694da80e451a4a.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/pages/b2383d23-daa6-4389-bef6-21319ae22711",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "bf11d8a50a4836a7fe30be02aacb5975217e20ed.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/pages/f51b9bc1-9d71-41d2-ace7-781752e79c75",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "634d56315d24c16c0eb3add911d87d2d7c2f7102.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "d2815ba2772c04a6966d507405608eef1f76eceb.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "9f7c27eed0c137263d59c7127e036b18ae9e5c99.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "4bb83caf30adb8d09f949de21f32844eb5b6ac87.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/11d85f67-50e2-4f7b-89a8-edf7236be716/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "825861f92af4d2b3b23e7fe65003d9d818e9aefa.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "8ebf7dece75167817105e6bd048b708d2bbbac27.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5405a38f3371d2324be09c8e76b9d789fa89bd55.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev1-2026-10-22-issues.csv\"",
+      "body": "cdfbe05697fcc9746ab720b0d9dc89876634b644.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev1-2026-10-22-pages.csv\"",
+      "body": "eb8d17a8c411e84440f2489bc635738e7969e99d.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev1-2026-10-22-report.json\"",
+      "body": "356e30b4031eb0d09fc6e32c0a9c778ade89b126.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev1-2026-10-22-security.csv\"",
+      "body": "82350f61a668118c7509b0a6d398c79496a94a89.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev1-2026-10-22-seo.csv\"",
+      "body": "43c87ccf6e9c1c20062fa4fdcc7f4c58caaf8b58.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev1-2026-10-22-tech.csv\"",
+      "body": "becd169c781292abaa7d140d098abc5fcc6c9d51.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "3e52917ce50d61611490b4c32d8d55a71e079992.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "0739f4a57dbda9a26eab161953493fd3c585328c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/pages/2777ea7f-8b32-4a0f-868f-eb2ab6a50893",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "7fede5b846c8a458c08c40fce214651c953fc015.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/pages/acdb552d-cc09-4557-b779-7ea2c1b0c0b9",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "585ea730e39d86e56aa2b9320558ee6908f73933.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/pages/be67b92f-f0a4-4b65-b49c-6194d4c04f92",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "671a4b96cacb4a1eb9d061d2031ef8c96d94afa5.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/pages/c234b27f-72b2-4ea0-9671-2e3aaced6bc2",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1129ce8ed1f52328afa1c4011da039f07c229fc3.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/pages/fd32654a-4234-4cf9-b767-bcd7cac84f51",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "83eea46d176226e32790270ccc0997046bab078b.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "6834bedb37ea42f552e67615e8b3abbde34bd6f0.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ac40e944d1cb04fdffa6b7fe5f26c231a679f253.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "cb3bce8ee04043d7235a4126b9357b7de8c94feb.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/356eab50-35ac-42db-89a3-ef96742404f7/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5415e8eb554d9ce250c6c5fe1a9a31412ecac5e1.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "f71e174f90d0dd94d073016c1e0dc8d1359048dc.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "71012967dd7d90189097ffc6071a5f632e1cff71.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev3-2026-12-02-issues.csv\"",
+      "body": "4edd38daf47d533985d6c30de5c57253838f31fa.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev3-2026-12-02-pages.csv\"",
+      "body": "70154825a2cc57ad5007e972005af29743fa20d4.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev3-2026-12-02-report.json\"",
+      "body": "5d5c5f47b03b1e5f263fe87c72772c7310330e46.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev3-2026-12-02-security.csv\"",
+      "body": "269f99e22f69d3efed901652b8d60bed6851ae8f.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev3-2026-12-02-seo.csv\"",
+      "body": "d6da4345601fc98ff152bf88bfdc0af6a228c955.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev3-2026-12-02-tech.csv\"",
+      "body": "1f22fecc76d2718578b8641dd2244f48432506c6.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c52b337f02a5bff86da606e15fa163aab53d0cf5.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ace1e8725fa19df8c01b33649d29dbfc8559d515.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/pages/0151868a-d41e-417c-8238-75603ab2d855",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "f6316ddfa6e2e9c71ecec7abbcd5e5b0e0c74c9e.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/pages/0d06f917-fd62-4ffa-98f4-84607678b5ef",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "fbbed74feb79b6c171c3d81e81f2ea3a9f588f34.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/pages/1abd0b2e-2335-4b4d-b19a-7e7be5292825",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2ced04c3a30dec5be65e3933e55d3842272cbb95.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/pages/4d818a8c-5a88-4e52-975a-9e8d012c91b4",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "eea0e56256dc4b24f3e747967ad4f36e366fdb02.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/pages/6c64ceed-b8b8-4472-a67f-732da0661603",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "07dc029ef664b62530154b08b17f590bc84d0292.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/pages/bc50c55e-689c-4e7b-8492-42d76aeb8f3c",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "d7fdcb03e6f71f919e0003b4c7e64a829594028d.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/pages/d6318ad9-56fa-43c5-8816-c021c05cd51d",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "7b70487a23d3255d7ac8a3ec2134fba64838e868.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "adecd15809e6ed70aca62a3e7373466b96a5566c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5b30574048213b021a5ea96b0182338e888c6780.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "9f4a5496e2df153334c6536db1ac6808ed7ecacf.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/7a4d2c3f-9c77-466c-8be5-45459cb1bd43/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "7a9442a87ab2d960e0b34af988b02894bfdf7236.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e7726d2b9edede2685d77bcd17e3f1544135afd8.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "f38d766e65be550e9001ef98a011a636a6b04c57.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev2-2026-11-11-issues.csv\"",
+      "body": "bd230ec6a241ff75547d453f629a7dc4ad4ff040.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev2-2026-11-11-pages.csv\"",
+      "body": "da6d1574d659049d4c8706ec730e062c77cff828.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev2-2026-11-11-report.json\"",
+      "body": "7343f67d92d5fa667835c5e4f2921f3159f86328.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev2-2026-11-11-security.csv\"",
+      "body": "511d717fbfb9dd7b12de02530d57e553c0d7aa0b.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev2-2026-11-11-seo.csv\"",
+      "body": "d28a250931e75734e60e4064eb344ed5f2aa8444.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-arcos-consultores.example-rev2-2026-11-11-tech.csv\"",
+      "body": "1f22fecc76d2718578b8641dd2244f48432506c6.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "997b13a7e4c7eaf0a5a2a69213db24c6bddcdb20.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "57c41583072531913b3802f5485091b8b3d424a1.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/pages/1c93885a-ff17-4ce1-be40-6c9380a69eb2",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "268e9664cd43546e6e292b7d63d4e4479a18fb6a.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/pages/3a0afaaf-5d79-4c69-a30a-64044898a454",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "92f4fd0e4b4d33e72655d920e6dbd66d60dd7e30.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/pages/4711faf8-44b8-47e6-b4ec-f2eaa67ce9d5",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "52a479c45f550d1b12cf58670ed2c3b7bc800544.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/pages/79bc8e40-beb3-495c-9bc3-1ae9fe7f696f",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "8c4126b749228cb2e824354ac32057d82d9f204c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/pages/c97eb2dc-7d0a-4161-84ed-5abbbd78625d",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "bcf5a82bd8d84fa3f56c05203f5a38fdfcbb58a7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/pages/df336cdf-743a-419f-9e86-f22279517ff7",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "7423f2446af8e20ee4d3ae0b35939658ced9f4d7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/pages/fdf3e5d5-e59b-4a17-9bcf-0de595713fc2",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c683262767bc56013198142744ba3165b7e5042c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "b5a887798a7dd66b098c8498ed768097236c8cba.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "330ad66997cf5f8a73777c61e37ad99895b9c120.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2fbe671eca7a424f89bf6488046754761a111463.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/9b788184-b39d-46bd-b1de-a4094560d5fc/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "71f1957b22c991430e9a6ee60214836b4275371a.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "8291acfe6428a30f9387f09a4e1b1f72621bdf86.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "9c980cd4119b4a58e8b2daba96721c56753612b9.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev2-2026-11-13-issues.csv\"",
+      "body": "181fa7da380dd26dcbc11fb0e1e9b9a3854b8a01.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev2-2026-11-13-pages.csv\"",
+      "body": "a96e6c74c79772c85afa2484e4b0c63fb6f6fc3c.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev2-2026-11-13-report.json\"",
+      "body": "d401a16182994810188c76f262c7723fee0ba179.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev2-2026-11-13-security.csv\"",
+      "body": "2d8da88b3f3a8562b94ac38a5f6908ce7f44bdc7.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev2-2026-11-13-seo.csv\"",
+      "body": "633e6c5cc5753cea436e761d03b1325bff223c24.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev2-2026-11-13-tech.csv\"",
+      "body": "1f22fecc76d2718578b8641dd2244f48432506c6.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "b3a18522e0de032e7285e3fdd1fd1750dac93e76.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "a782abdca7a646697b0a7cfd8e1ce2b5579f070f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/pages/2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5adf1aee197a8517b36e2b5add3bea5c1168ced5.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/pages/851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "3051ad5699452b05afee59567491efa1e66d9372.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/pages/b5569853-09f3-431a-9448-e58ef48068fe",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "27b0a7b9c31d3efa73eafd0dbba8db3d8c22e3f4.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/pages/e4068b63-241f-4f6b-b4fa-97372634e535",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "13e6dd52de341a9b66254e3e760f0a79d46f5aa7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "7d29895cbe9b97c4f456e2c9a079c3c9107af8d3.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "81af5160bcf15d0d3d3dca401a5d22799fed796a.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c445f1da21cc71ca2025ff3c809c2c776fc7ee55.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/aa6e1675-68da-4f2a-8f17-846d01910fef/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c76fe35f0ede434bf5e72595fff0c9d388ad7b0e.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "0ae37d25c815919c183799980216e8b8851df97d.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "431b7108b4b54585be11764eeb316944e3e6830b.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev3-2026-12-03-issues.csv\"",
+      "body": "94af539ebfe7afc1eefd3061360121a2bf64ce4f.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev3-2026-12-03-pages.csv\"",
+      "body": "d3bed2ba2de550fb2d082f1def4b4845bb8148a1.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev3-2026-12-03-report.json\"",
+      "body": "eed599b5000da0cf0bcfe912834ee3390638b4b7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev3-2026-12-03-security.csv\"",
+      "body": "2e7533211733c24c637f361e698f94075ab2eb99.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev3-2026-12-03-seo.csv\"",
+      "body": "43c87ccf6e9c1c20062fa4fdcc7f4c58caaf8b58.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev3-2026-12-03-tech.csv\"",
+      "body": "97c1ae0f6191162ae730af950b9f94ead9200613.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "64b9c20ac7db582a75260bf8141344b0767f88df.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "dbed1555d933585187c24dacbf0fdaa0bf2ba520.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/pages/00c56e6a-2fd5-44d4-be5c-85775e450820",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "876f0a21a0bfd66d905d53379262473bba08c02f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/pages/2ad5cc63-21e2-42b3-a562-1e47266954a0",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "f69de1d7824642c7c3c146d5a586d6e7f87ff58d.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/pages/795bd7cf-dc7d-4994-b515-f67694a425eb",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ac95694ba971ef6eeb40c6e7f8f1356b77cbca42.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/pages/7bcdd8ba-b024-4f2c-9743-a4448f3f1e97",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c9616cf851419c8077ff3058055b1577bad7ac98.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/pages/f24c475b-06d7-424f-8a2e-aa642387fdf4",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ebb492b529114a13fc9778d6aedae15b2791a6b4.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "2fb686900711a223da8774786e613bffd7ff74a4.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "df143a3db00768850037c009e946b79536840d1f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "77fb8aa6914f31553d527d33cad69d8b04f497aa.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c5b8b557-7910-4b27-84f7-49df6d6f07e3/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "9d3bffea513a67e0e271c4ca521317d6dc888743.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e33fd9cc19b2e956d0fca302b4c23e7b9428eff1.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5d4a01d4dc6b273c842a9eabb00ccb802e1ff334.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev1-2026-10-23-issues.csv\"",
+      "body": "7d17c765acaa20b0ad9b31474012e2339c3b57a4.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev1-2026-10-23-pages.csv\"",
+      "body": "e877cc8d3ee9d3ebdedda40712cbf6de1fbeee90.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev1-2026-10-23-report.json\"",
+      "body": "cac414b4b8953479a5f3827f5ed58af19e7c173f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev1-2026-10-23-security.csv\"",
+      "body": "2d8da88b3f3a8562b94ac38a5f6908ce7f44bdc7.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev1-2026-10-23-seo.csv\"",
+      "body": "633e6c5cc5753cea436e761d03b1325bff223c24.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev1-2026-10-23-tech.csv\"",
+      "body": "1f22fecc76d2718578b8641dd2244f48432506c6.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c0b0e2682040a7e859e85ad578ca08e747d40934.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "cccfe243fd5ec4c0c5485521fc2373191b6996a0.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/pages/3ff20148-f440-4832-90b5-0ff77e039b10",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "3ccee55a12435de55120aba36080746b02051d3e.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/pages/49d3333d-a96e-4bcb-8393-fa989ba23add",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "fb0e3d77d1ad2eecf9390019fda7d3ce56af5a32.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/pages/67adc448-e91b-4f57-9c7a-bf69ad8b95b6",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "14f5fb65b611c302841581a3efeb3b09e3f5cb49.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/pages/ea2a7201-1169-4b79-9d3a-5259f21b82d1",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ccd877b300123042ed7e6e479ab909bedcb3a8e3.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "64094f37f31224fd05ab46258a68a25147f5074d.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ba1af9c5becd068e1badd2e874d5fc27dcb70897.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c55487f5b3bfa5f608ab08879f051a7ba75b0713.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/c8e5eec6-34dc-42bd-aab2-39538e3c33dc/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "8138cb55d91d650acb94eba95bbf30b3a4ccec31.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "67410c6edb8d4f076c09ac9ce531f7123c03324b.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/audit",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e47f5cf4b945e0ee15a878b859507cfe1a35111c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev3-2026-12-04-issues.csv\"",
+      "body": "4a385147996870eb6bcb75899e170329fa9ec732.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev3-2026-12-04-pages.csv\"",
+      "body": "c3876f09dac6a8bdaa402d0e222275237ab4299e.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev3-2026-12-04-report.json\"",
+      "body": "61a02a0b5938bdc8aa0dd7c3cbb0e341301fb8a1.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev3-2026-12-04-security.csv\"",
+      "body": "2d8da88b3f3a8562b94ac38a5f6908ce7f44bdc7.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev3-2026-12-04-seo.csv\"",
+      "body": "bba900d542a2ee9da0326e9b0e84b0cef5e95bce.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-horno-lucia.example-rev3-2026-12-04-tech.csv\"",
+      "body": "1f22fecc76d2718578b8641dd2244f48432506c6.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "7afb492bf62c56d894cce2f90b36828531735f28.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "4acc570330a1f863bdf2a2f89d6e314eba9744d7.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/pages/3c3fe6f6-7cde-4c8f-8d83-79115c10529f",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "023263fbe912e2d282f0db6a2cca68d464ddaa2c.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/pages/c7db827e-0764-4352-bb91-acf4a2cc7254",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "b6331b7b33aa0402a83308ac6df04f4d55b7fd44.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/pages/f6239b87-969c-4a5c-bee2-43c9b3f06450",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "3e91875ec5eb45f57a899321b3506c5756f11471.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/pages/fd3ba070-1583-4ff9-994d-1a0e3d2dee6f",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e00f6fcfb49ec002f46f8fe61e898b433c5f1f95.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "115357b686833e76aca6ddd0118c6a8349e1f0e8.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "d418f8dfe4522d0f04cbe9a134647986c4f77443.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "97a309776213e463eb3c7a2dd369f3e3d969056f.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/e541c302-f7a5-40ed-823e-e3f57ee9cdd8/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "008120e2beb3f88a86b04b48e900d61d8e29de10.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "8298365c5c71658abba595d435c2cb26ff08b496.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/audit",
+      "status": 404,
+      "contentType": "application/json; charset=utf-8",
+      "body": "1e1d9814d55d6ebc570e4715320dd24972f6e2ce.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/audit/sample-suggestion",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "3433094991e38673aa19588bdc89af51cdf10251.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/export/issues.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev2-2026-11-12-issues.csv\"",
+      "body": "bc1ceea6fbf2d27eb93a89eef08cdaa1c5c80e07.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/export/pages.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev2-2026-11-12-pages.csv\"",
+      "body": "40b3674c2c6f97b703a9d3fe6131a37c6f7b2026.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/export/report.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev2-2026-11-12-report.json\"",
+      "body": "a1f821042db2523f59b28b8a950db2e9860611b3.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/export/security.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev2-2026-11-12-security.csv\"",
+      "body": "4c9947984bbaf96855bd9cc837d0c83eaf3b951f.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/export/seo.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev2-2026-11-12-seo.csv\"",
+      "body": "43c87ccf6e9c1c20062fa4fdcc7f4c58caaf8b58.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/export/tech.csv",
+      "status": 200,
+      "contentType": "text/csv; charset=utf-8",
+      "contentDisposition": "attachment; filename=\"vado-club-remo-ribera-norte.example-rev2-2026-11-12-tech.csv\"",
+      "body": "22aaf10ffc04114ae94892848f46c20a3f2da4bc.csv"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/maintenance?lang=en",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "a0bb33af5bf8895ca8e6665d1773ff2f485e00cf.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/maintenance?lang=es",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "50da2ce4bdf8bbd308377cd51509013846b4d964.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/pages/16d4fd79-61d5-4477-acb2-b21ad6b8b1db",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "0b2c9007ef28ce5f23bdc3916e6bd400f74f7948.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/pages/81306891-cddf-41ca-85e0-13fa807b423c",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "45c6e4e7774501bb434355d5d0671926581e8955.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/pages/8cb9a7b9-487f-4481-ac0e-e422cadd301c",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "70352767f2716943c40940f1585489e883434b5a.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/pages/cb39264e-9c13-41dd-8ee1-12d9addbc290",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "e8670686c246248890a3e2fd023c669816d272a3.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/pages/f06b2053-d439-47b0-9788-f6784f441767",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "c8401a588a5576f0219855ee5da96e7d3a3de973.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/report",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "ef5ac37217320fef17b36292fab17dad3599850d.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/security",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "d735782df83a8c7ec9152af598363e1d1b0951ef.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/seo",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "6b25b067b72182a440063222275de1c8fe68869d.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/orgs/30c2049c-0482-4c7e-b4b4-888017f065c9/scans/f5ed8fb6-c3a7-4f4a-92ad-c919d2d7f1eb/tech",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "9361427424899349d19d2640b1a7a19c2afe5c7e.json"
+    },
+    {
+      "method": "GET",
+      "url": "/api/v1/scan-limits",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "body": "5d7058741106711f66c2b2742b23f0ec3ae3c390.json"
+    }
+  ]
+}

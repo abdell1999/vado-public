@@ -1,0 +1,9 @@
+page_url,page_title,check,severity,evidence
+http://arcos-consultores.example/,Operations and supply chain consulting for manufacturers | Arcos Consultores,TITLE_LENGTH,low,76 characters
+http://arcos-consultores.example/services/,"Services: operations diagnostics, inventory and S&OP | Arcos Consultores",TITLE_LENGTH,low,72 characters
+http://arcos-consultores.example/case-studies/,Case studies: results for manufacturing clients | Arcos Consultores,TITLE_LENGTH,low,67 characters
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,A 20-point supply chain audit checklist | Arcos Consultores,CANONICAL_MISSING,low,
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,A 20-point supply chain audit checklist | Arcos Consultores,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/about/,About us: a small team of former plant managers | Arcos Consultores,TITLE_LENGTH,low,67 characters
+http://arcos-consultores.example/contact/,Contact Arcos Consultores,DESCRIPTION_MISSING,medium,
+http://arcos-consultores.example/contact/,Contact Arcos Consultores,OPEN_GRAPH_MISSING,low,og:description

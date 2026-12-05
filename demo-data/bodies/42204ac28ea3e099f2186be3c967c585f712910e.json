@@ -1,0 +1,25 @@
+{
+  "schedule": {
+    "projectId": "503101ee-70a0-489e-b1a9-873fe1aac395",
+    "mode": "LINKS",
+    "url": "http://club-remo-ribera-norte.example",
+    "urls": [],
+    "maxPages": null,
+    "frequency": "WEEKLY",
+    "hour": 6,
+    "dayOfWeek": 1,
+    "dayOfMonth": null,
+    "timeZone": "Europe/Madrid",
+    "enabled": true,
+    "pausedReason": null,
+    "nextRunAt": "2026-12-07T05:00:00.000Z",
+    "lastRunAt": null,
+    "owner": {
+      "id": "851e537e-359b-441c-90ed-e4da5fdcf189",
+      "name": "Ada Admin"
+    },
+    "lastRun": null,
+    "mySubscription": null
+  },
+  "emailEnabled": true
+}

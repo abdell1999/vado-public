@@ -1,0 +1,5 @@
+page_url,page_title,check,severity,evidence
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,A 20-point supply chain audit checklist | Arcos,CANONICAL_MISSING,low,
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,A 20-point supply chain audit checklist | Arcos,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/contact/,Contact Arcos Consultores,DESCRIPTION_MISSING,medium,
+http://arcos-consultores.example/contact/,Contact Arcos Consultores,OPEN_GRAPH_MISSING,low,og:description

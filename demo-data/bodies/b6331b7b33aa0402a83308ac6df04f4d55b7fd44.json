@@ -1,0 +1,214 @@
+{
+  "id": "c7db827e-0764-4352-bb91-acf4a2cc7254",
+  "scanId": "e541c302-f7a5-40ed-823e-e3f57ee9cdd8",
+  "url": "http://horno-lucia.example/productos/",
+  "depth": 1,
+  "position": 1,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 92,
+  "pageTitle": "Productos y precios · Horno Lucía",
+  "source": "WORKER",
+  "durationMs": 1517,
+  "readingEase": null,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Productos y precios",
+        "level": 1
+      },
+      {
+        "text": "Panes",
+        "level": 2
+      },
+      {
+        "text": "Hogaza de centeno",
+        "level": 3
+      },
+      {
+        "text": "Barra de masa madre",
+        "level": 3
+      },
+      {
+        "text": "Pan de pueblo",
+        "level": 3
+      },
+      {
+        "text": "Bollería",
+        "level": 2
+      },
+      {
+        "text": "Cruasán de mantequilla",
+        "level": 3
+      },
+      {
+        "text": "Magdalenas de aceite (6 u.)",
+        "level": 3
+      },
+      {
+        "text": "Dulces por encargo",
+        "level": 2
+      },
+      {
+        "text": "Roscón de Reyes",
+        "level": 3
+      },
+      {
+        "text": "Tarta de Santiago",
+        "level": 3
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "region",
+        "label": "Panes"
+      },
+      {
+        "role": "region",
+        "label": "Bollería"
+      },
+      {
+        "role": "region",
+        "label": "Dulces por encargo"
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": "TOO_SHORT",
+    "band": null,
+    "lang": "es",
+    "score": null,
+    "words": 86,
+    "formula": "szigriszt-pazos",
+    "sentences": 16,
+    "syllables": 177,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://horno-lucia.example/productos/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:description"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "f37ca149-86fb-4894-acd5-4874dc074d09",
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag244",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "id": "b272bb3e-259d-45c1-8724-4278a51d2def",
+          "html": "<a href=\"/contacto/#pedido\" class=\"carrito\">",
+          "target": [
+            ".carrito"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

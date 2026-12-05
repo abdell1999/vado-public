@@ -1,0 +1,7 @@
+page_url,page_title,check,severity,evidence
+http://club-remo-ribera-norte.example/,Club de Remo Ribera Norte – Remo en el río desde 1987,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://club-remo-ribera-norte.example/escuela-de-remo/,Escuela de remo – Club de Remo Ribera Norte,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://club-remo-ribera-norte.example/eventos/,Calendario – Club de Remo Ribera Norte,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://club-remo-ribera-norte.example/contacto/,Contacto – Club de Remo Ribera Norte,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/,Regata de otoño: cuatro medallas para la cantera – Club de Remo Ribera Norte,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/,Regata de otoño: cuatro medallas para la cantera – Club de Remo Ribera Norte,TITLE_LENGTH,low,76 characters

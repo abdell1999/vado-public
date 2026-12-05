@@ -1,0 +1,6 @@
+url,title,status,reason,score,failing_rules,reading_ease,reading_band,words,structure_issues,depth,source,security_high,security_medium,security_low,revision
+http://club-remo-ribera-norte.example/,Club de Remo Ribera Norte – Remo en el río desde 1987,COMPLETED,,69,3,73,easy,103,,0,WORKER,1,2,2,1
+http://club-remo-ribera-norte.example/escuela-de-remo/,Escuela de remo – Club de Remo Ribera Norte,COMPLETED,,100,0,,,90,,1,WORKER,1,2,2,1
+http://club-remo-ribera-norte.example/eventos/,Calendario – Club de Remo Ribera Norte,COMPLETED,,89,2,,,66,SKIPPED_LEVEL,1,WORKER,1,2,2,1
+http://club-remo-ribera-norte.example/contacto/,Contacto – Club de Remo Ribera Norte,COMPLETED,,85,1,,,68,,1,WORKER,1,2,2,1
+http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/,Regata de otoño: cuatro medallas para la cantera – Club de Remo Ribera Norte,COMPLETED,,92,1,68,easy,136,,1,WORKER,1,2,2,1

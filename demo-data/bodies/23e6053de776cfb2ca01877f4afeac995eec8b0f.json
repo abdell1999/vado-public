@@ -1,0 +1,25 @@
+{
+  "schedule": {
+    "projectId": "01e85d5f-8182-4b42-b829-9d052d4954fe",
+    "mode": "LINKS",
+    "url": "http://arcos-consultores.example",
+    "urls": [],
+    "maxPages": null,
+    "frequency": "MONTHLY",
+    "hour": 7,
+    "dayOfWeek": null,
+    "dayOfMonth": 1,
+    "timeZone": "Europe/Madrid",
+    "enabled": true,
+    "pausedReason": null,
+    "nextRunAt": "2027-01-01T06:00:00.000Z",
+    "lastRunAt": null,
+    "owner": {
+      "id": "851e537e-359b-441c-90ed-e4da5fdcf189",
+      "name": "Ada Admin"
+    },
+    "lastRun": null,
+    "mySubscription": null
+  },
+  "emailEnabled": true
+}

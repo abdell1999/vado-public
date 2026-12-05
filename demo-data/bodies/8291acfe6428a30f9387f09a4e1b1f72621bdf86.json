@@ -1,0 +1,130 @@
+{
+  "id": "aa6e1675-68da-4f2a-8f17-846d01910fef",
+  "projectId": "7b539406-d074-4863-97f5-c29538f3ec07",
+  "revision": 2,
+  "url": "http://horno-lucia.example/",
+  "mode": "LINKS",
+  "maxPages": 10,
+  "maxDepth": 2,
+  "status": "COMPLETED",
+  "score": 78,
+  "failingRules": {
+    "critical": 1,
+    "serious": 4,
+    "moderate": 1,
+    "minor": 0
+  },
+  "previousComparableScore": 81,
+  "previousComparableRevision": 1,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "axeVersion": "4.13.0",
+  "durationMs": 6327,
+  "createdAt": "2026-11-13T20:29:43.717Z",
+  "startedAt": "2026-11-13T20:29:44.803Z",
+  "completedAt": "2026-11-13T20:29:51.130Z",
+  "resultsAt": "2026-11-13T20:29:51.130Z",
+  "pages": [
+    {
+      "id": "2d1d78d1-6380-40c0-8bb6-cdd2529910b5",
+      "url": "http://horno-lucia.example/",
+      "depth": 0,
+      "position": 0,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 81,
+      "pageTitle": "Horno Lucía · Pan de masa madre y bollería en tu barrio",
+      "source": "WORKER",
+      "violationsCount": 3,
+      "readingEase": 75,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 2
+      }
+    },
+    {
+      "id": "851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+      "url": "http://horno-lucia.example/productos/",
+      "depth": 1,
+      "position": 1,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 84,
+      "pageTitle": "Productos y precios · Horno Lucía",
+      "source": "WORKER",
+      "violationsCount": 2,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 2
+      }
+    },
+    {
+      "id": "e4068b63-241f-4f6b-b4fa-97372634e535",
+      "url": "http://horno-lucia.example/contacto/",
+      "depth": 1,
+      "position": 2,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 69,
+      "pageTitle": "Encargos y contacto · Horno Lucía",
+      "source": "WORKER",
+      "violationsCount": 3,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 1,
+        "low": 2
+      }
+    },
+    {
+      "id": "b5569853-09f3-431a-9448-e58ef48068fe",
+      "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+      "depth": 1,
+      "position": 3,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 77,
+      "pageTitle": "Hogaza de centeno integral · Horno Lucía",
+      "source": "WORKER",
+      "violationsCount": 2,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 1,
+        "low": 1
+      }
+    }
+  ]
+}

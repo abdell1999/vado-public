@@ -1,0 +1,2 @@
+page_url,page_title,rule_id,impact,rule,wcag,elements,state,help_url,revision
+http://club-remo-ribera-norte.example/eventos/,Calendario – Club de Remo Ribera Norte,color-contrast,serious,Elements must meet minimum color contrast ratio thresholds,1.4.3,4,STILL,https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI,3

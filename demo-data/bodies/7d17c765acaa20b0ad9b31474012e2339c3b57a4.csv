@@ -1,0 +1,8 @@
+page_url,page_title,rule_id,impact,rule,wcag,elements,state,help_url,revision
+http://horno-lucia.example/,Horno Lucía · Pan de masa madre y bollería en tu barrio,image-alt,critical,Images must have alternative text,1.1.1,1,,https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI,1
+http://horno-lucia.example/,Horno Lucía · Pan de masa madre y bollería en tu barrio,color-contrast,serious,Elements must meet minimum color contrast ratio thresholds,1.4.3,2,,https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI,1
+http://horno-lucia.example/productos/,Productos y precios · Horno Lucía,link-name,serious,Links must have discernible text,2.4.4 4.1.2,1,,https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI,1
+http://horno-lucia.example/contacto/,Encargos y contacto · Horno Lucía,label,critical,Form elements must have labels,4.1.2,1,,https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI,1
+http://horno-lucia.example/contacto/,Encargos y contacto · Horno Lucía,html-has-lang,serious,<html> element must have a lang attribute,3.1.1,1,,https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=axeAPI,1
+http://horno-lucia.example/productos/hogaza-de-centeno/,Hogaza de centeno integral · Horno Lucía,label,critical,Form elements must have labels,4.1.2,1,,https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI,1
+http://horno-lucia.example/productos/hogaza-de-centeno/,Hogaza de centeno integral · Horno Lucía,color-contrast,serious,Elements must meet minimum color contrast ratio thresholds,1.4.3,1,,https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI,1

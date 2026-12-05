@@ -1,0 +1,10 @@
+page_url,page_title,check,severity,evidence
+http://horno-lucia.example/,Horno Lucía · Pan de masa madre y bollería en tu barrio,DESCRIPTION_LENGTH,low,23 characters
+http://horno-lucia.example/,Horno Lucía · Pan de masa madre y bollería en tu barrio,OPEN_GRAPH_MISSING,low,og:description
+http://horno-lucia.example/productos/,Productos y precios · Horno Lucía,DESCRIPTION_LENGTH,low,23 characters
+http://horno-lucia.example/productos/,Productos y precios · Horno Lucía,OPEN_GRAPH_MISSING,low,og:description
+http://horno-lucia.example/contacto/,Encargos y contacto · Horno Lucía,LANG_MISSING,medium,
+http://horno-lucia.example/contacto/,Encargos y contacto · Horno Lucía,DESCRIPTION_LENGTH,low,8 characters
+http://horno-lucia.example/contacto/,Encargos y contacto · Horno Lucía,OPEN_GRAPH_MISSING,low,og:description
+http://horno-lucia.example/productos/hogaza-de-centeno/,Hogaza de centeno integral · Horno Lucía,DESCRIPTION_MISSING,medium,
+http://horno-lucia.example/productos/hogaza-de-centeno/,Hogaza de centeno integral · Horno Lucía,OPEN_GRAPH_MISSING,low,og:description

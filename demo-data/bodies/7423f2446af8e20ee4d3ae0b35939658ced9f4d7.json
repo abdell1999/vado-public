@@ -1,0 +1,307 @@
+{
+  "id": "df336cdf-743a-419f-9e86-f22279517ff7",
+  "scanId": "9b788184-b39d-46bd-b1de-a4094560d5fc",
+  "url": "http://arcos-consultores.example/contact/",
+  "depth": 1,
+  "position": 5,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 61,
+  "pageTitle": "Contact Arcos Consultores",
+  "source": "WORKER",
+  "durationMs": 1925,
+  "readingEase": null,
+  "securityCounts": {
+    "high": 1,
+    "medium": 1,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 1,
+    "low": 1
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Contact",
+        "level": 1
+      },
+      {
+        "text": "Or book a call directly",
+        "level": 2
+      },
+      {
+        "text": "Where we are",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Main"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": "TOO_SHORT",
+    "band": null,
+    "lang": "en",
+    "score": null,
+    "words": 60,
+    "formula": "flesch",
+    "sentences": 10,
+    "syllables": 82,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://arcos-consultores.example/contact/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "CSP_UNSAFE",
+      "evidence": [
+        "script-src 'self' 'unsafe-inline'"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "DESCRIPTION_MISSING",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:description"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "725d8fa1-5643-47c1-8a74-d4a78eaef234",
+      "ruleId": "label",
+      "impact": "critical",
+      "help": "Form elements must have labels",
+      "description": "Ensure every form element has a label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "id": "7b9cb3fb-0745-4ac6-a367-866977aed6ee",
+          "html": "<input name=\"phone\" type=\"tel\" autocomplete=\"tel\">",
+          "target": [
+            "input[name=\"phone\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "implicit-label",
+                "data": null,
+                "message": "Element does not have an implicit (wrapped) <label>"
+              },
+              {
+                "id": "explicit-label",
+                "data": null,
+                "message": "Element does not have an explicit <label>"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "non-empty-placeholder",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no placeholder attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "d6d1e9ac-d02b-4060-810e-5e513b032cff",
+      "ruleId": "aria-dialog-name",
+      "impact": "serious",
+      "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+      "description": "Ensure every ARIA dialog and alertdialog node has an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/aria-dialog-name?application=axeAPI",
+      "wcagTags": [],
+      "nodes": [
+        {
+          "id": "a1fb99b2-960f-491b-978d-a8c38d229754",
+          "html": "<div class=\"cookie-banner\" role=\"dialog\">\n    <p>We use one first-party cookie to count returning visitors. No advertising, no third parties.</p>\n    <button type=\"button\">OK</button>\n  </div>",
+          "target": [
+            ".cookie-banner"
+          ],
+          "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "8b5f65c0-fca9-48fc-ab9a-5e15405070d4",
+      "ruleId": "autocomplete-valid",
+      "impact": "serious",
+      "help": "autocomplete attribute must be used correctly",
+      "description": "Ensure the autocomplete attribute is correct and suitable for the form field",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/autocomplete-valid?application=axeAPI",
+      "wcagTags": [
+        "wcag21aa",
+        "wcag135"
+      ],
+      "nodes": [
+        {
+          "id": "0c341999-30aa-4bb4-8ca9-ffc3eac1f81c",
+          "html": "<input id=\"email\" name=\"email\" type=\"email\" autocomplete=\"work-mail\">",
+          "target": [
+            "#email"
+          ],
+          "failureSummary": "Fix all of the following:\n  the autocomplete attribute is incorrectly formatted",
+          "checks": {
+            "all": [
+              {
+                "id": "autocomplete-valid",
+                "data": null,
+                "message": "the autocomplete attribute is incorrectly formatted"
+              }
+            ],
+            "any": [],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "93daeb67-690a-4d4f-ab07-9cdff637528f",
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "help": "Frames must have an accessible name",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "id": "f88ba15f-f764-48d2-8c01-87cbee0a8fbd",
+          "html": "<iframe class=\"booking\" src=\"/booking/embed.html\"></iframe>",
+          "target": [
+            "iframe"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": "851ef87b-574c-42e3-a2ee-902b8e1a9c0e",
+  "scanId": "aa6e1675-68da-4f2a-8f17-846d01910fef",
+  "url": "http://horno-lucia.example/productos/",
+  "depth": 1,
+  "position": 1,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 84,
+  "pageTitle": "Productos y precios · Horno Lucía",
+  "source": "WORKER",
+  "durationMs": 1564,
+  "readingEase": null,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 2
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Productos y precios",
+        "level": 1
+      },
+      {
+        "text": "Panes",
+        "level": 2
+      },
+      {
+        "text": "Hogaza de centeno",
+        "level": 3
+      },
+      {
+        "text": "Barra de masa madre",
+        "level": 3
+      },
+      {
+        "text": "Pan de pueblo",
+        "level": 3
+      },
+      {
+        "text": "Bollería",
+        "level": 2
+      },
+      {
+        "text": "Cruasán de mantequilla",
+        "level": 3
+      },
+      {
+        "text": "Magdalenas de aceite (6 u.)",
+        "level": 3
+      },
+      {
+        "text": "Dulces por encargo",
+        "level": 2
+      },
+      {
+        "text": "Roscón de Reyes",
+        "level": 3
+      },
+      {
+        "text": "Tarta de Santiago",
+        "level": 3
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "region",
+        "label": "Panes"
+      },
+      {
+        "role": "region",
+        "label": "Bollería"
+      },
+      {
+        "role": "region",
+        "label": "Dulces por encargo"
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": "TOO_SHORT",
+    "band": null,
+    "lang": "es",
+    "score": null,
+    "words": 86,
+    "formula": "szigriszt-pazos",
+    "sentences": 16,
+    "syllables": 177,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://horno-lucia.example/productos/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "DESCRIPTION_LENGTH",
+      "evidence": [
+        "23 characters"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:description"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "c9d4e18f-10c8-4b39-bd74-3a34c182751a",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "aef90c82-7600-4dda-8119-d585e8b307be",
+          "html": "<p class=\"navidad\"><strong>Novedad de Navidad:</strong> polvorones de almendra y turrón blando de la casa, solo por encargo.</p>",
+          "target": [
+            ".navidad"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#d4a017",
+                  "fgColor": "#ffffff",
+                  "fontSize": "12.8pt (17px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.37,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "08d05307-1c80-4ad6-9a82-b54ee0d4598b",
+          "html": "<strong>Novedad de Navidad:</strong>",
+          "target": [
+            ".navidad > strong"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#d4a017",
+                  "fgColor": "#ffffff",
+                  "fontSize": "12.8pt (17px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 2.37,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "28faa591-49c9-4a25-8d56-de70a4f3b841",
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag244",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "id": "d3301fb6-b826-4594-8127-8582e2922969",
+          "html": "<a href=\"/contacto/#pedido\" class=\"carrito\">",
+          "target": [
+            ".carrito"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-visible-text",
+                "data": null,
+                "message": "Element does not have text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": [
+              {
+                "id": "focusable-no-name",
+                "data": null,
+                "message": "Element is in tab order and does not have accessible text"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

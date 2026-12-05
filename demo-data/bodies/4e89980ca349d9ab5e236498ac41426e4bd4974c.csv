@@ -1,0 +1,21 @@
+page_url,page_title,check,severity,evidence
+http://arcos-consultores.example/,Arcos Consultores | Operations consulting,CANONICAL_MISSING,low,
+http://arcos-consultores.example/,Arcos Consultores | Operations consulting,DESCRIPTION_LENGTH,low,42 characters
+http://arcos-consultores.example/,Arcos Consultores | Operations consulting,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/services/,Arcos Consultores,CANONICAL_MISSING,low,
+http://arcos-consultores.example/services/,Arcos Consultores,DESCRIPTION_LENGTH,low,42 characters
+http://arcos-consultores.example/services/,Arcos Consultores,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/case-studies/,Arcos Consultores,DESCRIPTION_MISSING,medium,
+http://arcos-consultores.example/case-studies/,Arcos Consultores,CANONICAL_MISSING,low,
+http://arcos-consultores.example/case-studies/,Arcos Consultores,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,Supply chain audit checklist,CANONICAL_MISSING,low,
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,Supply chain audit checklist,DESCRIPTION_LENGTH,low,43 characters
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,Supply chain audit checklist,H1_MULTIPLE,low,2 h1 elements
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,Supply chain audit checklist,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/about/,Arcos Consultores,CANONICAL_MISSING,low,
+http://arcos-consultores.example/about/,Arcos Consultores,DESCRIPTION_LENGTH,low,42 characters
+http://arcos-consultores.example/about/,Arcos Consultores,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/contact/,Contact,DESCRIPTION_MISSING,medium,
+http://arcos-consultores.example/contact/,Contact,CANONICAL_MISSING,low,
+http://arcos-consultores.example/contact/,Contact,OPEN_GRAPH_MISSING,low,og:title | og:description | og:image
+http://arcos-consultores.example/contact/,Contact,TITLE_LENGTH,low,7 characters

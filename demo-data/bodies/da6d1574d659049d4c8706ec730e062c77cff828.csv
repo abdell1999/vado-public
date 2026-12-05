@@ -1,0 +1,8 @@
+url,title,status,reason,score,failing_rules,reading_ease,reading_band,words,structure_issues,depth,source,security_high,security_medium,security_low,revision
+http://arcos-consultores.example/,Operations and supply chain consulting for manufacturers | Arcos Consultores,COMPLETED,,69,3,72,easy,124,,0,WORKER,1,1,2,2
+http://arcos-consultores.example/services/,"Services: operations diagnostics, inventory and S&OP | Arcos Consultores",COMPLETED,,84,2,70,easy,101,,1,WORKER,1,1,2,2
+http://arcos-consultores.example/case-studies/,Case studies: results for manufacturing clients | Arcos Consultores,COMPLETED,,84,2,73,easy,115,,1,WORKER,1,1,2,2
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,A 20-point supply chain audit checklist | Arcos Consultores,COMPLETED,,84,2,80,easy,282,,1,WORKER,1,1,2,2
+http://arcos-consultores.example/about/,About us: a small team of former plant managers | Arcos Consultores,COMPLETED,,84,2,,,56,,1,WORKER,1,1,2,2
+http://arcos-consultores.example/contact/,Contact Arcos Consultores,COMPLETED,,61,4,,,60,,1,WORKER,1,1,2,2
+http://arcos-consultores.example/downloads/arcos-capabilities-2026.pdf,,SKIPPED,NOT_HTML,,0,,,,,2,WORKER,,,,2

@@ -1,0 +1,23 @@
+{
+  "id": "503101ee-70a0-489e-b1a9-873fe1aac395",
+  "orgId": "30c2049c-0482-4c7e-b4b4-888017f065c9",
+  "name": "Club de Remo Ribera Norte",
+  "baseUrl": "http://club-remo-ribera-norte.example",
+  "createdAt": "2026-10-20T13:29:35.569Z",
+  "lastScan": {
+    "id": "c5b8b557-7910-4b27-84f7-49df6d6f07e3",
+    "revision": 3,
+    "score": 98,
+    "completedAt": "2026-12-03T13:30:08.792Z",
+    "resultsAt": "2026-12-03T13:30:08.792Z",
+    "failingRules": {
+      "critical": 0,
+      "serious": 1,
+      "moderate": 0,
+      "minor": 0
+    },
+    "pagesCompleted": 5,
+    "pagesTotal": 5,
+    "previousScore": 80
+  }
+}

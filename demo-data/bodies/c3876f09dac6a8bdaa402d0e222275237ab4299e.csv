@@ -1,0 +1,5 @@
+url,title,status,reason,score,failing_rules,reading_ease,reading_band,words,structure_issues,depth,source,security_high,security_medium,security_low,revision
+http://horno-lucia.example/,Horno Lucía · Pan de masa madre y bollería en tu barrio,COMPLETED,,92,1,75,easy,135,,0,WORKER,1,2,2,3
+http://horno-lucia.example/productos/,Productos y precios · Horno Lucía,COMPLETED,,92,1,,,86,,1,WORKER,1,2,2,3
+http://horno-lucia.example/contacto/,Encargos y contacto · Horno Lucía,COMPLETED,,100,0,,,78,,1,WORKER,1,2,2,3
+http://horno-lucia.example/productos/hogaza-de-centeno/,Hogaza de centeno integral · Horno Lucía,COMPLETED,,100,0,,,88,,1,WORKER,1,2,2,3

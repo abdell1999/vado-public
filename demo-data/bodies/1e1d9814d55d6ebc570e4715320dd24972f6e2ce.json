@@ -1,0 +1,5 @@
+{
+  "statusCode": 404,
+  "code": "AUDIT_NOT_FOUND",
+  "message": "Audit not found."
+}

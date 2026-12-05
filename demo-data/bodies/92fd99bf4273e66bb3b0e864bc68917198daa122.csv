@@ -1,0 +1,8 @@
+url,title,status,reason,score,failing_rules,reading_ease,reading_band,words,structure_issues,depth,source,security_high,security_medium,security_low,revision
+http://arcos-consultores.example/,Arcos Consultores | Operations consulting,COMPLETED,,62,3,72,easy,124,,0,WORKER,1,2,3,1
+http://arcos-consultores.example/services/,Arcos Consultores,COMPLETED,,74,3,70,easy,101,SKIPPED_LEVEL,1,WORKER,1,2,3,1
+http://arcos-consultores.example/case-studies/,Arcos Consultores,COMPLETED,,77,2,73,easy,115,,1,WORKER,1,2,3,1
+http://arcos-consultores.example/insights/supply-chain-audit-checklist/,Supply chain audit checklist,COMPLETED,,77,2,80,easy,282,MULTIPLE_H1,1,WORKER,1,2,3,1
+http://arcos-consultores.example/about/,Arcos Consultores,COMPLETED,,77,2,,,56,,1,WORKER,1,2,3,1
+http://arcos-consultores.example/contact/,Contact,COMPLETED,,62,3,,,60,,1,WORKER,1,2,3,1
+http://arcos-consultores.example/downloads/arcos-capabilities-2026.pdf,,SKIPPED,NOT_HTML,,0,,,,,2,WORKER,,,,1

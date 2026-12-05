@@ -1,0 +1,155 @@
+{
+  "id": "c5b8b557-7910-4b27-84f7-49df6d6f07e3",
+  "projectId": "503101ee-70a0-489e-b1a9-873fe1aac395",
+  "revision": 3,
+  "url": "http://club-remo-ribera-norte.example/",
+  "mode": "LINKS",
+  "maxPages": 10,
+  "maxDepth": 2,
+  "status": "COMPLETED",
+  "score": 98,
+  "failingRules": {
+    "critical": 0,
+    "serious": 1,
+    "moderate": 0,
+    "minor": 0
+  },
+  "previousComparableScore": 80,
+  "previousComparableRevision": 2,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "axeVersion": "4.13.0",
+  "durationMs": 7842,
+  "createdAt": "2026-12-03T13:29:59.924Z",
+  "startedAt": "2026-12-03T13:30:00.950Z",
+  "completedAt": "2026-12-03T13:30:08.792Z",
+  "resultsAt": "2026-12-03T13:30:08.792Z",
+  "pages": [
+    {
+      "id": "f24c475b-06d7-424f-8a2e-aa642387fdf4",
+      "url": "http://club-remo-ribera-norte.example/",
+      "depth": 0,
+      "position": 0,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 100,
+      "pageTitle": "Club de Remo Ribera Norte – Remo en el río desde 1987",
+      "source": "WORKER",
+      "violationsCount": 0,
+      "readingEase": 73,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      }
+    },
+    {
+      "id": "00c56e6a-2fd5-44d4-be5c-85775e450820",
+      "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+      "depth": 1,
+      "position": 1,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 100,
+      "pageTitle": "Escuela de remo – Club de Remo Ribera Norte",
+      "source": "WORKER",
+      "violationsCount": 0,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      }
+    },
+    {
+      "id": "2ad5cc63-21e2-42b3-a562-1e47266954a0",
+      "url": "http://club-remo-ribera-norte.example/eventos/",
+      "depth": 1,
+      "position": 2,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 92,
+      "pageTitle": "Calendario – Club de Remo Ribera Norte",
+      "source": "WORKER",
+      "violationsCount": 1,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      }
+    },
+    {
+      "id": "7bcdd8ba-b024-4f2c-9743-a4448f3f1e97",
+      "url": "http://club-remo-ribera-norte.example/contacto/",
+      "depth": 1,
+      "position": 3,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 100,
+      "pageTitle": "Contacto – Club de Remo Ribera Norte",
+      "source": "WORKER",
+      "violationsCount": 0,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      }
+    },
+    {
+      "id": "795bd7cf-dc7d-4994-b515-f67694a425eb",
+      "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+      "depth": 1,
+      "position": 4,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 100,
+      "pageTitle": "Regata de otoño: cuatro medallas para la cantera – Club de Remo Ribera Norte",
+      "source": "WORKER",
+      "violationsCount": 0,
+      "readingEase": 68,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 2
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 2
+      }
+    }
+  ]
+}

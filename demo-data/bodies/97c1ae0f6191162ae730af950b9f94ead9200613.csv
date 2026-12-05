@@ -1,0 +1,10 @@
+kind,category,name,slug,version,confidence,latest,status,vulnerabilities,record_url,copyright,license_url
+core,cms,WordPress,wordpress,7.0.9,confirmed,7.1.5,OUTDATED,0,,,
+theme,,Remo Ribera Norte,remo-ribera-norte,1.5.1,confirmed,,NO_DATA,0,,,
+theme,,Astra,astra,4.12.3,confirmed,4.14.3,OUTDATED,3,https://www.wordfence.com/threat-intel/vulnerabilities/id/a81b1d68-022d-4513-ba62-fb353d0147af?source=api-prod https://www.wordfence.com/threat-intel/vulnerabilities/id/4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b?source=api-prod https://www.wordfence.com/threat-intel/vulnerabilities/id/acf2906b-1ee5-4272-bf6d-36a02023f658?source=api-prod,Copyright 2012-2026 Defiant Inc. · Copyright 1999-2026 The MITRE Corporation,https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/ · https://www.cve.org/Legal/TermsOfUse
+plugin,,Contact Form 7,contact-form-7,6.2.5,probable,6.2.6,OUTDATED,0,,,
+plugin,,Smash Balloon Social Photo Feed – Easy Social Feeds Plugin,instagram-feed,6.11.4,probable,6.17.2,OUTDATED,0,,,
+plugin,,Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery,modula-best-grid-gallery,3.0.18,probable,3.0.22,OUTDATED,0,,,
+plugin,,The Events Calendar,the-events-calendar,6.18.4.1,probable,6.18.5.1,OUTDATED,0,,,
+technology,cms,WordPress,wordpress,7.0.9,,,,,,,
+technology,forms,Contact Form 7,contact-form-7,,,,,,,,
