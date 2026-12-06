@@ -1,0 +1,37 @@
+{
+  "scanId": "cccf6977-242f-4da4-9fdc-9ee6a9fa41ca",
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "groups": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "0caa5f2d-c93d-4347-8607-4bfb9b2bc549",
+          "url": "http://horno-lucia.example/"
+        },
+        {
+          "pageId": "105f4703-fec7-41fc-ad21-8019475037ac",
+          "url": "http://horno-lucia.example/productos/"
+        },
+        {
+          "pageId": "2e4528de-5605-438b-8a6c-84bf3cd15693",
+          "url": "http://horno-lucia.example/contacto/"
+        },
+        {
+          "pageId": "dc291d1c-8a75-48f0-82ae-89033a2b59f4",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/"
+        }
+      ],
+      "evidence": [
+        "og:description"
+      ],
+      "morePages": 0
+    }
+  ],
+  "pagesChecked": 4
+}

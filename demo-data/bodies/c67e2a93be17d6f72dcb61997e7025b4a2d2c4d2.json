@@ -1,0 +1,333 @@
+{
+  "id": "1d698133-b33a-4911-928b-8b29335d9383",
+  "scanId": "f9a094e6-49c4-469e-b6aa-5d62d7a2db22",
+  "url": "http://arcos-consultores.example/",
+  "depth": 0,
+  "position": 0,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 77,
+  "pageTitle": "Operations consulting for manufacturers | Arcos Consultores",
+  "source": "WORKER",
+  "durationMs": 2001,
+  "readingEase": 72,
+  "securityCounts": {
+    "high": 1,
+    "medium": 1,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Shorter lead times. Leaner stock. Reports people trust.",
+        "level": 1
+      },
+      {
+        "text": "Who we work with",
+        "level": 2
+      },
+      {
+        "text": "What a project looks like",
+        "level": 2
+      },
+      {
+        "text": "Two-week diagnostic",
+        "level": 3
+      },
+      {
+        "text": "Fixed-scope delivery",
+        "level": 3
+      },
+      {
+        "text": "Hand-over",
+        "level": 3
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Main"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "en",
+    "score": 72,
+    "words": 124,
+    "formula": "flesch",
+    "sentences": 13,
+    "syllables": 184,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://arcos-consultores.example/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "CSP_UNSAFE",
+      "evidence": [
+        "script-src 'self' 'unsafe-inline'"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [],
+  "violations": [
+    {
+      "id": "50a436f0-4a3a-40c7-8909-5ee71bff3296",
+      "ruleId": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag111"
+      ],
+      "nodes": [
+        {
+          "id": "48b92352-d373-4999-b779-983459c2e965",
+          "html": "<img src=\"/img/sectors/packaging.svg\" width=\"120\" height=\"60\">",
+          "target": [
+            "img[src$=\"packaging.svg\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "7b349142-cba1-4ab8-acc1-9721e7963155",
+          "html": "<img src=\"/img/sectors/food.svg\" width=\"120\" height=\"60\">",
+          "target": [
+            "img[src$=\"food.svg\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "8fa40c7d-0925-49d9-a279-6ae810d43481",
+          "html": "<img src=\"/img/sectors/automotive.svg\" width=\"120\" height=\"60\">",
+          "target": [
+            "img[src$=\"automotive.svg\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "2ab94305-292d-4147-8daa-73e88e60d258",
+          "html": "<img src=\"/img/sectors/ceramics.svg\" width=\"120\" height=\"60\">",
+          "target": [
+            "img[src$=\"ceramics.svg\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "has-alt",
+                "data": null,
+                "message": "Element does not have an alt attribute"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "12000a07-4a73-432d-bcf6-bd125fc854b4",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "1655cdfa-4a06-403a-b6cf-ec09c4ceee70",
+          "html": "<p class=\"lede-soft\">We are a team of former plant and supply chain managers. We help manufacturers with 50 to 1,000 employees fix the operational problems that quietly eat their margins.</p>",
+          "target": [
+            ".lede-soft"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.09 (foreground color: #a9b0ba, background color: #fbfaf7, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#fbfaf7",
+                  "fgColor": "#a9b0ba",
+                  "fontSize": "15.0pt (20px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.09,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.09 (foreground color: #a9b0ba, background color: #fbfaf7, font size: 15.0pt (20px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

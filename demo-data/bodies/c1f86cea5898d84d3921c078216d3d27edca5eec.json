@@ -1,0 +1,200 @@
+{
+  "id": "7cbd56f6-642e-4b50-ae1d-23e7beffc3a0",
+  "scanId": "f9a094e6-49c4-469e-b6aa-5d62d7a2db22",
+  "url": "http://arcos-consultores.example/case-studies/",
+  "depth": 1,
+  "position": 2,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 91,
+  "pageTitle": "Case studies from manufacturing clients | Arcos",
+  "source": "WORKER",
+  "durationMs": 1494,
+  "readingEase": 73,
+  "securityCounts": {
+    "high": 1,
+    "medium": 1,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Case studies",
+        "level": 1
+      },
+      {
+        "text": "Packaging plant, 240 employees",
+        "level": 2
+      },
+      {
+        "text": "Food processor, 410 employees",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Main"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "en",
+    "score": 73,
+    "words": 115,
+    "formula": "flesch",
+    "sentences": 11,
+    "syllables": 167,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://arcos-consultores.example/case-studies/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "CSP_UNSAFE",
+      "evidence": [
+        "script-src 'self' 'unsafe-inline'"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [],
+  "violations": [
+    {
+      "id": "34e1947e-effa-41ac-b696-3a28302bd6f8",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "f1ded19b-e54a-43ea-9b97-54f6cea9358e",
+          "html": "<span class=\"figure-big\">−38%</span>",
+          "target": [
+            "section:nth-child(3) > p:nth-child(2) > .figure-big"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#b8bec6",
+                  "fontSize": "26.4pt (35.2px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 1.87,
+                  "expectedContrastRatio": "3:1"
+                },
+                "message": "Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "d9960ba3-2ae2-43f2-92c5-d19134f69d29",
+          "html": "<span class=\"figure-big\">€2.1M</span>",
+          "target": [
+            "section:nth-child(4) > p:nth-child(2) > .figure-big"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#b8bec6",
+                  "fontSize": "26.4pt (35.2px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 1.87,
+                  "expectedContrastRatio": "3:1"
+                },
+                "message": "Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "0a7eb915-f11d-40c6-a7c1-36188f010da3",
+      "ruleId": "image-redundant-alt",
+      "impact": "minor",
+      "help": "Alternative text of images should not be repeated as text",
+      "description": "Ensure image alternative is not repeated as text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-redundant-alt?application=axeAPI",
+      "wcagTags": [],
+      "nodes": [
+        {
+          "id": "40b64efb-966d-42c3-ad0d-60f13b60381f",
+          "html": "<img src=\"/img/pdf-icon.svg\" alt=\"Download our capabilities statement\" width=\"20\" height=\"24\">",
+          "target": [
+            "img[src$=\"pdf-icon.svg\"]"
+          ],
+          "failureSummary": "Fix all of the following:\n  Element contains <img> element with alt text that duplicates existing text",
+          "checks": {
+            "all": [],
+            "any": [],
+            "none": [
+              {
+                "id": "duplicate-img-label",
+                "data": null,
+                "message": "Element contains <img> element with alt text that duplicates existing text"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

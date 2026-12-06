@@ -1,0 +1,187 @@
+{
+  "scanId": "f9a094e6-49c4-469e-b6aa-5d62d7a2db22",
+  "pagesChecked": 6,
+  "counts": {
+    "high": 1,
+    "medium": 1,
+    "low": 2
+  },
+  "groups": [
+    {
+      "check": "HTTP_PAGE",
+      "severity": "high",
+      "library": null,
+      "pagesCount": 6,
+      "pages": [
+        {
+          "pageId": "1d698133-b33a-4911-928b-8b29335d9383",
+          "url": "http://arcos-consultores.example/",
+          "evidence": [
+            "http://arcos-consultores.example/"
+          ]
+        },
+        {
+          "pageId": "1d809786-0672-429a-a66b-b7483e82db26",
+          "url": "http://arcos-consultores.example/services/",
+          "evidence": [
+            "http://arcos-consultores.example/services/"
+          ]
+        },
+        {
+          "pageId": "7cbd56f6-642e-4b50-ae1d-23e7beffc3a0",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "evidence": [
+            "http://arcos-consultores.example/case-studies/"
+          ]
+        },
+        {
+          "pageId": "2565533f-d820-4324-b5ac-340ee65afb17",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "evidence": [
+            "http://arcos-consultores.example/insights/supply-chain-audit-checklist/"
+          ]
+        },
+        {
+          "pageId": "e2877ee0-7119-455d-9529-48a99fce58ab",
+          "url": "http://arcos-consultores.example/about/",
+          "evidence": [
+            "http://arcos-consultores.example/about/"
+          ]
+        },
+        {
+          "pageId": "ad9669bf-3532-45c9-a797-99678bb63199",
+          "url": "http://arcos-consultores.example/contact/",
+          "evidence": [
+            "http://arcos-consultores.example/contact/"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 6,
+      "pages": [
+        {
+          "pageId": "1d698133-b33a-4911-928b-8b29335d9383",
+          "url": "http://arcos-consultores.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "1d809786-0672-429a-a66b-b7483e82db26",
+          "url": "http://arcos-consultores.example/services/",
+          "evidence": []
+        },
+        {
+          "pageId": "7cbd56f6-642e-4b50-ae1d-23e7beffc3a0",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "evidence": []
+        },
+        {
+          "pageId": "2565533f-d820-4324-b5ac-340ee65afb17",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "evidence": []
+        },
+        {
+          "pageId": "e2877ee0-7119-455d-9529-48a99fce58ab",
+          "url": "http://arcos-consultores.example/about/",
+          "evidence": []
+        },
+        {
+          "pageId": "ad9669bf-3532-45c9-a797-99678bb63199",
+          "url": "http://arcos-consultores.example/contact/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "CSP_UNSAFE",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 6,
+      "pages": [
+        {
+          "pageId": "1d698133-b33a-4911-928b-8b29335d9383",
+          "url": "http://arcos-consultores.example/",
+          "evidence": [
+            "script-src 'self' 'unsafe-inline'"
+          ]
+        },
+        {
+          "pageId": "1d809786-0672-429a-a66b-b7483e82db26",
+          "url": "http://arcos-consultores.example/services/",
+          "evidence": [
+            "script-src 'self' 'unsafe-inline'"
+          ]
+        },
+        {
+          "pageId": "7cbd56f6-642e-4b50-ae1d-23e7beffc3a0",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "evidence": [
+            "script-src 'self' 'unsafe-inline'"
+          ]
+        },
+        {
+          "pageId": "2565533f-d820-4324-b5ac-340ee65afb17",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "evidence": [
+            "script-src 'self' 'unsafe-inline'"
+          ]
+        },
+        {
+          "pageId": "e2877ee0-7119-455d-9529-48a99fce58ab",
+          "url": "http://arcos-consultores.example/about/",
+          "evidence": [
+            "script-src 'self' 'unsafe-inline'"
+          ]
+        },
+        {
+          "pageId": "ad9669bf-3532-45c9-a797-99678bb63199",
+          "url": "http://arcos-consultores.example/contact/",
+          "evidence": [
+            "script-src 'self' 'unsafe-inline'"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 6,
+      "pages": [
+        {
+          "pageId": "1d698133-b33a-4911-928b-8b29335d9383",
+          "url": "http://arcos-consultores.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "1d809786-0672-429a-a66b-b7483e82db26",
+          "url": "http://arcos-consultores.example/services/",
+          "evidence": []
+        },
+        {
+          "pageId": "7cbd56f6-642e-4b50-ae1d-23e7beffc3a0",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "evidence": []
+        },
+        {
+          "pageId": "2565533f-d820-4324-b5ac-340ee65afb17",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "evidence": []
+        },
+        {
+          "pageId": "e2877ee0-7119-455d-9529-48a99fce58ab",
+          "url": "http://arcos-consultores.example/about/",
+          "evidence": []
+        },
+        {
+          "pageId": "ad9669bf-3532-45c9-a797-99678bb63199",
+          "url": "http://arcos-consultores.example/contact/",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "scanId": "41ac72df-d2c9-4655-8d01-45b41c2b8580",
+  "counts": {
+    "high": 0,
+    "medium": 2,
+    "low": 3
+  },
+  "groups": [
+    {
+      "check": "DESCRIPTION_MISSING",
+      "severity": "medium",
+      "pages": [
+        {
+          "pageId": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/"
+        }
+      ],
+      "evidence": [],
+      "morePages": 0
+    },
+    {
+      "check": "LANG_MISSING",
+      "severity": "medium",
+      "pages": [
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/"
+        }
+      ],
+      "evidence": [],
+      "morePages": 0
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/"
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/"
+        },
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/"
+        },
+        {
+          "pageId": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/"
+        }
+      ],
+      "evidence": [
+        "og:description"
+      ],
+      "morePages": 0
+    },
+    {
+      "check": "DESCRIPTION_LENGTH",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/"
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/"
+        },
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/"
+        }
+      ],
+      "evidence": [
+        "23 characters",
+        "8 characters"
+      ],
+      "morePages": 0
+    },
+    {
+      "check": "DESCRIPTION_DUPLICATE",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/"
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/"
+        }
+      ],
+      "evidence": [
+        "Horno Lucía, panadería."
+      ],
+      "morePages": 0
+    }
+  ],
+  "pagesChecked": 4
+}

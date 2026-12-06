@@ -1,0 +1,83 @@
+{
+  "items": [
+    {
+      "id": "cccf6977-242f-4da4-9fdc-9ee6a9fa41ca",
+      "projectId": "7bca2f6d-d7de-4fa1-af8d-f3a253641ade",
+      "revision": 3,
+      "url": "http://horno-lucia.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 96,
+      "pagesTotal": 4,
+      "pagesCompleted": 4,
+      "violationsCount": 2,
+      "failingRules": {
+        "critical": 0,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-12-05T11:29:42.620Z",
+      "completedAt": "2026-12-05T11:29:50.487Z",
+      "resultsAt": "2026-12-05T11:29:50.487Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": 78,
+      "previousComparableRevision": 2
+    },
+    {
+      "id": "41ac72df-d2c9-4655-8d01-45b41c2b8580",
+      "projectId": "7bca2f6d-d7de-4fa1-af8d-f3a253641ade",
+      "revision": 2,
+      "url": "http://horno-lucia.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 78,
+      "pagesTotal": 4,
+      "pagesCompleted": 4,
+      "violationsCount": 10,
+      "failingRules": {
+        "critical": 1,
+        "serious": 4,
+        "moderate": 1,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-11-14T11:29:32.459Z",
+      "completedAt": "2026-11-14T11:29:41.739Z",
+      "resultsAt": "2026-11-14T11:29:41.739Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": 81,
+      "previousComparableRevision": 1
+    },
+    {
+      "id": "55eac2a7-f61c-4d9a-ba98-c12a317d0f11",
+      "projectId": "7bca2f6d-d7de-4fa1-af8d-f3a253641ade",
+      "revision": 1,
+      "url": "http://horno-lucia.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 81,
+      "pagesTotal": 4,
+      "pagesCompleted": 4,
+      "violationsCount": 7,
+      "failingRules": {
+        "critical": 2,
+        "serious": 3,
+        "moderate": 0,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-10-24T11:29:14.183Z",
+      "completedAt": "2026-10-24T11:29:31.631Z",
+      "resultsAt": "2026-10-24T11:29:31.631Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": null,
+      "previousComparableRevision": null
+    }
+  ],
+  "nextCursor": null
+}

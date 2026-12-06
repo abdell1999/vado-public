@@ -1,0 +1,83 @@
+{
+  "scanId": "0e46dbf2-2577-4791-9b46-dd349c292a9d",
+  "counts": {
+    "high": 0,
+    "medium": 1,
+    "low": 3
+  },
+  "groups": [
+    {
+      "check": "DESCRIPTION_MISSING",
+      "severity": "medium",
+      "pages": [
+        {
+          "pageId": "80486584-06d1-45a0-9668-0b1d513c1198",
+          "url": "http://arcos-consultores.example/contact/"
+        }
+      ],
+      "evidence": [],
+      "morePages": 0
+    },
+    {
+      "check": "TITLE_LENGTH",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "9f816ebc-1cb0-4fb7-a8a8-349bab046cac",
+          "url": "http://arcos-consultores.example/"
+        },
+        {
+          "pageId": "333f7525-cb10-4b52-aceb-e1aff9842c1d",
+          "url": "http://arcos-consultores.example/services/"
+        },
+        {
+          "pageId": "59c40cc8-9a0d-4b89-864c-1cd1b3b3ccea",
+          "url": "http://arcos-consultores.example/case-studies/"
+        },
+        {
+          "pageId": "de4ef69f-2548-4618-a29d-b674d3acdb1f",
+          "url": "http://arcos-consultores.example/about/"
+        }
+      ],
+      "evidence": [
+        "76 characters",
+        "72 characters",
+        "67 characters"
+      ],
+      "morePages": 0
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "facfb336-681d-470b-87d8-b3855d58f416",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/"
+        },
+        {
+          "pageId": "80486584-06d1-45a0-9668-0b1d513c1198",
+          "url": "http://arcos-consultores.example/contact/"
+        }
+      ],
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "morePages": 0
+    },
+    {
+      "check": "CANONICAL_MISSING",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "facfb336-681d-470b-87d8-b3855d58f416",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/"
+        }
+      ],
+      "evidence": [],
+      "morePages": 0
+    }
+  ],
+  "pagesChecked": 6
+}

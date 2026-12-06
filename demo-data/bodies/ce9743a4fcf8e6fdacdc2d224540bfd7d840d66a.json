@@ -1,0 +1,259 @@
+{
+  "scanId": "0e46dbf2-2577-4791-9b46-dd349c292a9d",
+  "comparison": {
+    "comparedPages": 6,
+    "totalPages": 7,
+    "completedPages": 6,
+    "baselineScanIds": [
+      "2d91257e-248f-4526-9160-be63eabd9e63"
+    ],
+    "baselineDate": "2026-10-21T21:29:27.884Z",
+    "scoreBefore": 72,
+    "scoreAfter": 78
+  },
+  "rules": [
+    {
+      "ruleId": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "9f816ebc-1cb0-4fb7-a8a8-349bab046cac",
+          "url": "http://arcos-consultores.example/",
+          "elements": 4
+        }
+      ],
+      "elements": 4,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 4,
+        "pagesNow": 1,
+        "elementsNow": 4
+      }
+    },
+    {
+      "ruleId": "label",
+      "impact": "critical",
+      "help": "Form elements must have labels",
+      "description": "Ensure every form element has a label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "80486584-06d1-45a0-9668-0b1d513c1198",
+          "url": "http://arcos-consultores.example/contact/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 1,
+        "pagesNow": 1,
+        "elementsNow": 1
+      }
+    },
+    {
+      "ruleId": "aria-dialog-name",
+      "impact": "serious",
+      "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+      "description": "Ensure every ARIA dialog and alertdialog node has an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/aria-dialog-name?application=axeAPI",
+      "state": "NEW",
+      "pages": [
+        {
+          "pageId": "9f816ebc-1cb0-4fb7-a8a8-349bab046cac",
+          "url": "http://arcos-consultores.example/",
+          "elements": 1
+        },
+        {
+          "pageId": "333f7525-cb10-4b52-aceb-e1aff9842c1d",
+          "url": "http://arcos-consultores.example/services/",
+          "elements": 1
+        },
+        {
+          "pageId": "59c40cc8-9a0d-4b89-864c-1cd1b3b3ccea",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "elements": 1
+        },
+        {
+          "pageId": "facfb336-681d-470b-87d8-b3855d58f416",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "elements": 1
+        },
+        {
+          "pageId": "de4ef69f-2548-4618-a29d-b674d3acdb1f",
+          "url": "http://arcos-consultores.example/about/",
+          "elements": 1
+        },
+        {
+          "pageId": "80486584-06d1-45a0-9668-0b1d513c1198",
+          "url": "http://arcos-consultores.example/contact/",
+          "elements": 1
+        }
+      ],
+      "elements": 6,
+      "compared": {
+        "pagesBefore": 0,
+        "elementsBefore": 0,
+        "pagesNow": 6,
+        "elementsNow": 6
+      }
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "9f816ebc-1cb0-4fb7-a8a8-349bab046cac",
+          "url": "http://arcos-consultores.example/",
+          "elements": 1
+        },
+        {
+          "pageId": "59c40cc8-9a0d-4b89-864c-1cd1b3b3ccea",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "elements": 2
+        },
+        {
+          "pageId": "facfb336-681d-470b-87d8-b3855d58f416",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "elements": 1
+        }
+      ],
+      "elements": 4,
+      "compared": {
+        "pagesBefore": 3,
+        "elementsBefore": 4,
+        "pagesNow": 3,
+        "elementsNow": 4
+      }
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "333f7525-cb10-4b52-aceb-e1aff9842c1d",
+          "url": "http://arcos-consultores.example/services/",
+          "elements": 2
+        }
+      ],
+      "elements": 2,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 2,
+        "pagesNow": 1,
+        "elementsNow": 2
+      }
+    },
+    {
+      "ruleId": "autocomplete-valid",
+      "impact": "serious",
+      "help": "autocomplete attribute must be used correctly",
+      "description": "Ensure the autocomplete attribute is correct and suitable for the form field",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/autocomplete-valid?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "80486584-06d1-45a0-9668-0b1d513c1198",
+          "url": "http://arcos-consultores.example/contact/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 1,
+        "pagesNow": 1,
+        "elementsNow": 1
+      }
+    },
+    {
+      "ruleId": "frame-title",
+      "impact": "serious",
+      "help": "Frames must have an accessible name",
+      "description": "Ensure <iframe> and <frame> elements have an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/frame-title?application=axeAPI",
+      "state": "NEW",
+      "pages": [
+        {
+          "pageId": "80486584-06d1-45a0-9668-0b1d513c1198",
+          "url": "http://arcos-consultores.example/contact/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": {
+        "pagesBefore": 0,
+        "elementsBefore": 0,
+        "pagesNow": 1,
+        "elementsNow": 1
+      }
+    },
+    {
+      "ruleId": "list",
+      "impact": "serious",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "description": "Ensure that lists are structured correctly",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "de4ef69f-2548-4618-a29d-b674d3acdb1f",
+          "url": "http://arcos-consultores.example/about/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 1,
+        "pagesNow": 1,
+        "elementsNow": 1
+      }
+    },
+    {
+      "ruleId": "button-name",
+      "impact": "critical",
+      "help": "Buttons must have discernible text",
+      "description": "Ensure buttons have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+      "state": "RESOLVED",
+      "pages": [],
+      "elements": 0,
+      "compared": {
+        "pagesBefore": 6,
+        "elementsBefore": 6,
+        "pagesNow": 0,
+        "elementsNow": 0
+      }
+    },
+    {
+      "ruleId": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "description": "Ensure the order of headings is semantically correct",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+      "state": "RESOLVED",
+      "pages": [],
+      "elements": 0,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 1,
+        "pagesNow": 0,
+        "elementsNow": 0
+      }
+    }
+  ]
+}

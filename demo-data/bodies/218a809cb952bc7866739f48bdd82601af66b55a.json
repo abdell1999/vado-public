@@ -1,0 +1,519 @@
+{
+  "scanId": "68e57eed-2779-4a48-af6d-e1c2727b1a41",
+  "pagesChecked": 5,
+  "counts": {
+    "high": 3,
+    "medium": 9,
+    "low": 2
+  },
+  "groups": [
+    {
+      "check": "HTTP_PAGE",
+      "severity": "high",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/"
+          ]
+        },
+        {
+          "pageId": "cf6a54df-f466-4a77-885a-877b36f12bad",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/escuela-de-remo/"
+          ]
+        },
+        {
+          "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/eventos/"
+          ]
+        },
+        {
+          "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/contacto/"
+          ]
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "high",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "a81b1d68-022d-4513-ba62-fb353d0147af",
+        "cves": [
+          "CVE-2026-27085"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.13.12 - Authenticated (Shop Manager+) Arbitrary CSS Injection",
+        "rating": "high",
+        "fixedIn": "4.14.0",
+        "severity": "high",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a81b1d68-022d-4513-ba62-fb353d0147af?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a81b1d68-022d-4513-ba62-fb353d0147af?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "high",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "ea70ffaf-b78b-4550-b334-d105f25b3f61",
+        "cves": [
+          "CVE-2026-107659"
+        ],
+        "kind": "plugin",
+        "name": "Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery",
+        "slug": "modula-best-grid-gallery",
+        "title": "Modula Image Gallery <= 3.0.11 - Missing Authorization to Unauthenticated Sensitive Information Exposure via Exposed 'modulaSettings' REST field on the modula-gallery CPT",
+        "rating": "high",
+        "fixedIn": "3.0.12",
+        "severity": "high",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ea70ffaf-b78b-4550-b334-d105f25b3f61?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ea70ffaf-b78b-4550-b334-d105f25b3f61?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      }
+    },
+    {
+      "check": "NO_CSP",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "cf6a54df-f466-4a77-885a-877b36f12bad",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "cf6a54df-f466-4a77-885a-877b36f12bad",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b",
+        "cves": [
+          "CVE-2026-136214"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.13.0 - Authenticated (Custom+) Stored CSS Injection",
+        "rating": "medium",
+        "fixedIn": "4.14.0",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "acf2906b-1ee5-4272-bf6d-36a02023f658",
+        "cves": [
+          "CVE-2026-3534"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.12.3 - Authenticated (Contributor+) Stored Cross-Site Scripting via Post Meta",
+        "rating": "medium",
+        "fixedIn": "4.12.4",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/acf2906b-1ee5-4272-bf6d-36a02023f658?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/acf2906b-1ee5-4272-bf6d-36a02023f658?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "23e47daa-79e7-4ed3-a88a-0f090e9aa277",
+        "cves": [
+          "CVE-2025-4583"
+        ],
+        "kind": "plugin",
+        "name": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin",
+        "slug": "instagram-feed",
+        "title": "Smash Balloon Instagram Feed <= 6.9.0 (Free) & <= 6.8.0 (Pro) - Authenticated (Contributor+) Stored Cross-Site Scripting via `data-plugin` Attribute",
+        "rating": "medium",
+        "fixedIn": "6.9.1",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/23e47daa-79e7-4ed3-a88a-0f090e9aa277?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/23e47daa-79e7-4ed3-a88a-0f090e9aa277?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "33f1d8b9-3561-4347-8267-8c36d4c9071f",
+        "cves": [
+          "CVE-2026-15452"
+        ],
+        "kind": "plugin",
+        "name": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin",
+        "slug": "instagram-feed",
+        "title": "Smash Balloon Social Photo Feed <= 6.11.3 - Reflected Cross-Site Scripting via REQUEST_URI Query String",
+        "rating": "medium",
+        "fixedIn": "6.11.4",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/33f1d8b9-3561-4347-8267-8c36d4c9071f?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/33f1d8b9-3561-4347-8267-8c36d4c9071f?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "abe6366a-3729-474f-8920-b5ed2eeab906",
+        "cves": [
+          "CVE-2026-12002"
+        ],
+        "kind": "plugin",
+        "name": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin",
+        "slug": "instagram-feed",
+        "title": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin <= 6.11.1 - Cross-Site Request Forgery to oEmbed Access Token Overwrite via 'sbi_access_token' Parameter",
+        "rating": "medium",
+        "fixedIn": "6.11.2",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/abe6366a-3729-474f-8920-b5ed2eeab906?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/abe6366a-3729-474f-8920-b5ed2eeab906?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "58f33730-fb21-43f6-8044-d01855f9d88c",
+        "cves": [
+          "CVE-2026-105876"
+        ],
+        "kind": "plugin",
+        "name": "Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery",
+        "slug": "modula-best-grid-gallery",
+        "title": "Modula Image Gallery – Photo Grid & Video Gallery <= 3.0.11 - Unauthenticated Information Exposure",
+        "rating": "medium",
+        "fixedIn": "3.0.12",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/58f33730-fb21-43f6-8044-d01855f9d88c?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/58f33730-fb21-43f6-8044-d01855f9d88c?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "91d3cbc2-00ca-4384-a52d-84fe2f0328b3",
+        "cves": [
+          "CVE-2026-121976"
+        ],
+        "kind": "plugin",
+        "name": "Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery",
+        "slug": "modula-best-grid-gallery",
+        "title": "Modula Image Gallery <= 3.0.17 - Authenticated (Author+) Stored Cross-Site Scripting via 'items' Parameter",
+        "rating": "medium",
+        "fixedIn": "3.0.18",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/91d3cbc2-00ca-4384-a52d-84fe2f0328b3?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/91d3cbc2-00ca-4384-a52d-84fe2f0328b3?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      }
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "cf6a54df-f466-4a77-885a-877b36f12bad",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "cf6a54df-f466-4a77-885a-877b36f12bad",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

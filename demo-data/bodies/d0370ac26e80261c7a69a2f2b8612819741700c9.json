@@ -1,0 +1,101 @@
+{
+  "scanId": "3f850c14-f4c9-4a95-a9f6-c8a70526e81a",
+  "comparison": null,
+  "rules": [
+    {
+      "ruleId": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "7436eb96-e6fc-46d4-8fa2-2f070183faff",
+          "url": "http://club-remo-ribera-norte.example/",
+          "elements": 6
+        }
+      ],
+      "elements": 6,
+      "compared": null
+    },
+    {
+      "ruleId": "label",
+      "impact": "critical",
+      "help": "Form elements must have labels",
+      "description": "Ensure every form element has a label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "70ddded3-0c60-4eba-b7e5-c2f4c5938c7f",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "7436eb96-e6fc-46d4-8fa2-2f070183faff",
+          "url": "http://club-remo-ribera-norte.example/",
+          "elements": 3
+        },
+        {
+          "pageId": "f7e1ae2d-3fac-4e28-a0a6-e24302145851",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "elements": 4
+        },
+        {
+          "pageId": "d6d9f428-866f-469e-a07d-a4b9c1f432b0",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "elements": 1
+        }
+      ],
+      "elements": 8,
+      "compared": null
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "7436eb96-e6fc-46d4-8fa2-2f070183faff",
+          "url": "http://club-remo-ribera-norte.example/",
+          "elements": 6
+        }
+      ],
+      "elements": 6,
+      "compared": null
+    },
+    {
+      "ruleId": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "description": "Ensure the order of headings is semantically correct",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "f7e1ae2d-3fac-4e28-a0a6-e24302145851",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    }
+  ]
+}

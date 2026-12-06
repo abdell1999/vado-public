@@ -1,0 +1,226 @@
+{
+  "id": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+  "scanId": "41ac72df-d2c9-4655-8d01-45b41c2b8580",
+  "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+  "depth": 1,
+  "position": 3,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 77,
+  "pageTitle": "Hogaza de centeno integral · Horno Lucía",
+  "source": "WORKER",
+  "durationMs": 1583,
+  "readingEase": null,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 1,
+    "low": 1
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Hogaza de centeno integral",
+        "level": 1
+      },
+      {
+        "text": "Cómo conservarla",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "region",
+        "label": "Cómo conservarla"
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": "TOO_SHORT",
+    "band": null,
+    "lang": "es",
+    "score": null,
+    "words": 88,
+    "formula": "szigriszt-pazos",
+    "sentences": 12,
+    "syllables": 178,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://horno-lucia.example/productos/hogaza-de-centeno/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "DESCRIPTION_MISSING",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:description"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "b1d22f81-3116-420a-bf75-00c4f32e29b2",
+      "ruleId": "label",
+      "impact": "critical",
+      "help": "Form elements must have labels",
+      "description": "Ensure every form element has a label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "id": "196faaa5-1bbc-4920-9d23-191d512f384e",
+          "html": "<input type=\"number\" name=\"cantidad\" value=\"1\" min=\"1\" max=\"20\">",
+          "target": [
+            "input"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "implicit-label",
+                "data": null,
+                "message": "Element does not have an implicit (wrapped) <label>"
+              },
+              {
+                "id": "explicit-label",
+                "data": null,
+                "message": "Element does not have an explicit <label>"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "non-empty-placeholder",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no placeholder attribute"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "ede9889c-3d91-4616-9186-749c7ab420c6",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "2e635fa7-8ac6-4fb2-8bef-b23e37c9bf42",
+          "html": "<p class=\"nota\">Contiene gluten. Puede contener trazas de sésamo y frutos secos.</p>",
+          "target": [
+            ".nota"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.19 (foreground color: #b9a99a, background color: #fffaf3, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#fffaf3",
+                  "fgColor": "#b9a99a",
+                  "fontSize": "11.4pt (15.2px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.19,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.19 (foreground color: #b9a99a, background color: #fffaf3, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "userId": "1875a1df-fe63-4c1c-b8f7-0fd0f8fb257b",
+    "email": "viewer@demo.vado.local",
+    "name": "Val Viewer",
+    "role": "VIEWER",
+    "createdAt": "2026-09-17T05:00:00.656Z"
+  },
+  {
+    "userId": "b74be458-becd-408a-be6d-b54e6f94acb9",
+    "email": "admin@demo.vado.local",
+    "name": "Ada Admin",
+    "role": "ADMIN",
+    "createdAt": "2026-09-17T05:00:00.656Z"
+  },
+  {
+    "userId": "eac9ae0b-c5a5-4384-ab7d-d2323f584e27",
+    "email": "auditor@demo.vado.local",
+    "name": "Alex Auditor",
+    "role": "AUDITOR",
+    "createdAt": "2026-09-17T05:00:00.656Z"
+  }
+]

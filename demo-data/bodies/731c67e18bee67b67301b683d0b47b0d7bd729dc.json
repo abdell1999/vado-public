@@ -1,0 +1,282 @@
+{
+  "id": "f7e1ae2d-3fac-4e28-a0a6-e24302145851",
+  "scanId": "3f850c14-f4c9-4a95-a9f6-c8a70526e81a",
+  "url": "http://club-remo-ribera-norte.example/eventos/",
+  "depth": 1,
+  "position": 2,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 89,
+  "pageTitle": "Calendario – Club de Remo Ribera Norte",
+  "source": "WORKER",
+  "durationMs": 1608,
+  "readingEase": null,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "outline": {
+    "issues": [
+      "SKIPPED_LEVEL"
+    ],
+    "headings": [
+      {
+        "text": "Calendario",
+        "level": 1
+      },
+      {
+        "text": "Próximos eventos",
+        "level": 2
+      },
+      {
+        "text": "Travesía de Navidad (8 km)",
+        "level": 4,
+        "skippedFrom": 2
+      },
+      {
+        "text": "Jornada de puertas abiertas",
+        "level": 4
+      },
+      {
+        "text": "Liga de invierno, 1.ª jornada",
+        "level": 4
+      },
+      {
+        "text": "Asamblea general de socios",
+        "level": 4
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Menú principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": "TOO_SHORT",
+    "band": null,
+    "lang": "es",
+    "score": null,
+    "words": 66,
+    "formula": "szigriszt-pazos",
+    "sentences": 9,
+    "syllables": 137,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://club-remo-ribera-norte.example/eventos/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "5e4e433c-dd9e-4f2f-a749-c3bd8fccd679",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "7690b197-dbb1-4787-8803-8a237265c3fe",
+          "html": "<p class=\"tribe-events-calendar-list__event-datetime\">Salida 9:30 desde el embarcadero</p>",
+          "target": [
+            "article:nth-child(3) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#a3acb3",
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.3,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "f7a6e171-afe9-48e1-ab2c-7a840a3462c1",
+          "html": "<p class=\"tribe-events-calendar-list__event-datetime\">10:00 – 13:00</p>",
+          "target": [
+            "article:nth-child(4) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#a3acb3",
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.3,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "a8aeb442-3dc3-43a4-9ed7-1b420424607b",
+          "html": "<p class=\"tribe-events-calendar-list__event-datetime\">Campo de regatas, 6 km</p>",
+          "target": [
+            "article:nth-child(5) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#a3acb3",
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.3,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "b925415a-0b1f-47dc-95f1-cd687fe6384a",
+          "html": "<p class=\"tribe-events-calendar-list__event-datetime\">Sede social, 19:00</p>",
+          "target": [
+            "article:nth-child(6) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#a3acb3",
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.3,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.3 (foreground color: #a3acb3, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "0404a76f-f896-4629-a145-0492484603a2",
+      "ruleId": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "description": "Ensure the order of headings is semantically correct",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+      "wcagTags": [],
+      "nodes": [
+        {
+          "id": "20e57597-1c6d-4ef9-b35d-faf803d6804a",
+          "html": "<h4 class=\"tribe-events-calendar-list__event-title\">Travesía de Navidad (8 km)</h4>",
+          "target": [
+            "article:nth-child(3) > div:nth-child(2) > h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "heading-order",
+                "data": null,
+                "message": "Heading order invalid"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

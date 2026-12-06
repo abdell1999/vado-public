@@ -1,0 +1,137 @@
+{
+  "id": "e2877ee0-7119-455d-9529-48a99fce58ab",
+  "scanId": "f9a094e6-49c4-469e-b6aa-5d62d7a2db22",
+  "url": "http://arcos-consultores.example/about/",
+  "depth": 1,
+  "position": 4,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 92,
+  "pageTitle": "About Arcos Consultores: former plant managers",
+  "source": "WORKER",
+  "durationMs": 1522,
+  "readingEase": null,
+  "securityCounts": {
+    "high": 1,
+    "medium": 1,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "About us",
+        "level": 1
+      },
+      {
+        "text": "How we work",
+        "level": 2
+      },
+      {
+        "text": "The team",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Main"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": "TOO_SHORT",
+    "band": null,
+    "lang": "en",
+    "score": null,
+    "words": 56,
+    "formula": "flesch",
+    "sentences": 8,
+    "syllables": 101,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://arcos-consultores.example/about/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "CSP_UNSAFE",
+      "evidence": [
+        "script-src 'self' 'unsafe-inline'"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [],
+  "violations": [
+    {
+      "id": "8935c032-ac91-4b2e-8a30-c43cf451d05e",
+      "ruleId": "list",
+      "impact": "serious",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "description": "Ensure that lists are structured correctly",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag131"
+      ],
+      "nodes": [
+        {
+          "id": "58c0caeb-724c-4d57-b318-d2a646ca875c",
+          "html": "<ul class=\"values\">",
+          "target": [
+            ".values"
+          ],
+          "failureSummary": "Fix all of the following:\n  List element has direct children that are not allowed: div",
+          "checks": {
+            "all": [],
+            "any": [],
+            "none": [
+              {
+                "id": "only-listitems",
+                "data": {
+                  "values": "div"
+                },
+                "message": "List element has direct children that are not allowed: div"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

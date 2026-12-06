@@ -1,0 +1,57 @@
+{
+  "scanId": "68e57eed-2779-4a48-af6d-e1c2727b1a41",
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 2
+  },
+  "groups": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/"
+        },
+        {
+          "pageId": "cf6a54df-f466-4a77-885a-877b36f12bad",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/"
+        },
+        {
+          "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+          "url": "http://club-remo-ribera-norte.example/eventos/"
+        },
+        {
+          "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+          "url": "http://club-remo-ribera-norte.example/contacto/"
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+        }
+      ],
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "morePages": 0
+    },
+    {
+      "check": "TITLE_LENGTH",
+      "severity": "low",
+      "pages": [
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+        }
+      ],
+      "evidence": [
+        "76 characters"
+      ],
+      "morePages": 0
+    }
+  ],
+  "pagesChecked": 5
+}

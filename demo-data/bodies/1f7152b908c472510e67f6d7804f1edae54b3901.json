@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "id": "7bca2f6d-d7de-4fa1-af8d-f3a253641ade",
+      "orgId": "0937facf-a7f1-4c01-9d64-0e889f4eb768",
+      "name": "Horno Lucía",
+      "baseUrl": "http://horno-lucia.example",
+      "createdAt": "2026-10-22T11:29:14.183Z",
+      "lastScan": {
+        "id": "cccf6977-242f-4da4-9fdc-9ee6a9fa41ca",
+        "revision": 3,
+        "score": 96,
+        "completedAt": "2026-12-05T11:29:50.487Z",
+        "resultsAt": "2026-12-05T11:29:50.487Z",
+        "failingRules": {
+          "critical": 0,
+          "serious": 2,
+          "moderate": 0,
+          "minor": 0
+        },
+        "pagesCompleted": 4,
+        "pagesTotal": 4,
+        "previousScore": 78
+      }
+    },
+    {
+      "id": "a044cef4-69b3-4734-b674-518a9b4cad6c",
+      "orgId": "0937facf-a7f1-4c01-9d64-0e889f4eb768",
+      "name": "Arcos Consultores",
+      "baseUrl": "http://arcos-consultores.example",
+      "createdAt": "2026-10-19T21:29:14.183Z",
+      "lastScan": {
+        "id": "f9a094e6-49c4-469e-b6aa-5d62d7a2db22",
+        "revision": 3,
+        "score": 87,
+        "completedAt": "2026-12-02T21:30:02.846Z",
+        "resultsAt": "2026-12-02T21:30:02.846Z",
+        "failingRules": {
+          "critical": 2,
+          "serious": 4,
+          "moderate": 0,
+          "minor": 1
+        },
+        "pagesCompleted": 6,
+        "pagesTotal": 7,
+        "previousScore": 78
+      }
+    },
+    {
+      "id": "4332422d-ad02-4097-a258-743e19fa4909",
+      "orgId": "0937facf-a7f1-4c01-9d64-0e889f4eb768",
+      "name": "Club de Remo Ribera Norte",
+      "baseUrl": "http://club-remo-ribera-norte.example",
+      "createdAt": "2026-10-17T05:00:00.656Z",
+      "lastScan": {
+        "id": "7f40b411-46a9-4769-96e3-ca1569980527",
+        "revision": 3,
+        "score": 98,
+        "completedAt": "2026-11-30T05:00:36.425Z",
+        "resultsAt": "2026-11-30T05:00:36.425Z",
+        "failingRules": {
+          "critical": 0,
+          "serious": 1,
+          "moderate": 0,
+          "minor": 0
+        },
+        "pagesCompleted": 5,
+        "pagesTotal": 5,
+        "previousScore": 80
+      }
+    }
+  ],
+  "nextCursor": null
+}

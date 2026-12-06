@@ -1,0 +1,397 @@
+{
+  "lang": "es",
+  "title": "Informe de accesibilidad de su sitio web",
+  "labels": {
+    "summary": "En una frase",
+    "whoIsAffected": "A quién afecta",
+    "fixFirst": "Qué arreglar primero",
+    "improved": "Qué ha mejorado",
+    "fixed": "Arreglado desde la última vez",
+    "newlyFailing": "Problemas nuevos",
+    "checked": "Qué hemos revisado",
+    "pagesChecked": "Páginas revisadas",
+    "appendix": "Anexo: detalle técnico",
+    "appendixColumns": {
+      "criterion": "Criterio",
+      "name": "Nombre",
+      "level": "Nivel",
+      "outcome": "Resultado"
+    },
+    "outcomes": {
+      "PASS": "Cumple",
+      "FAIL": "No cumple",
+      "NOT_APPLICABLE": "No aplica",
+      "NOT_TESTED": "Sin revisar"
+    }
+  },
+  "summary": "Su sitio web cumple parte de los requisitos de accesibilidad que hemos revisado, pero hay 3 problemas que impiden a algunas personas usarlo por completo.",
+  "byGroup": [
+    {
+      "group": "screenReader",
+      "heading": "Personas ciegas, que escuchan la página en lugar de verla",
+      "items": [
+        {
+          "sentence": "Las personas ciegas que escuchan la página, al oír una lista de enlaces como «leer más, leer más», no sabrán adónde lleva cada uno.",
+          "note": "Confirmado en la revisión manual: afecta a las páginas indicadas."
+        },
+        {
+          "sentence": "Las personas ciegas que escuchan la página oirán botones y menús sin nombre, o sin saber si están abiertos o cerrados, y no podrán usarlos.",
+          "note": "Confirmado en la revisión manual: afecta a las páginas indicadas."
+        }
+      ]
+    },
+    {
+      "group": "lowVision",
+      "heading": "Personas con poca visión o que no distinguen bien los colores",
+      "items": [
+        {
+          "sentence": "Las personas que no distinguen los colores no verán los errores, enlaces ni avisos que solo se diferencian por el color.",
+          "note": "Confirmado en la revisión manual: afecta a las páginas indicadas."
+        }
+      ]
+    }
+  ],
+  "fixFirst": [
+    {
+      "criterionId": "1.4.1",
+      "sentence": "Las personas que no distinguen los colores no verán los errores, enlaces ni avisos que solo se diferencian por el color.",
+      "note": "Confirmado en la revisión manual: afecta a las páginas indicadas."
+    },
+    {
+      "criterionId": "2.4.4",
+      "sentence": "Las personas ciegas que escuchan la página, al oír una lista de enlaces como «leer más, leer más», no sabrán adónde lleva cada uno.",
+      "note": "Confirmado en la revisión manual: afecta a las páginas indicadas."
+    },
+    {
+      "criterionId": "4.1.2",
+      "sentence": "Las personas ciegas que escuchan la página oirán botones y menús sin nombre, o sin saber si están abiertos o cerrados, y no podrán usarlos.",
+      "note": "Confirmado en la revisión manual: afecta a las páginas indicadas."
+    }
+  ],
+  "improved": null,
+  "checked": {
+    "date": "6 de diciembre de 2026",
+    "standardName": "la norma europea de accesibilidad (UNE-EN 301549)",
+    "pages": [
+      {
+        "title": "Horno Lucía · Pan de masa madre y bollería en tu barrio",
+        "url": "http://horno-lucia.example/"
+      },
+      {
+        "title": "Productos y precios · Horno Lucía",
+        "url": "http://horno-lucia.example/productos/"
+      },
+      {
+        "title": "Encargos y contacto · Horno Lucía",
+        "url": "http://horno-lucia.example/contacto/"
+      },
+      {
+        "title": "Hogaza de centeno integral · Horno Lucía",
+        "url": "http://horno-lucia.example/productos/hogaza-de-centeno/"
+      }
+    ],
+    "limit": "Hemos revisado a mano y con herramientas automáticas una muestra de 4 páginas."
+  },
+  "appendix": [
+    {
+      "criterionId": "1.1.1",
+      "name": "Contenido no textual",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.2.1",
+      "name": "Sólo audio y sólo vídeo (grabado)",
+      "level": "A",
+      "outcome": "No aplica"
+    },
+    {
+      "criterionId": "1.2.2",
+      "name": "Subtítulos (grabados)",
+      "level": "A",
+      "outcome": "No aplica"
+    },
+    {
+      "criterionId": "1.2.3",
+      "name": "Audiodescripción o Medio Alternativo (grabado)",
+      "level": "A",
+      "outcome": "No aplica"
+    },
+    {
+      "criterionId": "1.2.4",
+      "name": "Subtítulos (en directo)",
+      "level": "AA",
+      "outcome": "No aplica"
+    },
+    {
+      "criterionId": "1.2.5",
+      "name": "Audiodescripción (grabado)",
+      "level": "AA",
+      "outcome": "No aplica"
+    },
+    {
+      "criterionId": "1.3.1",
+      "name": "Información y relaciones",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.3.2",
+      "name": "Secuencia significativa",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.3.3",
+      "name": "Características sensoriales",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.3.4",
+      "name": "Orientación",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.3.5",
+      "name": "Identificar el propósito de las entradas",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.1",
+      "name": "Uso del color",
+      "level": "A",
+      "outcome": "No cumple"
+    },
+    {
+      "criterionId": "1.4.2",
+      "name": "Control del audio",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.3",
+      "name": "Contraste (mínimo)",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.4",
+      "name": "Cambio de tamaño del texto",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.5",
+      "name": "Imágenes de texto",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.10",
+      "name": "Reflujo",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.11",
+      "name": "Contraste no textual",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.12",
+      "name": "Espaciado del texto",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "1.4.13",
+      "name": "Contenido al pasar el puntero o al recibir el foco",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.1.1",
+      "name": "Teclado",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.1.2",
+      "name": "Sin trampas para el foco del teclado",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.1.4",
+      "name": "Atajos de teclado de un solo carácter",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.2.1",
+      "name": "Tiempo ajustable",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.2.2",
+      "name": "Poner en pausa, detener, ocultar",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.3.1",
+      "name": "Umbral de tres destellos o menos",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.4.1",
+      "name": "Evitar bloques",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.4.2",
+      "name": "Titulado de páginas",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.4.3",
+      "name": "Orden del foco",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.4.4",
+      "name": "Propósito de los enlaces (en contexto)",
+      "level": "A",
+      "outcome": "No cumple"
+    },
+    {
+      "criterionId": "2.4.5",
+      "name": "Múltiples vías",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.4.6",
+      "name": "Encabezados y etiquetas",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.4.7",
+      "name": "Foco visible",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.5.1",
+      "name": "Gestos del puntero",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.5.2",
+      "name": "Cancelación del puntero",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.5.3",
+      "name": "Etiqueta en el nombre",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "2.5.4",
+      "name": "Activación mediante movimiento",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.1.1",
+      "name": "Idioma de la página",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.1.2",
+      "name": "Idioma de las partes",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.2.1",
+      "name": "Al recibir el foco",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.2.2",
+      "name": "Al recibir entradas",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.2.3",
+      "name": "Navegación coherente",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.2.4",
+      "name": "Identificación coherente",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.3.1",
+      "name": "Identificación de errores",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.3.2",
+      "name": "Etiquetas o instrucciones",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.3.3",
+      "name": "Sugerencias ante errores",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "3.3.4",
+      "name": "Prevención de errores (legales, financieros, datos)",
+      "level": "AA",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "4.1.1",
+      "name": "Procesamiento (obsoleto y eliminado)",
+      "level": "A",
+      "outcome": "Cumple"
+    },
+    {
+      "criterionId": "4.1.2",
+      "name": "Nombre, función, valor",
+      "level": "A",
+      "outcome": "No cumple"
+    },
+    {
+      "criterionId": "4.1.3",
+      "name": "Mensajes de estado",
+      "level": "AA",
+      "outcome": "Cumple"
+    }
+  ]
+}

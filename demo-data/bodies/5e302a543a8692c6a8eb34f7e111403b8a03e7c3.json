@@ -1,0 +1,159 @@
+{
+  "scanId": "41ac72df-d2c9-4655-8d01-45b41c2b8580",
+  "pagesChecked": 4,
+  "counts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "groups": [
+    {
+      "check": "HTTP_PAGE",
+      "severity": "high",
+      "library": null,
+      "pagesCount": 4,
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/",
+          "evidence": [
+            "http://horno-lucia.example/"
+          ]
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/",
+          "evidence": [
+            "http://horno-lucia.example/productos/"
+          ]
+        },
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/",
+          "evidence": [
+            "http://horno-lucia.example/contacto/"
+          ]
+        },
+        {
+          "pageId": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+          "evidence": [
+            "http://horno-lucia.example/productos/hogaza-de-centeno/"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "NO_CSP",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 4,
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/",
+          "evidence": []
+        },
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 4,
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/",
+          "evidence": []
+        },
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 4,
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/",
+          "evidence": []
+        },
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 4,
+      "pages": [
+        {
+          "pageId": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+          "url": "http://horno-lucia.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "e9a8afeb-f4a9-4638-b4ad-4ff50f39f088",
+          "url": "http://horno-lucia.example/productos/",
+          "evidence": []
+        },
+        {
+          "pageId": "8afc50cb-4575-485b-9379-3d4196a75555",
+          "url": "http://horno-lucia.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "34d5aee7-4404-4514-bcf9-ce8593304bd3",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

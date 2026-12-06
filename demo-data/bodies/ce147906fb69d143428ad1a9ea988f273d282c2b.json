@@ -1,0 +1,197 @@
+{
+  "id": "0caa5f2d-c93d-4347-8607-4bfb9b2bc549",
+  "scanId": "cccf6977-242f-4da4-9fdc-9ee6a9fa41ca",
+  "url": "http://horno-lucia.example/",
+  "depth": 0,
+  "position": 0,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 92,
+  "pageTitle": "Horno Lucía · Pan de masa madre y bollería en tu barrio",
+  "source": "WORKER",
+  "durationMs": 1483,
+  "readingEase": 75,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Pan de masa madre hecho cada mañana en el barrio",
+        "level": 1
+      },
+      {
+        "text": "Navidad en el obrador",
+        "level": 2
+      },
+      {
+        "text": "Roscón de Reyes por encargo",
+        "level": 3
+      },
+      {
+        "text": "Nuestro obrador",
+        "level": 2
+      },
+      {
+        "text": "Lo más pedido",
+        "level": 2
+      },
+      {
+        "text": "Hogaza de centeno",
+        "level": 3
+      },
+      {
+        "text": "Cruasán de mantequilla",
+        "level": 3
+      },
+      {
+        "text": "Magdalenas de aceite (6 u.)",
+        "level": 3
+      },
+      {
+        "text": "Horario",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "region",
+        "label": "Navidad en el obrador"
+      },
+      {
+        "role": "region",
+        "label": "Nuestro obrador"
+      },
+      {
+        "role": "region",
+        "label": "Lo más pedido"
+      },
+      {
+        "role": "region",
+        "label": "Horario"
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "es",
+    "score": 75,
+    "words": 135,
+    "formula": "szigriszt-pazos",
+    "sentences": 14,
+    "syllables": 264,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://horno-lucia.example/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:description"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "03cc9ec8-4e17-4a1e-b5c9-4e4c2a624b65",
+      "ruleId": "link-in-text-block",
+      "impact": "serious",
+      "help": "Links must be distinguishable without relying on color",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag141"
+      ],
+      "nodes": [
+        {
+          "id": "85a2289f-f205-4631-88d9-a91cae665164",
+          "html": "<a class=\"enlace-suave\" href=\"/productos/\">nuestros productos</a>",
+          "target": [
+            ".enlace-suave"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 1.63:1 with the surrounding text. (Minimum contrast is 3:1, link text: #6b4a33, surrounding text: #3b2f2a)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "link-in-text-block",
+                "data": {
+                  "nodeColor": "#6b4a33",
+                  "messageKey": "fgContrast",
+                  "parentColor": "#3b2f2a",
+                  "contrastRatio": 1.63,
+                  "requiredContrastRatio": 3
+                },
+                "message": "The link has insufficient color contrast of 1.63:1 with the surrounding text. (Minimum contrast is 3:1, link text: #6b4a33, surrounding text: #3b2f2a)"
+              },
+              {
+                "id": "link-in-text-block-style",
+                "data": null,
+                "message": "The link has no styling (such as underline) to distinguish it from the surrounding text"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "2c64b1c5-798e-4078-a2d7-5ec35bba6b0d",
+    "scanId": "cccf6977-242f-4da4-9fdc-9ee6a9fa41ca",
+    "projectId": "7bca2f6d-d7de-4fa1-af8d-f3a253641ade",
+    "revision": 3,
+    "standard": "EN_301_549",
+    "status": "COMPLETED",
+    "conformance": "PARTIAL",
+    "evaluated": 50,
+    "total": 50,
+    "failing": 3,
+    "notApplicable": 5,
+    "createdAt": "2026-12-06T11:30:15.238Z",
+    "completedAt": "2026-12-06T11:30:16.389Z"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "id": "7f40b411-46a9-4769-96e3-ca1569980527",
+      "projectId": "4332422d-ad02-4097-a258-743e19fa4909",
+      "revision": 3,
+      "url": "http://club-remo-ribera-norte.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 98,
+      "pagesTotal": 5,
+      "pagesCompleted": 5,
+      "violationsCount": 1,
+      "failingRules": {
+        "critical": 0,
+        "serious": 1,
+        "moderate": 0,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-11-30T05:00:23.000Z",
+      "completedAt": "2026-11-30T05:00:36.425Z",
+      "resultsAt": "2026-11-30T05:00:36.425Z",
+      "scheduled": true,
+      "errorCode": null,
+      "previousComparableScore": 80,
+      "previousComparableRevision": 2,
+      "changes": {
+        "resolved": 4,
+        "added": 0
+      }
+    },
+    {
+      "id": "68e57eed-2779-4a48-af6d-e1c2727b1a41",
+      "projectId": "4332422d-ad02-4097-a258-743e19fa4909",
+      "revision": 2,
+      "url": "http://club-remo-ribera-norte.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 80,
+      "pagesTotal": 5,
+      "pagesCompleted": 5,
+      "violationsCount": 9,
+      "failingRules": {
+        "critical": 3,
+        "serious": 2,
+        "moderate": 0,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-11-09T05:00:12.855Z",
+      "completedAt": "2026-11-09T05:00:21.651Z",
+      "resultsAt": "2026-11-09T05:00:21.651Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": 87,
+      "previousComparableRevision": 1,
+      "changes": {
+        "resolved": 1,
+        "added": 1
+      }
+    },
+    {
+      "id": "3f850c14-f4c9-4a95-a9f6-c8a70526e81a",
+      "projectId": "4332422d-ad02-4097-a258-743e19fa4909",
+      "revision": 1,
+      "url": "http://club-remo-ribera-norte.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 87,
+      "pagesTotal": 5,
+      "pagesCompleted": 5,
+      "violationsCount": 7,
+      "failingRules": {
+        "critical": 2,
+        "serious": 2,
+        "moderate": 1,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-10-19T05:00:00.656Z",
+      "completedAt": "2026-10-19T05:00:10.730Z",
+      "resultsAt": "2026-10-19T05:00:10.730Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": null,
+      "previousComparableRevision": null,
+      "changes": null
+    }
+  ],
+  "nextCursor": null
+}

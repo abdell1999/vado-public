@@ -1,0 +1,1204 @@
+{
+  "exportVersion": 1,
+  "generatedAt": "2026-12-06T11:35:09.252Z",
+  "scan": {
+    "id": "68e57eed-2779-4a48-af6d-e1c2727b1a41",
+    "revision": 2,
+    "url": "http://club-remo-ribera-norte.example/",
+    "mode": "LINKS",
+    "score": 80,
+    "createdAt": "2026-11-09T05:00:12.855Z",
+    "completedAt": "2026-11-09T05:00:21.651Z",
+    "axeVersion": "4.13.0",
+    "pagesTotal": 5,
+    "pagesCompleted": 5,
+    "meanReadingEase": 71
+  },
+  "report": {
+    "scanId": "68e57eed-2779-4a48-af6d-e1c2727b1a41",
+    "comparison": {
+      "comparedPages": 5,
+      "totalPages": 5,
+      "completedPages": 5,
+      "baselineScanIds": [
+        "3f850c14-f4c9-4a95-a9f6-c8a70526e81a"
+      ],
+      "baselineDate": "2026-10-19T05:00:10.730Z",
+      "scoreBefore": 87,
+      "scoreAfter": 80
+    },
+    "rules": [
+      {
+        "ruleId": "image-alt",
+        "impact": "critical",
+        "help": "Images must have alternative text",
+        "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+            "url": "http://club-remo-ribera-norte.example/",
+            "elements": 6
+          },
+          {
+            "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+            "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+            "elements": 6
+          }
+        ],
+        "elements": 12,
+        "compared": {
+          "pagesBefore": 1,
+          "elementsBefore": 6,
+          "pagesNow": 2,
+          "elementsNow": 12
+        }
+      },
+      {
+        "ruleId": "button-name",
+        "impact": "critical",
+        "help": "Buttons must have discernible text",
+        "description": "Ensure buttons have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+        "state": "NEW",
+        "pages": [
+          {
+            "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+            "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+            "elements": 1
+          }
+        ],
+        "elements": 1,
+        "compared": {
+          "pagesBefore": 0,
+          "elementsBefore": 0,
+          "pagesNow": 1,
+          "elementsNow": 1
+        }
+      },
+      {
+        "ruleId": "label",
+        "impact": "critical",
+        "help": "Form elements must have labels",
+        "description": "Ensure every form element has a label",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+            "url": "http://club-remo-ribera-norte.example/contacto/",
+            "elements": 1
+          }
+        ],
+        "elements": 1,
+        "compared": {
+          "pagesBefore": 1,
+          "elementsBefore": 1,
+          "pagesNow": 1,
+          "elementsNow": 1
+        }
+      },
+      {
+        "ruleId": "link-name",
+        "impact": "serious",
+        "help": "Links must have discernible text",
+        "description": "Ensure links have discernible text",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+            "url": "http://club-remo-ribera-norte.example/",
+            "elements": 6
+          },
+          {
+            "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+            "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+            "elements": 6
+          }
+        ],
+        "elements": 12,
+        "compared": {
+          "pagesBefore": 1,
+          "elementsBefore": 6,
+          "pagesNow": 2,
+          "elementsNow": 12
+        }
+      },
+      {
+        "ruleId": "color-contrast",
+        "impact": "serious",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+        "state": "STILL",
+        "pages": [
+          {
+            "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+            "url": "http://club-remo-ribera-norte.example/",
+            "elements": 3
+          },
+          {
+            "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+            "url": "http://club-remo-ribera-norte.example/eventos/",
+            "elements": 4
+          },
+          {
+            "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+            "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+            "elements": 1
+          }
+        ],
+        "elements": 8,
+        "compared": {
+          "pagesBefore": 3,
+          "elementsBefore": 8,
+          "pagesNow": 3,
+          "elementsNow": 8
+        }
+      },
+      {
+        "ruleId": "heading-order",
+        "impact": "moderate",
+        "help": "Heading levels should only increase by one",
+        "description": "Ensure the order of headings is semantically correct",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+        "state": "RESOLVED",
+        "pages": [],
+        "elements": 0,
+        "compared": {
+          "pagesBefore": 1,
+          "elementsBefore": 1,
+          "pagesNow": 0,
+          "elementsNow": 0
+        }
+      }
+    ]
+  },
+  "seo": {
+    "scanId": "68e57eed-2779-4a48-af6d-e1c2727b1a41",
+    "counts": {
+      "high": 0,
+      "medium": 0,
+      "low": 2
+    },
+    "groups": [
+      {
+        "check": "OPEN_GRAPH_MISSING",
+        "severity": "low",
+        "pages": [
+          {
+            "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+            "url": "http://club-remo-ribera-norte.example/"
+          },
+          {
+            "pageId": "cf6a54df-f466-4a77-885a-877b36f12bad",
+            "url": "http://club-remo-ribera-norte.example/escuela-de-remo/"
+          },
+          {
+            "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+            "url": "http://club-remo-ribera-norte.example/eventos/"
+          },
+          {
+            "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+            "url": "http://club-remo-ribera-norte.example/contacto/"
+          },
+          {
+            "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+            "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+          }
+        ],
+        "evidence": [
+          "og:title",
+          "og:description",
+          "og:image"
+        ],
+        "morePages": 0
+      },
+      {
+        "check": "TITLE_LENGTH",
+        "severity": "low",
+        "pages": [
+          {
+            "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+            "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+          }
+        ],
+        "evidence": [
+          "76 characters"
+        ],
+        "morePages": 0
+      }
+    ],
+    "pagesChecked": 5
+  },
+  "tech": {
+    "lookups": "on",
+    "version": 1,
+    "wordpress": {
+      "core": {
+        "kind": "core",
+        "name": "WordPress",
+        "slug": "wordpress",
+        "latest": "7.1.5",
+        "status": "OUTDATED",
+        "version": {
+          "value": "7.0.9",
+          "evidence": [
+            "generator: WordPress 7.0.9"
+          ],
+          "confidence": "confirmed"
+        },
+        "parentSlug": null,
+        "closedReason": null
+      },
+      "themes": [
+        {
+          "kind": "theme",
+          "name": "Remo Ribera Norte",
+          "slug": "remo-ribera-norte",
+          "latest": null,
+          "status": "NO_DATA",
+          "version": {
+            "value": "1.5.0",
+            "evidence": [
+              "http://club-remo-ribera-norte.example/wp-content/themes/remo-ribera-norte/style.css?ver=1.5.0"
+            ],
+            "confidence": "confirmed"
+          },
+          "parentSlug": "astra",
+          "closedReason": null
+        },
+        {
+          "kind": "theme",
+          "name": "Astra",
+          "slug": "astra",
+          "latest": "4.14.3",
+          "status": "OUTDATED",
+          "version": {
+            "value": "4.12.3",
+            "evidence": [
+              "http://club-remo-ribera-norte.example/wp-content/themes/astra/style.css?ver=4.12.3"
+            ],
+            "confidence": "confirmed"
+          },
+          "parentSlug": null,
+          "closedReason": null
+        }
+      ],
+      "plugins": [
+        {
+          "kind": "plugin",
+          "name": "Contact Form 7",
+          "slug": "contact-form-7",
+          "latest": "6.2.6",
+          "status": "OUTDATED",
+          "version": {
+            "value": "6.2.5",
+            "evidence": [
+              "http://club-remo-ribera-norte.example/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.5",
+              "http://club-remo-ribera-norte.example/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.5",
+              "http://club-remo-ribera-norte.example/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.5"
+            ],
+            "confidence": "probable"
+          },
+          "parentSlug": null,
+          "closedReason": null
+        },
+        {
+          "kind": "plugin",
+          "name": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin",
+          "slug": "instagram-feed",
+          "latest": "6.17.2",
+          "status": "OUTDATED",
+          "version": {
+            "value": "6.9.0",
+            "evidence": [
+              "http://club-remo-ribera-norte.example/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.9.0",
+              "http://club-remo-ribera-norte.example/wp-content/plugins/instagram-feed/js/sbi-scripts.min.js?ver=6.9.0"
+            ],
+            "confidence": "probable"
+          },
+          "parentSlug": null,
+          "closedReason": null
+        },
+        {
+          "kind": "plugin",
+          "name": "Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery",
+          "slug": "modula-best-grid-gallery",
+          "latest": "3.0.22",
+          "status": "OUTDATED",
+          "version": {
+            "value": "3.0.11",
+            "evidence": [
+              "http://club-remo-ribera-norte.example/wp-content/plugins/modula-best-grid-gallery/assets/css/front.css?ver=3.0.11",
+              "http://club-remo-ribera-norte.example/wp-content/plugins/modula-best-grid-gallery/assets/js/front/modula.min.js?ver=3.0.11"
+            ],
+            "confidence": "probable"
+          },
+          "parentSlug": null,
+          "closedReason": null
+        },
+        {
+          "kind": "plugin",
+          "name": "The Events Calendar",
+          "slug": "the-events-calendar",
+          "latest": "6.18.5.1",
+          "status": "OUTDATED",
+          "version": {
+            "value": "6.18.4.1",
+            "evidence": [
+              "http://club-remo-ribera-norte.example/wp-content/plugins/the-events-calendar/src/resources/css/widget-events-list-skeleton.min.css?ver=6.18.4.1",
+              "http://club-remo-ribera-norte.example/wp-content/plugins/the-events-calendar/src/resources/css/tribe-events-skeleton.min.css?ver=6.18.4.1"
+            ],
+            "confidence": "probable"
+          },
+          "parentSlug": null,
+          "closedReason": null
+        }
+      ]
+    },
+    "attribution": null,
+    "pagesChecked": 5,
+    "technologies": [
+      {
+        "id": "wordpress",
+        "name": "WordPress",
+        "version": "7.0.9",
+        "category": "cms",
+        "evidence": [
+          "url: http://club-remo-ribera-norte.example/wp-includes/css/dist/block-library/style.min.css?ver=7.0.9",
+          "url: http://club-remo-ribera-norte.example/wp-content/themes/astra/assets/css/minified/main.min.css?ver=4.12.3",
+          "url: http://club-remo-ribera-norte.example/wp-content/themes/astra/style.css?ver=4.12.3",
+          "url: http://club-remo-ribera-norte.example/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.5",
+          "url: http://club-remo-ribera-norte.example/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.9.0"
+        ]
+      },
+      {
+        "id": "contact-form-7",
+        "name": "Contact Form 7",
+        "version": null,
+        "category": "forms",
+        "evidence": [
+          "url: http://club-remo-ribera-norte.example/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.5",
+          "url: http://club-remo-ribera-norte.example/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.5",
+          "url: http://club-remo-ribera-norte.example/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.5"
+        ]
+      }
+    ],
+    "vulnerabilities": [
+      {
+        "id": "a81b1d68-022d-4513-ba62-fb353d0147af",
+        "cves": [
+          "CVE-2026-27085"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.13.12 - Authenticated (Shop Manager+) Arbitrary CSS Injection",
+        "rating": "high",
+        "fixedIn": "4.14.0",
+        "severity": "high",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a81b1d68-022d-4513-ba62-fb353d0147af?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a81b1d68-022d-4513-ba62-fb353d0147af?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      },
+      {
+        "id": "ea70ffaf-b78b-4550-b334-d105f25b3f61",
+        "cves": [
+          "CVE-2026-107659"
+        ],
+        "kind": "plugin",
+        "name": "Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery",
+        "slug": "modula-best-grid-gallery",
+        "title": "Modula Image Gallery <= 3.0.11 - Missing Authorization to Unauthenticated Sensitive Information Exposure via Exposed 'modulaSettings' REST field on the modula-gallery CPT",
+        "rating": "high",
+        "fixedIn": "3.0.12",
+        "severity": "high",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ea70ffaf-b78b-4550-b334-d105f25b3f61?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ea70ffaf-b78b-4550-b334-d105f25b3f61?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      },
+      {
+        "id": "4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b",
+        "cves": [
+          "CVE-2026-136214"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.13.0 - Authenticated (Custom+) Stored CSS Injection",
+        "rating": "medium",
+        "fixedIn": "4.14.0",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      },
+      {
+        "id": "acf2906b-1ee5-4272-bf6d-36a02023f658",
+        "cves": [
+          "CVE-2026-3534"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.12.3 - Authenticated (Contributor+) Stored Cross-Site Scripting via Post Meta",
+        "rating": "medium",
+        "fixedIn": "4.12.4",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/acf2906b-1ee5-4272-bf6d-36a02023f658?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/acf2906b-1ee5-4272-bf6d-36a02023f658?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      },
+      {
+        "id": "23e47daa-79e7-4ed3-a88a-0f090e9aa277",
+        "cves": [
+          "CVE-2025-4583"
+        ],
+        "kind": "plugin",
+        "name": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin",
+        "slug": "instagram-feed",
+        "title": "Smash Balloon Instagram Feed <= 6.9.0 (Free) & <= 6.8.0 (Pro) - Authenticated (Contributor+) Stored Cross-Site Scripting via `data-plugin` Attribute",
+        "rating": "medium",
+        "fixedIn": "6.9.1",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/23e47daa-79e7-4ed3-a88a-0f090e9aa277?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/23e47daa-79e7-4ed3-a88a-0f090e9aa277?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      },
+      {
+        "id": "33f1d8b9-3561-4347-8267-8c36d4c9071f",
+        "cves": [
+          "CVE-2026-15452"
+        ],
+        "kind": "plugin",
+        "name": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin",
+        "slug": "instagram-feed",
+        "title": "Smash Balloon Social Photo Feed <= 6.11.3 - Reflected Cross-Site Scripting via REQUEST_URI Query String",
+        "rating": "medium",
+        "fixedIn": "6.11.4",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/33f1d8b9-3561-4347-8267-8c36d4c9071f?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/33f1d8b9-3561-4347-8267-8c36d4c9071f?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      },
+      {
+        "id": "abe6366a-3729-474f-8920-b5ed2eeab906",
+        "cves": [
+          "CVE-2026-12002"
+        ],
+        "kind": "plugin",
+        "name": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin",
+        "slug": "instagram-feed",
+        "title": "Smash Balloon Social Photo Feed – Easy Social Feeds Plugin <= 6.11.1 - Cross-Site Request Forgery to oEmbed Access Token Overwrite via 'sbi_access_token' Parameter",
+        "rating": "medium",
+        "fixedIn": "6.11.2",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/abe6366a-3729-474f-8920-b5ed2eeab906?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/abe6366a-3729-474f-8920-b5ed2eeab906?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      },
+      {
+        "id": "58f33730-fb21-43f6-8044-d01855f9d88c",
+        "cves": [
+          "CVE-2026-105876"
+        ],
+        "kind": "plugin",
+        "name": "Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery",
+        "slug": "modula-best-grid-gallery",
+        "title": "Modula Image Gallery – Photo Grid & Video Gallery <= 3.0.11 - Unauthenticated Information Exposure",
+        "rating": "medium",
+        "fixedIn": "3.0.12",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/58f33730-fb21-43f6-8044-d01855f9d88c?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/58f33730-fb21-43f6-8044-d01855f9d88c?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      },
+      {
+        "id": "91d3cbc2-00ca-4384-a52d-84fe2f0328b3",
+        "cves": [
+          "CVE-2026-121976"
+        ],
+        "kind": "plugin",
+        "name": "Modula Image Gallery &#8211; Photo Grid &amp; Video Gallery",
+        "slug": "modula-best-grid-gallery",
+        "title": "Modula Image Gallery <= 3.0.17 - Authenticated (Author+) Stored Cross-Site Scripting via 'items' Parameter",
+        "rating": "medium",
+        "fixedIn": "3.0.18",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/91d3cbc2-00ca-4384-a52d-84fe2f0328b3?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/91d3cbc2-00ca-4384-a52d-84fe2f0328b3?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": true
+      }
+    ],
+    "vulnerabilityDataAt": "2026-12-05T17:31:58.653Z"
+  },
+  "pages": [
+    {
+      "url": "http://club-remo-ribera-norte.example/",
+      "pageTitle": "Club de Remo Ribera Norte – Remo en el río desde 1987",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 69,
+      "depth": 0,
+      "source": "WORKER",
+      "readability": {
+        "gap": null,
+        "band": "easy",
+        "lang": "es",
+        "score": 73,
+        "words": 103,
+        "formula": "szigriszt-pazos",
+        "sentences": 9,
+        "syllables": 202,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:title",
+            "og:description",
+            "og:image"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "image-alt",
+          "impact": "critical",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+          "wcagCriteria": [
+            "1.1.1"
+          ],
+          "elements": 6,
+          "targets": [
+            [
+              "a[href$=\"#sbi_1790\"] > img[width=\"300\"][height=\"300\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1791\"] > img[width=\"300\"][height=\"300\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1792\"] > img[width=\"300\"][height=\"300\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1793\"] > img[width=\"300\"][height=\"300\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1794\"] > img[width=\"300\"][height=\"300\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1795\"] > img[width=\"300\"][height=\"300\"]"
+            ]
+          ]
+        },
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.3"
+          ],
+          "elements": 3,
+          "targets": [
+            [
+              "article:nth-child(3) > .entry-meta"
+            ],
+            [
+              "article:nth-child(4) > .entry-meta"
+            ],
+            [
+              "article:nth-child(5) > .entry-meta"
+            ]
+          ]
+        },
+        {
+          "ruleId": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+          "wcagCriteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "elements": 6,
+          "targets": [
+            [
+              "a[href$=\"#sbi_1790\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1791\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1792\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1793\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1794\"]"
+            ],
+            [
+              "a[href$=\"#sbi_1795\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+      "pageTitle": "Escuela de remo – Club de Remo Ribera Norte",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 100,
+      "depth": 1,
+      "source": "WORKER",
+      "readability": {
+        "gap": "TOO_SHORT",
+        "band": null,
+        "lang": "es",
+        "score": null,
+        "words": 90,
+        "formula": "szigriszt-pazos",
+        "sentences": 11,
+        "syllables": 175,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/escuela-de-remo/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:title",
+            "og:description",
+            "og:image"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "url": "http://club-remo-ribera-norte.example/eventos/",
+      "pageTitle": "Calendario – Club de Remo Ribera Norte",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 92,
+      "depth": 1,
+      "source": "WORKER",
+      "readability": {
+        "gap": "TOO_SHORT",
+        "band": null,
+        "lang": "es",
+        "score": null,
+        "words": 66,
+        "formula": "szigriszt-pazos",
+        "sentences": 9,
+        "syllables": 137,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/eventos/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:title",
+            "og:description",
+            "og:image"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.3"
+          ],
+          "elements": 4,
+          "targets": [
+            [
+              "article:nth-child(3) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+            ],
+            [
+              "article:nth-child(4) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+            ],
+            [
+              "article:nth-child(5) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+            ],
+            [
+              "article:nth-child(6) > div:nth-child(2) > .tribe-events-calendar-list__event-datetime"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "url": "http://club-remo-ribera-norte.example/contacto/",
+      "pageTitle": "Contacto – Club de Remo Ribera Norte",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 85,
+      "depth": 1,
+      "source": "WORKER",
+      "readability": {
+        "gap": "TOO_SHORT",
+        "band": null,
+        "lang": "es",
+        "score": null,
+        "words": 68,
+        "formula": "szigriszt-pazos",
+        "sentences": 9,
+        "syllables": 159,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/contacto/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:title",
+            "og:description",
+            "og:image"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "label",
+          "impact": "critical",
+          "help": "Form elements must have labels",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "wcagCriteria": [
+            "4.1.2"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              "input[type=\"checkbox\"]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+      "pageTitle": "Regata de otoño: cuatro medallas para la cantera – Club de Remo Ribera Norte",
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "score": 54,
+      "depth": 1,
+      "source": "WORKER",
+      "readability": {
+        "gap": null,
+        "band": "easy",
+        "lang": "es",
+        "score": 68,
+        "words": 136,
+        "formula": "szigriszt-pazos",
+        "sentences": 11,
+        "syllables": 277,
+        "longSentences": []
+      },
+      "structureIssues": [],
+      "security": [
+        {
+          "check": "HTTP_PAGE",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+          ],
+          "severity": "high"
+        },
+        {
+          "check": "NO_CSP",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_FRAME_PROTECTION",
+          "evidence": [],
+          "severity": "medium"
+        },
+        {
+          "check": "NO_NOSNIFF",
+          "evidence": [],
+          "severity": "low"
+        },
+        {
+          "check": "NO_REFERRER_POLICY",
+          "evidence": [],
+          "severity": "low"
+        }
+      ],
+      "seo": [
+        {
+          "check": "OPEN_GRAPH_MISSING",
+          "evidence": [
+            "og:title",
+            "og:description",
+            "og:image"
+          ],
+          "severity": "low"
+        },
+        {
+          "check": "TITLE_LENGTH",
+          "evidence": [
+            "76 characters"
+          ],
+          "severity": "low"
+        }
+      ],
+      "violations": [
+        {
+          "ruleId": "button-name",
+          "impact": "critical",
+          "help": "Buttons must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "wcagCriteria": [
+            "4.1.2"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              "button"
+            ]
+          ]
+        },
+        {
+          "ruleId": "image-alt",
+          "impact": "critical",
+          "help": "Images must have alternative text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+          "wcagCriteria": [
+            "1.1.1"
+          ],
+          "elements": 6,
+          "targets": [
+            [
+              ".modula-item.effect-pufrobo:nth-child(1) > .modula-item-content > .modula-image.pic[width=\"400\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(2) > .modula-item-content > .modula-image.pic[width=\"400\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(3) > .modula-item-content > .modula-image.pic[width=\"400\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(4) > .modula-item-content > .modula-image.pic[width=\"400\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(5) > .modula-item-content > .modula-image.pic[width=\"400\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(6) > .modula-item-content > .modula-image.pic[width=\"400\"]"
+            ]
+          ]
+        },
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+          "wcagCriteria": [
+            "1.4.3"
+          ],
+          "elements": 1,
+          "targets": [
+            [
+              ".entry-meta"
+            ]
+          ]
+        },
+        {
+          "ruleId": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+          "wcagCriteria": [
+            "2.4.4",
+            "4.1.2"
+          ],
+          "elements": 6,
+          "targets": [
+            [
+              ".modula-item.effect-pufrobo:nth-child(1) > .modula-item-content > .tile-inner.modula-item-link[href$=\"#jtg-412\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(2) > .modula-item-content > .tile-inner.modula-item-link[href$=\"#jtg-412\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(3) > .modula-item-content > .tile-inner.modula-item-link[href$=\"#jtg-412\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(4) > .modula-item-content > .tile-inner.modula-item-link[href$=\"#jtg-412\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(5) > .modula-item-content > .tile-inner.modula-item-link[href$=\"#jtg-412\"]"
+            ],
+            [
+              ".modula-item.effect-pufrobo:nth-child(6) > .modula-item-content > .tile-inner.modula-item-link[href$=\"#jtg-412\"]"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

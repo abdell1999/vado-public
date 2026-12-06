@@ -1,0 +1,297 @@
+{
+  "scanId": "7f40b411-46a9-4769-96e3-ca1569980527",
+  "pagesChecked": 5,
+  "counts": {
+    "high": 2,
+    "medium": 4,
+    "low": 2
+  },
+  "groups": [
+    {
+      "check": "HTTP_PAGE",
+      "severity": "high",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "9dc259eb-2d82-4eff-a1e5-ece193176029",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/"
+          ]
+        },
+        {
+          "pageId": "754c18e8-316a-4437-a75f-03d96ceb9b14",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/escuela-de-remo/"
+          ]
+        },
+        {
+          "pageId": "beffa776-2627-44cd-8951-a065bffcf1ad",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/eventos/"
+          ]
+        },
+        {
+          "pageId": "1faa67a0-1128-497a-945a-c8fc0f122f93",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/contacto/"
+          ]
+        },
+        {
+          "pageId": "9bfc7083-8114-4def-8bd8-0300ae7ab59e",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": [
+            "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "high",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "a81b1d68-022d-4513-ba62-fb353d0147af",
+        "cves": [
+          "CVE-2026-27085"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.13.12 - Authenticated (Shop Manager+) Arbitrary CSS Injection",
+        "rating": "high",
+        "fixedIn": "4.14.0",
+        "severity": "high",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a81b1d68-022d-4513-ba62-fb353d0147af?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/a81b1d68-022d-4513-ba62-fb353d0147af?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      }
+    },
+    {
+      "check": "NO_CSP",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "9dc259eb-2d82-4eff-a1e5-ece193176029",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "754c18e8-316a-4437-a75f-03d96ceb9b14",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "beffa776-2627-44cd-8951-a065bffcf1ad",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "1faa67a0-1128-497a-945a-c8fc0f122f93",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "9bfc7083-8114-4def-8bd8-0300ae7ab59e",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "9dc259eb-2d82-4eff-a1e5-ece193176029",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "754c18e8-316a-4437-a75f-03d96ceb9b14",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "beffa776-2627-44cd-8951-a065bffcf1ad",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "1faa67a0-1128-497a-945a-c8fc0f122f93",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "9bfc7083-8114-4def-8bd8-0300ae7ab59e",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b",
+        "cves": [
+          "CVE-2026-136214"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.13.0 - Authenticated (Custom+) Stored CSS Injection",
+        "rating": "medium",
+        "fixedIn": "4.14.0",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/4d1fb73d-dd3b-4e35-aeae-4dcdcd66787b?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      }
+    },
+    {
+      "check": "TECH_VULNERABLE",
+      "severity": "medium",
+      "library": null,
+      "pagesCount": 0,
+      "pages": [],
+      "tech": {
+        "id": "acf2906b-1ee5-4272-bf6d-36a02023f658",
+        "cves": [
+          "CVE-2026-3534"
+        ],
+        "kind": "theme",
+        "name": "Astra",
+        "slug": "astra",
+        "title": "Astra <= 4.12.3 - Authenticated (Contributor+) Stored Cross-Site Scripting via Post Meta",
+        "rating": "medium",
+        "fixedIn": "4.12.4",
+        "severity": "medium",
+        "recordUrl": "https://www.wordfence.com/threat-intel/vulnerabilities/id/acf2906b-1ee5-4272-bf6d-36a02023f658?source=api-prod",
+        "reference": "https://www.wordfence.com/threat-intel/vulnerabilities/id/acf2906b-1ee5-4272-bf6d-36a02023f658?source=api-prod",
+        "copyrights": [
+          {
+            "party": "defiant",
+            "notice": "Copyright 2012-2026 Defiant Inc.",
+            "license": "Defiant hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute this software vulnerability information. Any copy of the software vulnerability information you make for such purposes is authorized provided that you include a hyperlink to this vulnerability record and reproduce Defiant's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/"
+          },
+          {
+            "party": "mitre",
+            "notice": "Copyright 1999-2026 The MITRE Corporation",
+            "license": "CVE Usage: MITRE hereby grants you a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute Common Vulnerabilities and Exposures (CVE®). Any copy you make for such purposes is authorized provided that you reproduce MITRE's copyright designation and this license in any such copy.",
+            "licenseUrl": "https://www.cve.org/Legal/TermsOfUse"
+          }
+        ],
+        "onProbableVersion": false
+      }
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "9dc259eb-2d82-4eff-a1e5-ece193176029",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "754c18e8-316a-4437-a75f-03d96ceb9b14",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "beffa776-2627-44cd-8951-a065bffcf1ad",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "1faa67a0-1128-497a-945a-c8fc0f122f93",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "9bfc7083-8114-4def-8bd8-0300ae7ab59e",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "severity": "low",
+      "library": null,
+      "pagesCount": 5,
+      "pages": [
+        {
+          "pageId": "9dc259eb-2d82-4eff-a1e5-ece193176029",
+          "url": "http://club-remo-ribera-norte.example/",
+          "evidence": []
+        },
+        {
+          "pageId": "754c18e8-316a-4437-a75f-03d96ceb9b14",
+          "url": "http://club-remo-ribera-norte.example/escuela-de-remo/",
+          "evidence": []
+        },
+        {
+          "pageId": "beffa776-2627-44cd-8951-a065bffcf1ad",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "evidence": []
+        },
+        {
+          "pageId": "1faa67a0-1128-497a-945a-c8fc0f122f93",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "evidence": []
+        },
+        {
+          "pageId": "9bfc7083-8114-4def-8bd8-0300ae7ab59e",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "evidence": []
+        }
+      ]
+    }
+  ]
+}

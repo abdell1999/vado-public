@@ -1,0 +1,386 @@
+{
+  "id": "72a8a2b8-e612-44ce-84b0-000e691e4696",
+  "scanId": "41ac72df-d2c9-4655-8d01-45b41c2b8580",
+  "url": "http://horno-lucia.example/",
+  "depth": 0,
+  "position": 0,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 81,
+  "pageTitle": "Horno Lucía · Pan de masa madre y bollería en tu barrio",
+  "source": "WORKER",
+  "durationMs": 1554,
+  "readingEase": 75,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 2
+  },
+  "outline": {
+    "issues": [
+      "SKIPPED_LEVEL"
+    ],
+    "headings": [
+      {
+        "text": "Pan de masa madre hecho cada mañana en el barrio",
+        "level": 1
+      },
+      {
+        "text": "Navidad en el obrador",
+        "level": 2
+      },
+      {
+        "text": "Roscón de Reyes por encargo",
+        "level": 4,
+        "skippedFrom": 2
+      },
+      {
+        "text": "Nuestro obrador",
+        "level": 2
+      },
+      {
+        "text": "Lo más pedido",
+        "level": 2
+      },
+      {
+        "text": "Hogaza de centeno",
+        "level": 3
+      },
+      {
+        "text": "Cruasán de mantequilla",
+        "level": 3
+      },
+      {
+        "text": "Magdalenas de aceite (6 u.)",
+        "level": 3
+      },
+      {
+        "text": "Horario",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "region",
+        "label": "Navidad en el obrador"
+      },
+      {
+        "role": "region",
+        "label": "Nuestro obrador"
+      },
+      {
+        "role": "region",
+        "label": "Lo más pedido"
+      },
+      {
+        "role": "region",
+        "label": "Horario"
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "es",
+    "score": 75,
+    "words": 135,
+    "formula": "szigriszt-pazos",
+    "sentences": 14,
+    "syllables": 264,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://horno-lucia.example/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "DESCRIPTION_LENGTH",
+      "evidence": [
+        "23 characters"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:description"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "e620cadf-f6e9-43d5-8414-e63a5888e3bd",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "dab18d0d-5562-4962-8a3d-86a228f26d06",
+          "html": "<p class=\"promo\"><strong>Este domingo:</strong> tarta de Santiago a 18 € y hogaza de centeno a mitad de precio a partir de las 13:00.</p>",
+          "target": [
+            ".promo"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.94 (foreground color: #c9a26b, background color: #f6e7cf, font size: 12.8pt (17px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#f6e7cf",
+                  "fgColor": "#c9a26b",
+                  "fontSize": "12.8pt (17px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 1.94,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 1.94 (foreground color: #c9a26b, background color: #f6e7cf, font size: 12.8pt (17px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "1917250c-fbb2-4294-a660-47db19798767",
+          "html": "<strong>Este domingo:</strong>",
+          "target": [
+            ".promo > strong"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.94 (foreground color: #c9a26b, background color: #f6e7cf, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#f6e7cf",
+                  "fgColor": "#c9a26b",
+                  "fontSize": "12.8pt (17px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 1.94,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 1.94 (foreground color: #c9a26b, background color: #f6e7cf, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "436b2346-94ed-4823-a8ac-e4c1ffa774b5",
+          "html": "<h2 id=\"titulo-navidad\">Navidad en el obrador</h2>",
+          "target": [
+            "#titulo-navidad"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 19.1pt (25.5px), font weight: bold). Expected contrast ratio of 3:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#d4a017",
+                  "fgColor": "#ffffff",
+                  "fontSize": "19.1pt (25.5px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 2.37,
+                  "expectedContrastRatio": "3:1"
+                },
+                "message": "Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 19.1pt (25.5px), font weight: bold). Expected contrast ratio of 3:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "0d773a48-ec95-4c35-b831-aa0c0aa70fa0",
+          "html": "<h4>Roscón de Reyes por encargo</h4>",
+          "target": [
+            "h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#d4a017",
+                  "fgColor": "#ffffff",
+                  "fontSize": "12.8pt (17px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 2.37,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: bold). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "4079dd3a-5350-45d3-95aa-f439b7c9c8aa",
+          "html": "<p>Desde el 15 de diciembre aceptamos encargos de roscón (de nata, de trufa o sin relleno). Los días 5 y 6 de enero solo servimos los roscones encargados.</p>",
+          "target": [
+            ".navidad > p"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#d4a017",
+                  "fgColor": "#ffffff",
+                  "fontSize": "12.8pt (17px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.37,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.37 (foreground color: #ffffff, background color: #d4a017, font size: 12.8pt (17px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "a402af66-b3ba-479f-afba-a9b01f17aaec",
+      "ruleId": "link-in-text-block",
+      "impact": "serious",
+      "help": "Links must be distinguishable without relying on color",
+      "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-in-text-block?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag141"
+      ],
+      "nodes": [
+        {
+          "id": "7cf77b67-da10-4769-b7c7-0c0d2689731d",
+          "html": "<a class=\"enlace-suave\" href=\"/productos/\">nuestros productos</a>",
+          "target": [
+            ".enlace-suave"
+          ],
+          "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 1.63:1 with the surrounding text. (Minimum contrast is 3:1, link text: #6b4a33, surrounding text: #3b2f2a)\n  The link has no styling (such as underline) to distinguish it from the surrounding text",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "link-in-text-block",
+                "data": {
+                  "nodeColor": "#6b4a33",
+                  "messageKey": "fgContrast",
+                  "parentColor": "#3b2f2a",
+                  "contrastRatio": 1.63,
+                  "requiredContrastRatio": 3
+                },
+                "message": "The link has insufficient color contrast of 1.63:1 with the surrounding text. (Minimum contrast is 3:1, link text: #6b4a33, surrounding text: #3b2f2a)"
+              },
+              {
+                "id": "link-in-text-block-style",
+                "data": null,
+                "message": "The link has no styling (such as underline) to distinguish it from the surrounding text"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "c99e97ca-7ce8-45ff-885e-be6b4621debb",
+      "ruleId": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "description": "Ensure the order of headings is semantically correct",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+      "wcagTags": [],
+      "nodes": [
+        {
+          "id": "112e8959-6b45-44b5-bfec-73bd52480e3b",
+          "html": "<h4>Roscón de Reyes por encargo</h4>",
+          "target": [
+            "h4"
+          ],
+          "failureSummary": "Fix any of the following:\n  Heading order invalid",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "heading-order",
+                "data": null,
+                "message": "Heading order invalid"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

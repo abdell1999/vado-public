@@ -1,0 +1,101 @@
+{
+  "scanId": "55eac2a7-f61c-4d9a-ba98-c12a317d0f11",
+  "comparison": null,
+  "rules": [
+    {
+      "ruleId": "label",
+      "impact": "critical",
+      "help": "Form elements must have labels",
+      "description": "Ensure every form element has a label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "bd56d7ab-6b79-4025-ab16-409de05d9d3d",
+          "url": "http://horno-lucia.example/contacto/",
+          "elements": 1
+        },
+        {
+          "pageId": "ca3f211f-61ad-463e-8951-86d7aa2f3dfa",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+          "elements": 1
+        }
+      ],
+      "elements": 2,
+      "compared": null
+    },
+    {
+      "ruleId": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "00dc6009-ead9-4a3b-ac3e-fe42eee265ec",
+          "url": "http://horno-lucia.example/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "00dc6009-ead9-4a3b-ac3e-fe42eee265ec",
+          "url": "http://horno-lucia.example/",
+          "elements": 2
+        },
+        {
+          "pageId": "ca3f211f-61ad-463e-8951-86d7aa2f3dfa",
+          "url": "http://horno-lucia.example/productos/hogaza-de-centeno/",
+          "elements": 1
+        }
+      ],
+      "elements": 3,
+      "compared": null
+    },
+    {
+      "ruleId": "html-has-lang",
+      "impact": "serious",
+      "help": "<html> element must have a lang attribute",
+      "description": "Ensure every HTML document has a lang attribute",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/html-has-lang?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "bd56d7ab-6b79-4025-ab16-409de05d9d3d",
+          "url": "http://horno-lucia.example/contacto/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "f588f71a-6305-42be-b6be-a94fb5a8d4ed",
+          "url": "http://horno-lucia.example/productos/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    }
+  ]
+}

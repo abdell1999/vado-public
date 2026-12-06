@@ -1,0 +1,162 @@
+{
+  "scanId": "68e57eed-2779-4a48-af6d-e1c2727b1a41",
+  "comparison": {
+    "comparedPages": 5,
+    "totalPages": 5,
+    "completedPages": 5,
+    "baselineScanIds": [
+      "3f850c14-f4c9-4a95-a9f6-c8a70526e81a"
+    ],
+    "baselineDate": "2026-10-19T05:00:10.730Z",
+    "scoreBefore": 87,
+    "scoreAfter": 80
+  },
+  "rules": [
+    {
+      "ruleId": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "elements": 6
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "elements": 6
+        }
+      ],
+      "elements": 12,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 6,
+        "pagesNow": 2,
+        "elementsNow": 12
+      }
+    },
+    {
+      "ruleId": "button-name",
+      "impact": "critical",
+      "help": "Buttons must have discernible text",
+      "description": "Ensure buttons have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+      "state": "NEW",
+      "pages": [
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": {
+        "pagesBefore": 0,
+        "elementsBefore": 0,
+        "pagesNow": 1,
+        "elementsNow": 1
+      }
+    },
+    {
+      "ruleId": "label",
+      "impact": "critical",
+      "help": "Form elements must have labels",
+      "description": "Ensure every form element has a label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "7aa8d66a-2f30-4aff-94bd-38eae4266d5c",
+          "url": "http://club-remo-ribera-norte.example/contacto/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 1,
+        "pagesNow": 1,
+        "elementsNow": 1
+      }
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "elements": 6
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "elements": 6
+        }
+      ],
+      "elements": 12,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 6,
+        "pagesNow": 2,
+        "elementsNow": 12
+      }
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "state": "STILL",
+      "pages": [
+        {
+          "pageId": "97fd7f54-3973-4b23-b29c-34bdd778fa6c",
+          "url": "http://club-remo-ribera-norte.example/",
+          "elements": 3
+        },
+        {
+          "pageId": "c658a163-bf0f-4476-890c-bf7113365aa6",
+          "url": "http://club-remo-ribera-norte.example/eventos/",
+          "elements": 4
+        },
+        {
+          "pageId": "04f64c35-dbeb-47ff-bed1-7b3e250868f9",
+          "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+          "elements": 1
+        }
+      ],
+      "elements": 8,
+      "compared": {
+        "pagesBefore": 3,
+        "elementsBefore": 8,
+        "pagesNow": 3,
+        "elementsNow": 8
+      }
+    },
+    {
+      "ruleId": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "description": "Ensure the order of headings is semantically correct",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+      "state": "RESOLVED",
+      "pages": [],
+      "elements": 0,
+      "compared": {
+        "pagesBefore": 1,
+        "elementsBefore": 1,
+        "pagesNow": 0,
+        "elementsNow": 0
+      }
+    }
+  ]
+}

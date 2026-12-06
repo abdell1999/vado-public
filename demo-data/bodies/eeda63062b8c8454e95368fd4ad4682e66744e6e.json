@@ -1,0 +1,265 @@
+{
+  "id": "a967e3a2-3cb8-4f6f-bf5f-5e942bc7a942",
+  "scanId": "2d91257e-248f-4526-9160-be63eabd9e63",
+  "url": "http://arcos-consultores.example/case-studies/",
+  "depth": 1,
+  "position": 2,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 77,
+  "pageTitle": "Arcos Consultores",
+  "source": "WORKER",
+  "durationMs": 1597,
+  "readingEase": 73,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 3
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 1,
+    "low": 2
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Case studies",
+        "level": 1
+      },
+      {
+        "text": "Packaging plant, 240 employees",
+        "level": 2
+      },
+      {
+        "text": "Food processor, 410 employees",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Main"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "en",
+    "score": 73,
+    "words": 115,
+    "formula": "flesch",
+    "sentences": 11,
+    "syllables": 167,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://arcos-consultores.example/case-studies/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "COOKIE_NO_SAMESITE",
+      "evidence": [
+        "arcos_visitor"
+      ],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "DESCRIPTION_MISSING",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "CANONICAL_MISSING",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "1581791d-19df-4870-ba08-60420a49b449",
+      "ruleId": "button-name",
+      "impact": "critical",
+      "help": "Buttons must have discernible text",
+      "description": "Ensure buttons have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+      "wcagTags": [
+        "wcag2a",
+        "wcag412"
+      ],
+      "nodes": [
+        {
+          "id": "df2031b6-33b1-491e-846b-da209b13361f",
+          "html": "<button class=\"search-toggle\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10\" cy=\"10\" r=\"7\" fill=\"none\" stroke=\"#1c2430\" stroke-width=\"2\"></circle><path d=\"M15 15l6 6\" stroke=\"#1c2430\" stroke-width=\"2\"></path></svg></button>",
+          "target": [
+            ".search-toggle"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "button-has-visible-text",
+                "data": null,
+                "message": "Element does not have inner text that is visible to screen readers"
+              },
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              },
+              {
+                "id": "implicit-label",
+                "data": null,
+                "message": "Element does not have an implicit (wrapped) <label>"
+              },
+              {
+                "id": "explicit-label",
+                "data": null,
+                "message": "Element does not have an explicit <label>"
+              },
+              {
+                "id": "presentational-role",
+                "data": null,
+                "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "16e68edb-136c-4b95-aaf4-d1d48ec94ca4",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "b60f13d0-6f9e-426c-ad69-59fe669e6b33",
+          "html": "<span class=\"figure-big\">−38%</span>",
+          "target": [
+            "section:nth-child(3) > p:nth-child(2) > .figure-big"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#b8bec6",
+                  "fontSize": "26.4pt (35.2px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 1.87,
+                  "expectedContrastRatio": "3:1"
+                },
+                "message": "Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1"
+              }
+            ],
+            "none": []
+          }
+        },
+        {
+          "id": "56d2a12a-fd96-4325-9ff4-57f8d83fe4c8",
+          "html": "<span class=\"figure-big\">€2.1M</span>",
+          "target": [
+            "section:nth-child(4) > p:nth-child(2) > .figure-big"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#ffffff",
+                  "fgColor": "#b8bec6",
+                  "fontSize": "26.4pt (35.2px)",
+                  "fontWeight": "bold",
+                  "messageKey": null,
+                  "contrastRatio": 1.87,
+                  "expectedContrastRatio": "3:1"
+                },
+                "message": "Element has insufficient color contrast of 1.87 (foreground color: #b8bec6, background color: #ffffff, font size: 26.4pt (35.2px), font weight: bold). Expected contrast ratio of 3:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

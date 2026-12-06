@@ -1,0 +1,212 @@
+{
+  "id": "facfb336-681d-470b-87d8-b3855d58f416",
+  "scanId": "0e46dbf2-2577-4791-9b46-dd349c292a9d",
+  "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+  "depth": 1,
+  "position": 3,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 84,
+  "pageTitle": "A 20-point supply chain audit checklist | Arcos Consultores",
+  "source": "WORKER",
+  "durationMs": 1541,
+  "readingEase": 80,
+  "securityCounts": {
+    "high": 1,
+    "medium": 1,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 2
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "A 20-point supply chain audit checklist",
+        "level": 1
+      },
+      {
+        "text": "Demand and forecasting",
+        "level": 2
+      },
+      {
+        "text": "Inventory",
+        "level": 2
+      },
+      {
+        "text": "Production",
+        "level": 2
+      },
+      {
+        "text": "Suppliers",
+        "level": 2
+      },
+      {
+        "text": "Reporting",
+        "level": 2
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Main"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "en",
+    "score": 80,
+    "words": 282,
+    "formula": "flesch",
+    "sentences": 27,
+    "syllables": 386,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://arcos-consultores.example/insights/supply-chain-audit-checklist/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "CSP_UNSAFE",
+      "evidence": [
+        "script-src 'self' 'unsafe-inline'"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "CANONICAL_MISSING",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": [
+    {
+      "id": "b1cc6504-0f44-43b2-94bf-9c3b6662b001",
+      "ruleId": "aria-dialog-name",
+      "impact": "serious",
+      "help": "ARIA dialog and alertdialog nodes should have an accessible name",
+      "description": "Ensure every ARIA dialog and alertdialog node has an accessible name",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/aria-dialog-name?application=axeAPI",
+      "wcagTags": [],
+      "nodes": [
+        {
+          "id": "6d299e4a-2bf7-4b62-a4fc-e0053922ba98",
+          "html": "<div class=\"cookie-banner\" role=\"dialog\">\n    <p>We use one first-party cookie to count returning visitors. No advertising, no third parties.</p>\n    <button type=\"button\">OK</button>\n  </div>",
+          "target": [
+            ".cookie-banner"
+          ],
+          "failureSummary": "Fix any of the following:\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "aria-label",
+                "data": null,
+                "message": "aria-label attribute does not exist or is empty"
+              },
+              {
+                "id": "aria-labelledby",
+                "data": null,
+                "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+              },
+              {
+                "id": "non-empty-title",
+                "data": {
+                  "messageKey": "noAttr"
+                },
+                "message": "Element has no title attribute"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "06cb55ce-9785-4822-b951-366a6b280ccd",
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "wcagTags": [
+        "wcag2aa",
+        "wcag143"
+      ],
+      "nodes": [
+        {
+          "id": "bf2a7f1d-6b4c-4107-af5b-31f95986635a",
+          "html": "<p class=\"byline\">Insights · Tomás Ruiz · 6 minute read</p>",
+          "target": [
+            ".byline"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.07 (foreground color: #aab1ba, background color: #fbfaf7, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1",
+          "checks": {
+            "all": [],
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "bgColor": "#fbfaf7",
+                  "fgColor": "#aab1ba",
+                  "fontSize": "11.4pt (15.2px)",
+                  "fontWeight": "normal",
+                  "messageKey": null,
+                  "contrastRatio": 2.07,
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "message": "Element has insufficient color contrast of 2.07 (foreground color: #aab1ba, background color: #fbfaf7, font size: 11.4pt (15.2px), font weight: normal). Expected contrast ratio of 4.5:1"
+              }
+            ],
+            "none": []
+          }
+        }
+      ]
+    }
+  ]
+}

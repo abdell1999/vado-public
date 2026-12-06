@@ -1,0 +1,23 @@
+{
+  "id": "7bca2f6d-d7de-4fa1-af8d-f3a253641ade",
+  "orgId": "0937facf-a7f1-4c01-9d64-0e889f4eb768",
+  "name": "Horno Lucía",
+  "baseUrl": "http://horno-lucia.example",
+  "createdAt": "2026-10-22T11:29:14.183Z",
+  "lastScan": {
+    "id": "cccf6977-242f-4da4-9fdc-9ee6a9fa41ca",
+    "revision": 3,
+    "score": 96,
+    "completedAt": "2026-12-05T11:29:50.487Z",
+    "resultsAt": "2026-12-05T11:29:50.487Z",
+    "failingRules": {
+      "critical": 0,
+      "serious": 2,
+      "moderate": 0,
+      "minor": 0
+    },
+    "pagesCompleted": 4,
+    "pagesTotal": 4,
+    "previousScore": 78
+  }
+}

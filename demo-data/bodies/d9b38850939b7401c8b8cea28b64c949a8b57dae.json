@@ -1,0 +1,177 @@
+{
+  "scanId": "2d91257e-248f-4526-9160-be63eabd9e63",
+  "comparison": null,
+  "rules": [
+    {
+      "ruleId": "button-name",
+      "impact": "critical",
+      "help": "Buttons must have discernible text",
+      "description": "Ensure buttons have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "ffaad1d2-353e-4d25-8bb4-0b296ce9fbd0",
+          "url": "http://arcos-consultores.example/",
+          "elements": 1
+        },
+        {
+          "pageId": "4181b409-8108-4ac5-a4f1-4f8ef6f2adea",
+          "url": "http://arcos-consultores.example/services/",
+          "elements": 1
+        },
+        {
+          "pageId": "a967e3a2-3cb8-4f6f-bf5f-5e942bc7a942",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "elements": 1
+        },
+        {
+          "pageId": "fb9f4078-bfb9-4fc5-9993-8b82b0b58d5c",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "elements": 1
+        },
+        {
+          "pageId": "55631156-f974-4692-ba93-242b53839efb",
+          "url": "http://arcos-consultores.example/about/",
+          "elements": 1
+        },
+        {
+          "pageId": "1ae05c1c-1585-4a98-8dd3-c36003ac0661",
+          "url": "http://arcos-consultores.example/contact/",
+          "elements": 1
+        }
+      ],
+      "elements": 6,
+      "compared": null
+    },
+    {
+      "ruleId": "image-alt",
+      "impact": "critical",
+      "help": "Images must have alternative text",
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/image-alt?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "ffaad1d2-353e-4d25-8bb4-0b296ce9fbd0",
+          "url": "http://arcos-consultores.example/",
+          "elements": 4
+        }
+      ],
+      "elements": 4,
+      "compared": null
+    },
+    {
+      "ruleId": "label",
+      "impact": "critical",
+      "help": "Form elements must have labels",
+      "description": "Ensure every form element has a label",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "1ae05c1c-1585-4a98-8dd3-c36003ac0661",
+          "url": "http://arcos-consultores.example/contact/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    },
+    {
+      "ruleId": "color-contrast",
+      "impact": "serious",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "ffaad1d2-353e-4d25-8bb4-0b296ce9fbd0",
+          "url": "http://arcos-consultores.example/",
+          "elements": 1
+        },
+        {
+          "pageId": "a967e3a2-3cb8-4f6f-bf5f-5e942bc7a942",
+          "url": "http://arcos-consultores.example/case-studies/",
+          "elements": 2
+        },
+        {
+          "pageId": "fb9f4078-bfb9-4fc5-9993-8b82b0b58d5c",
+          "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+          "elements": 1
+        }
+      ],
+      "elements": 4,
+      "compared": null
+    },
+    {
+      "ruleId": "link-name",
+      "impact": "serious",
+      "help": "Links must have discernible text",
+      "description": "Ensure links have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/link-name?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "4181b409-8108-4ac5-a4f1-4f8ef6f2adea",
+          "url": "http://arcos-consultores.example/services/",
+          "elements": 2
+        }
+      ],
+      "elements": 2,
+      "compared": null
+    },
+    {
+      "ruleId": "autocomplete-valid",
+      "impact": "serious",
+      "help": "autocomplete attribute must be used correctly",
+      "description": "Ensure the autocomplete attribute is correct and suitable for the form field",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/autocomplete-valid?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "1ae05c1c-1585-4a98-8dd3-c36003ac0661",
+          "url": "http://arcos-consultores.example/contact/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    },
+    {
+      "ruleId": "list",
+      "impact": "serious",
+      "help": "<ul> and <ol> must only directly contain <li>, <script> or <template> elements",
+      "description": "Ensure that lists are structured correctly",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/list?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "55631156-f974-4692-ba93-242b53839efb",
+          "url": "http://arcos-consultores.example/about/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    },
+    {
+      "ruleId": "heading-order",
+      "impact": "moderate",
+      "help": "Heading levels should only increase by one",
+      "description": "Ensure the order of headings is semantically correct",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/heading-order?application=axeAPI",
+      "state": null,
+      "pages": [
+        {
+          "pageId": "4181b409-8108-4ac5-a4f1-4f8ef6f2adea",
+          "url": "http://arcos-consultores.example/services/",
+          "elements": 1
+        }
+      ],
+      "elements": 1,
+      "compared": null
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "id": "0e46dbf2-2577-4791-9b46-dd349c292a9d",
+      "projectId": "a044cef4-69b3-4734-b674-518a9b4cad6c",
+      "revision": 2,
+      "url": "http://arcos-consultores.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 78,
+      "pagesTotal": 7,
+      "pagesCompleted": 6,
+      "violationsCount": 15,
+      "failingRules": {
+        "critical": 2,
+        "serious": 6,
+        "moderate": 0,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-11-11T21:29:28.398Z",
+      "completedAt": "2026-11-11T21:29:44.040Z",
+      "resultsAt": "2026-11-11T21:29:44.040Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": 72,
+      "previousComparableRevision": 1,
+      "changes": {
+        "resolved": 2,
+        "added": 2
+      }
+    },
+    {
+      "id": "2d91257e-248f-4526-9160-be63eabd9e63",
+      "projectId": "a044cef4-69b3-4734-b674-518a9b4cad6c",
+      "revision": 1,
+      "url": "http://arcos-consultores.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 72,
+      "pagesTotal": 7,
+      "pagesCompleted": 6,
+      "violationsCount": 15,
+      "failingRules": {
+        "critical": 3,
+        "serious": 4,
+        "moderate": 1,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-10-21T21:29:14.183Z",
+      "completedAt": "2026-10-21T21:29:27.884Z",
+      "resultsAt": "2026-10-21T21:29:27.884Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": null,
+      "previousComparableRevision": null,
+      "changes": null
+    }
+  ],
+  "nextCursor": null
+}

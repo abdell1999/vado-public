@@ -1,0 +1,23 @@
+{
+  "id": "a044cef4-69b3-4734-b674-518a9b4cad6c",
+  "orgId": "0937facf-a7f1-4c01-9d64-0e889f4eb768",
+  "name": "Arcos Consultores",
+  "baseUrl": "http://arcos-consultores.example",
+  "createdAt": "2026-10-19T21:29:14.183Z",
+  "lastScan": {
+    "id": "f9a094e6-49c4-469e-b6aa-5d62d7a2db22",
+    "revision": 3,
+    "score": 87,
+    "completedAt": "2026-12-02T21:30:02.846Z",
+    "resultsAt": "2026-12-02T21:30:02.846Z",
+    "failingRules": {
+      "critical": 2,
+      "serious": 4,
+      "moderate": 0,
+      "minor": 1
+    },
+    "pagesCompleted": 6,
+    "pagesTotal": 7,
+    "previousScore": 78
+  }
+}

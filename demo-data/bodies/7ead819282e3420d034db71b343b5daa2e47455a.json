@@ -1,0 +1,197 @@
+{
+  "id": "2d91257e-248f-4526-9160-be63eabd9e63",
+  "projectId": "a044cef4-69b3-4734-b674-518a9b4cad6c",
+  "revision": 1,
+  "url": "http://arcos-consultores.example/",
+  "mode": "LINKS",
+  "maxPages": 10,
+  "maxDepth": 2,
+  "status": "COMPLETED",
+  "score": 72,
+  "failingRules": {
+    "critical": 3,
+    "serious": 4,
+    "moderate": 1,
+    "minor": 0
+  },
+  "previousComparableScore": null,
+  "previousComparableRevision": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "axeVersion": "4.13.0",
+  "durationMs": 13669,
+  "createdAt": "2026-10-21T21:29:14.183Z",
+  "startedAt": "2026-10-21T21:29:14.215Z",
+  "completedAt": "2026-10-21T21:29:27.884Z",
+  "resultsAt": "2026-10-21T21:29:27.884Z",
+  "pages": [
+    {
+      "id": "ffaad1d2-353e-4d25-8bb4-0b296ce9fbd0",
+      "url": "http://arcos-consultores.example/",
+      "depth": 0,
+      "position": 0,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 62,
+      "pageTitle": "Arcos Consultores | Operations consulting",
+      "source": "WORKER",
+      "violationsCount": 3,
+      "readingEase": 72,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 3
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 3
+      }
+    },
+    {
+      "id": "4181b409-8108-4ac5-a4f1-4f8ef6f2adea",
+      "url": "http://arcos-consultores.example/services/",
+      "depth": 1,
+      "position": 1,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 74,
+      "pageTitle": "Arcos Consultores",
+      "source": "WORKER",
+      "violationsCount": 3,
+      "readingEase": 70,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 3
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 3
+      }
+    },
+    {
+      "id": "a967e3a2-3cb8-4f6f-bf5f-5e942bc7a942",
+      "url": "http://arcos-consultores.example/case-studies/",
+      "depth": 1,
+      "position": 2,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 77,
+      "pageTitle": "Arcos Consultores",
+      "source": "WORKER",
+      "violationsCount": 2,
+      "readingEase": 73,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 3
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 1,
+        "low": 2
+      }
+    },
+    {
+      "id": "fb9f4078-bfb9-4fc5-9993-8b82b0b58d5c",
+      "url": "http://arcos-consultores.example/insights/supply-chain-audit-checklist/",
+      "depth": 1,
+      "position": 3,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 77,
+      "pageTitle": "Supply chain audit checklist",
+      "source": "WORKER",
+      "violationsCount": 2,
+      "readingEase": 80,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 3
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 4
+      }
+    },
+    {
+      "id": "55631156-f974-4692-ba93-242b53839efb",
+      "url": "http://arcos-consultores.example/about/",
+      "depth": 1,
+      "position": 4,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 77,
+      "pageTitle": "Arcos Consultores",
+      "source": "WORKER",
+      "violationsCount": 2,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 3
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 0,
+        "low": 3
+      }
+    },
+    {
+      "id": "1ae05c1c-1585-4a98-8dd3-c36003ac0661",
+      "url": "http://arcos-consultores.example/contact/",
+      "depth": 1,
+      "position": 5,
+      "status": "COMPLETED",
+      "skipReason": null,
+      "errorCode": null,
+      "errorMessage": null,
+      "score": 62,
+      "pageTitle": "Contact",
+      "source": "WORKER",
+      "violationsCount": 3,
+      "readingEase": null,
+      "securityCounts": {
+        "high": 1,
+        "medium": 2,
+        "low": 3
+      },
+      "seoCounts": {
+        "high": 0,
+        "medium": 1,
+        "low": 3
+      }
+    },
+    {
+      "id": "017b26d1-703b-4d09-b258-ea6246805096",
+      "url": "http://arcos-consultores.example/downloads/arcos-capabilities-2026.pdf",
+      "depth": 2,
+      "position": 6,
+      "status": "SKIPPED",
+      "skipReason": "NOT_HTML",
+      "errorCode": null,
+      "errorMessage": null,
+      "score": null,
+      "pageTitle": null,
+      "source": "WORKER",
+      "violationsCount": 0,
+      "readingEase": null,
+      "securityCounts": null,
+      "seoCounts": null
+    }
+  ]
+}

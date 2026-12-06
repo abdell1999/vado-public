@@ -1,0 +1,15 @@
+{
+  "user": {
+    "id": "b74be458-becd-408a-be6d-b54e6f94acb9",
+    "email": "admin@demo.vado.local",
+    "name": "Ada Admin",
+    "emailLanguage": "en"
+  },
+  "memberships": [
+    {
+      "orgId": "0937facf-a7f1-4c01-9d64-0e889f4eb768",
+      "orgName": "Vado Demo",
+      "role": "ADMIN"
+    }
+  ]
+}

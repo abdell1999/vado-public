@@ -1,0 +1,141 @@
+{
+  "id": "9bfc7083-8114-4def-8bd8-0300ae7ab59e",
+  "scanId": "7f40b411-46a9-4769-96e3-ca1569980527",
+  "url": "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/",
+  "depth": 1,
+  "position": 4,
+  "status": "COMPLETED",
+  "skipReason": null,
+  "errorCode": null,
+  "errorMessage": null,
+  "errorDetail": null,
+  "score": 100,
+  "pageTitle": "Regata de otoño: cuatro medallas para la cantera – Club de Remo Ribera Norte",
+  "source": "WORKER",
+  "durationMs": 1545,
+  "readingEase": 68,
+  "securityCounts": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "seoCounts": {
+    "high": 0,
+    "medium": 0,
+    "low": 2
+  },
+  "outline": {
+    "issues": [],
+    "headings": [
+      {
+        "text": "Regata de otoño: cuatro medallas para la cantera",
+        "level": 1
+      },
+      {
+        "text": "Resultados",
+        "level": 2
+      },
+      {
+        "text": "Lo que viene",
+        "level": 2
+      },
+      {
+        "text": "Las fotos de la jornada",
+        "level": 2
+      },
+      {
+        "text": "Próximas citas",
+        "level": 2
+      },
+      {
+        "text": "Travesía de Navidad (8 km)",
+        "level": 3
+      },
+      {
+        "text": "Jornada de puertas abiertas",
+        "level": 3
+      }
+    ],
+    "landmarks": [
+      {
+        "role": "banner",
+        "label": null
+      },
+      {
+        "role": "navigation",
+        "label": "Menú principal"
+      },
+      {
+        "role": "main",
+        "label": null
+      },
+      {
+        "role": "complementary",
+        "label": "Barra lateral"
+      },
+      {
+        "role": "contentinfo",
+        "label": null
+      }
+    ]
+  },
+  "readability": {
+    "gap": null,
+    "band": "easy",
+    "lang": "es",
+    "score": 68,
+    "words": 136,
+    "formula": "szigriszt-pazos",
+    "sentences": 11,
+    "syllables": 277,
+    "longSentences": []
+  },
+  "security": [
+    {
+      "check": "HTTP_PAGE",
+      "evidence": [
+        "http://club-remo-ribera-norte.example/2026/11/regata-de-otono-cuatro-medallas-para-la-cantera/"
+      ],
+      "severity": "high"
+    },
+    {
+      "check": "NO_CSP",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_FRAME_PROTECTION",
+      "evidence": [],
+      "severity": "medium"
+    },
+    {
+      "check": "NO_NOSNIFF",
+      "evidence": [],
+      "severity": "low"
+    },
+    {
+      "check": "NO_REFERRER_POLICY",
+      "evidence": [],
+      "severity": "low"
+    }
+  ],
+  "seo": [
+    {
+      "check": "OPEN_GRAPH_MISSING",
+      "evidence": [
+        "og:title",
+        "og:description",
+        "og:image"
+      ],
+      "severity": "low"
+    },
+    {
+      "check": "TITLE_LENGTH",
+      "evidence": [
+        "76 characters"
+      ],
+      "severity": "low"
+    }
+  ],
+  "violations": []
+}

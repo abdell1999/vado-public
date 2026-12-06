@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "3f850c14-f4c9-4a95-a9f6-c8a70526e81a",
+      "projectId": "4332422d-ad02-4097-a258-743e19fa4909",
+      "revision": 1,
+      "url": "http://club-remo-ribera-norte.example/",
+      "mode": "LINKS",
+      "status": "COMPLETED",
+      "score": 87,
+      "pagesTotal": 5,
+      "pagesCompleted": 5,
+      "violationsCount": 7,
+      "failingRules": {
+        "critical": 2,
+        "serious": 2,
+        "moderate": 1,
+        "minor": 0
+      },
+      "pagesOpen": 0,
+      "createdAt": "2026-10-19T05:00:00.656Z",
+      "completedAt": "2026-10-19T05:00:10.730Z",
+      "resultsAt": "2026-10-19T05:00:10.730Z",
+      "scheduled": false,
+      "errorCode": null,
+      "previousComparableScore": null,
+      "previousComparableRevision": null,
+      "changes": null
+    }
+  ],
+  "nextCursor": null
+}

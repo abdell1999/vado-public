@@ -1,0 +1,18 @@
+{
+  "scanId": "0e46dbf2-2577-4791-9b46-dd349c292a9d",
+  "report": {
+    "lookups": "on",
+    "version": 1,
+    "wordpress": null,
+    "attribution": null,
+    "pagesChecked": 6,
+    "technologies": [],
+    "vulnerabilities": [],
+    "vulnerabilityDataAt": "2026-12-05T17:31:58.653Z"
+  },
+  "changes": {
+    "comparedWithRevision": 1,
+    "items": []
+  },
+  "noComparison": null
+}
