@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vado.abdell.dev/sitemap.xml
