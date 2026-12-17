@@ -1,18 +1,53 @@
 <!doctype html>
+<!--
+  index.html of the public demo (https://vado.abdell.dev), used by `nx run dashboard:build:demo`. Keep it in step
+  with index.html: it adds what search engines and link previews read (title, description, canonical, Open Graph,
+  JSON-LD). The welcome page sets the same title and description in the visitor's language once the app starts.
+-->
 <html lang="en">
   <head>
     <meta charset="utf-8"/>
-    <title>Vado</title>
+    <title>Web accessibility audit tool, live demo · Vado</title>
     <base href="/"/>
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <meta name="color-scheme" content="light dark"/>
-    <meta name="description" content="Vado audits web pages for accessibility with axe-core and shows every failing element live."/>
+    <meta name="description" content="Vado audits websites for accessibility (WCAG 2.2 with axe-core), technical SEO and security in a real browser. Try the live demo, no sign-up needed."/>
+    <link rel="canonical" href="https://vado.abdell.dev/"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="Vado"/>
+    <meta property="og:title" content="Web accessibility audit tool, live demo · Vado"/>
+    <meta property="og:description" content="Vado audits websites for accessibility (WCAG 2.2 with axe-core), technical SEO and security in a real browser. Try the live demo, no sign-up needed."/>
+    <meta property="og:url" content="https://vado.abdell.dev/"/>
+    <meta property="og:image" content="https://vado.abdell.dev/og.png"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta property="og:locale" content="en_GB"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Web accessibility audit tool, live demo · Vado"/>
+    <meta name="twitter:description" content="Vado audits websites for accessibility (WCAG 2.2 with axe-core), technical SEO and security in a real browser. Try the live demo, no sign-up needed."/>
+    <meta name="twitter:image" content="https://vado.abdell.dev/og.png"/>
     <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
     <link rel="icon" type="image/png" sizes="32x32" href="favicon.png"/>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Vado",
+        "url": "https://vado.abdell.dev/",
+        "description": "Vado audits websites for accessibility (WCAG 2.2 with axe-core), technical SEO and security in a real browser. Try the live demo, no sign-up needed.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": ["en", "es"],
+        "isAccessibleForFree": true,
+        "image": "https://vado.abdell.dev/og.png",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+      }
+    </script>
     <script src="theme-init.js"></script>
   <link rel="stylesheet" href="styles-GOLQGUDI.css"></head>
   <body>
     <!-- Angular replaces this on bootstrap; it is here so the served HTML has an h1. -->
-    <cl-root><h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Vado: web accessibility audits with axe-core</h1></cl-root>
-  <link rel="modulepreload" href="chunk-AWGH4EK2.js"><link rel="modulepreload" href="chunk-6VUUB2S3.js"><link rel="modulepreload" href="chunk-DFLHXZHB.js"><link rel="modulepreload" href="chunk-W6FVGSQ5.js"><link rel="modulepreload" href="chunk-5X57CPVR.js"><link rel="modulepreload" href="chunk-CTYWTJFX.js"><link rel="modulepreload" href="chunk-LLVZGWYG.js"><link rel="modulepreload" href="chunk-2VMXMS7J.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-PZNNYI76.js" type="module"></script></body>
+    <cl-root><h1 style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Vado: web accessibility audit tool, live demo</h1></cl-root>
+  <link rel="modulepreload" href="chunk-CUIGAN47.js"><link rel="modulepreload" href="chunk-LACRV427.js"><link rel="modulepreload" href="chunk-4SNWDRPM.js"><link rel="modulepreload" href="chunk-VDAUG7UJ.js"><link rel="modulepreload" href="chunk-T5FMMKAF.js"><link rel="modulepreload" href="chunk-NZ4BGYII.js"><link rel="modulepreload" href="chunk-IASR3X7X.js"><link rel="modulepreload" href="chunk-2VMXMS7J.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-VGIYNOHX.js" type="module"></script></body>
 </html>
