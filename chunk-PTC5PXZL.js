@@ -1,1 +1,0 @@
-import{N as o}from"./chunk-IASR3X7X.js";var l=new o("SAVE_FILE",{providedIn:"root",factory:()=>(e,r)=>{let n=URL.createObjectURL(e),t=document.createElement("a");t.href=n,t.download=r,t.click(),setTimeout(()=>URL.revokeObjectURL(n))}});function i(e){return e?.match(/filename="([^"]+)"/)?.[1]??null}export{l as a,i as b};
